@@ -1,0 +1,1378 @@
+[
+  {
+    "file": "../landing-hero.jpg",
+    "unsplashId": "photo-1748063578185-3d68121b11ff",
+    "photographer": "Arthur BAUDRY",
+    "photographerUrl": "https://unsplash.com/@bipow",
+    "kind": "cover",
+    "fits": []
+  },
+  {
+    "file": "cover-apt-01.jpg",
+    "unsplashId": "photo-1628592102751-ba83b0314276",
+    "photographer": "Huy Nguyen",
+    "photographerUrl": "https://unsplash.com/@huynguyen_pch",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-02.jpg",
+    "unsplashId": "photo-1666282167632-c613fbeb163c",
+    "photographer": "Lotus Design N Print",
+    "photographerUrl": "https://unsplash.com/@lotusdnp",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-03.jpg",
+    "unsplashId": "photo-1738168279272-c08d6dd22002",
+    "photographer": "Prydumano Design",
+    "photographerUrl": "https://unsplash.com/@prydumanodesign",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-04.jpg",
+    "unsplashId": "photo-1738168246881-40f35f8aba0a",
+    "photographer": "Prydumano Design",
+    "photographerUrl": "https://unsplash.com/@prydumanodesign",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-05.jpg",
+    "unsplashId": "photo-1682184805271-11671b7ecf4c",
+    "photographer": "Lumbardh Plluzhina",
+    "photographerUrl": "https://unsplash.com/@bardhplluzhina",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-06.jpg",
+    "unsplashId": "photo-1638454795595-0a0abf68614d",
+    "photographer": "Lotus Design N Print",
+    "photographerUrl": "https://unsplash.com/@lotusdnp",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-07.jpg",
+    "unsplashId": "photo-1663756915304-40b7eda63e41",
+    "photographer": "Bozica Uglesic",
+    "photographerUrl": "https://unsplash.com/@bozica24",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-08.jpg",
+    "unsplashId": "photo-1603072845032-7b5bd641a82a",
+    "photographer": "Blake Woolwine",
+    "photographerUrl": "https://unsplash.com/@summitangel",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-09.jpg",
+    "unsplashId": "photo-1647082550285-119acfd169f2",
+    "photographer": "mahmoud azmy",
+    "photographerUrl": "https://unsplash.com/@mahmoud_azmy",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-10.jpg",
+    "unsplashId": "photo-1520106392146-ef585c111254",
+    "photographer": "Roxanne Joncas",
+    "photographerUrl": "https://unsplash.com/@roxannejoncas",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-11.jpg",
+    "unsplashId": "photo-1737898378296-94dc316cd443",
+    "photographer": "Prydumano Design",
+    "photographerUrl": "https://unsplash.com/@prydumanodesign",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-12.jpg",
+    "unsplashId": "photo-1758957701419-2c6e266f7988",
+    "photographer": "Aalo Lens",
+    "photographerUrl": "https://unsplash.com/@aalolens",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-13.jpg",
+    "unsplashId": "photo-1737233459465-8eaf6c7d8856",
+    "photographer": "Prydumano Design",
+    "photographerUrl": "https://unsplash.com/@prydumanodesign",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-14.jpg",
+    "unsplashId": "photo-1680416124510-5eae1beca412",
+    "photographer": "Christian",
+    "photographerUrl": "https://unsplash.com/@axcreativeagency",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-15.jpg",
+    "unsplashId": "photo-1757924461488-ef9ad0670978",
+    "photographer": "Aalo Lens",
+    "photographerUrl": "https://unsplash.com/@aalolens",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-16.jpg",
+    "unsplashId": "photo-1634045924031-98026a4557c4",
+    "photographer": "Vlad Khmara",
+    "photographerUrl": "https://unsplash.com/@hvdesignhv",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-17.jpg",
+    "unsplashId": "photo-1583847268964-b28dc8f51f92",
+    "photographer": "Minh Pham",
+    "photographerUrl": "https://unsplash.com/@minhphamdesign",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-18.jpg",
+    "unsplashId": "photo-1613575831056-0acd5da8f085",
+    "photographer": "Med Badr Chemmaoui",
+    "photographerUrl": "https://unsplash.com/@medbadrc",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-19.jpg",
+    "unsplashId": "photo-1759691555285-74005fcf3ddf",
+    "photographer": "Raphael (Ajani Kamali Akio)",
+    "photographerUrl": "https://unsplash.com/@akasm",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-20.jpg",
+    "unsplashId": "photo-1665249934445-1de680641f50",
+    "photographer": "Danilo Rios",
+    "photographerUrl": "https://unsplash.com/@danrop",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-21.jpg",
+    "unsplashId": "photo-1758448511322-8bfc73daf606",
+    "photographer": "Aalo Lens",
+    "photographerUrl": "https://unsplash.com/@aalolens",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-22.jpg",
+    "unsplashId": "photo-1758448511320-05d7d28f4298",
+    "photographer": "Aalo Lens",
+    "photographerUrl": "https://unsplash.com/@aalolens",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-23.jpg",
+    "unsplashId": "photo-1612419299101-6c294dc2901d",
+    "photographer": "Huy Nguyen",
+    "photographerUrl": "https://unsplash.com/@huynguyen_pch",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-24.jpg",
+    "unsplashId": "photo-1780427670049-43aa7921e3f0",
+    "photographer": "Clay Banks",
+    "photographerUrl": "https://unsplash.com/@claybanks",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-25.jpg",
+    "unsplashId": "photo-1630699294897-723e02620662",
+    "photographer": "Point3D Commercial Imaging Ltd.",
+    "photographerUrl": "https://unsplash.com/@3dottawa",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-26.jpg",
+    "unsplashId": "photo-1600493505873-cddd69453072",
+    "photographer": "Collov Home Design",
+    "photographerUrl": "https://unsplash.com/@collovhome",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-27.jpg",
+    "unsplashId": "photo-1774311237295-a65a4c1ff38a",
+    "photographer": "Clay Banks",
+    "photographerUrl": "https://unsplash.com/@claybanks",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-28.jpg",
+    "unsplashId": "photo-1560448076-957f79776e95",
+    "photographer": "Francesca Tosolini",
+    "photographerUrl": "https://unsplash.com/@fromitaly",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-29.jpg",
+    "unsplashId": "photo-1749878064335-117141e3a1aa",
+    "photographer": "Brian Wangenheim",
+    "photographerUrl": "https://unsplash.com/@brianwangenheim",
+    "kind": "cover",
+    "fits": [
+      "Apartment",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "cover-apt-30.jpg",
+    "unsplashId": "photo-1515263487990-61b07816b324",
+    "photographer": "Luke van Zyl",
+    "photographerUrl": "https://unsplash.com/@lukevz",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-31.jpg",
+    "unsplashId": "photo-1545324418-cc1a3fa10c00",
+    "photographer": "Marlene Céline Nordvik",
+    "photographerUrl": "https://unsplash.com/@zarlinaa",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-32.jpg",
+    "unsplashId": "photo-1624204386084-dd8c05e32226",
+    "photographer": "Tobias Wilden",
+    "photographerUrl": "https://unsplash.com/@tobiasw",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-33.jpg",
+    "unsplashId": "photo-1579632652768-6cb9dcf85912",
+    "photographer": "Seyi Ariyo",
+    "photographerUrl": "https://unsplash.com/@oh_gosh",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-34.jpg",
+    "unsplashId": "photo-1516501312919-d0cb0b7b60b8",
+    "photographer": "Nate Watson",
+    "photographerUrl": "https://unsplash.com/@nathanielw",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-35.jpg",
+    "unsplashId": "photo-1619994121345-b61cd610c5a6",
+    "photographer": "Hebert Marchesi",
+    "photographerUrl": "https://unsplash.com/@boombertz",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-36.jpg",
+    "unsplashId": "photo-1638973140785-3b918e290682",
+    "photographer": "Jason Grant",
+    "photographerUrl": "https://unsplash.com/@jgrant1",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-37.jpg",
+    "unsplashId": "photo-1592276040264-e10344a6a10e",
+    "photographer": "Doug Bagg",
+    "photographerUrl": "https://unsplash.com/@dougbagg_",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-38.jpg",
+    "unsplashId": "photo-1610286986642-057ece0c3656",
+    "photographer": "ALEXANDRE LALLEMAND",
+    "photographerUrl": "https://unsplash.com/@alexandrelallemand",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-39.jpg",
+    "unsplashId": "photo-1643906652169-a750f3f70848",
+    "photographer": "Robin Edqvist",
+    "photographerUrl": "https://unsplash.com/@romavest",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-40.jpg",
+    "unsplashId": "photo-1432297984334-707d34c4163a",
+    "photographer": "Hans Eiskonen",
+    "photographerUrl": "https://unsplash.com/@eiskonen",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-41.jpg",
+    "unsplashId": "photo-1775733924031-521cd86c69cc",
+    "photographer": "Aalo Lens",
+    "photographerUrl": "https://unsplash.com/@aalolens",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-42.jpg",
+    "unsplashId": "photo-1571236673892-13d222da2019",
+    "photographer": "Giulia May",
+    "photographerUrl": "https://unsplash.com/@giuliamay",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-43.jpg",
+    "unsplashId": "photo-1542309175-9b88d743f89f",
+    "photographer": "Devon Owens",
+    "photographerUrl": "https://unsplash.com/@devonowens",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-44.jpg",
+    "unsplashId": "photo-1605267143746-999bf61d0d08",
+    "photographer": "Nao Takabayashi",
+    "photographerUrl": "https://unsplash.com/@nao_takabayashi",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-45.jpg",
+    "unsplashId": "photo-1749878064232-1cc820ad561f",
+    "photographer": "Brian Wangenheim",
+    "photographerUrl": "https://unsplash.com/@brianwangenheim",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-46.jpg",
+    "unsplashId": "photo-1716657721912-48bc33857bc9",
+    "photographer": "Christopher Cross",
+    "photographerUrl": "https://unsplash.com/@sircrozz",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-47.jpg",
+    "unsplashId": "photo-1581977567059-03bc2c3a5c31",
+    "photographer": "Alex Gudino",
+    "photographerUrl": "https://unsplash.com/@alex_gudino",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-48.jpg",
+    "unsplashId": "photo-1617386134724-90d43231e171",
+    "photographer": "Mike Von",
+    "photographerUrl": "https://unsplash.com/@thevoncomplex",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-apt-49.jpg",
+    "unsplashId": "photo-1745700322085-9e24bbadcae1",
+    "photographer": "Jessica Christian",
+    "photographerUrl": "https://unsplash.com/@lovesquish",
+    "kind": "cover",
+    "fits": [
+      "Apartment"
+    ]
+  },
+  {
+    "file": "cover-villa-01.jpg",
+    "unsplashId": "photo-1721815693498-cc28507c0ba2",
+    "photographer": "Naksha Banwao",
+    "photographerUrl": "https://unsplash.com/@nakshabanwao",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-02.jpg",
+    "unsplashId": "photo-1580587771525-78b9dba3b914",
+    "photographer": "Ярослав Алексеенко",
+    "photographerUrl": "https://unsplash.com/@webaliser",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-03.jpg",
+    "unsplashId": "photo-1771366260867-7e07094579d7",
+    "photographer": "GoodLifeConstruction",
+    "photographerUrl": "https://unsplash.com/@goodlifeconstruction",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-04.jpg",
+    "unsplashId": "photo-1600596542815-ffad4c1539a9",
+    "photographer": "Frames For Your Heart",
+    "photographerUrl": "https://unsplash.com/@framesforyourheart",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-05.jpg",
+    "unsplashId": "photo-1748063578185-3d68121b11ff",
+    "photographer": "Arthur BAUDRY",
+    "photographerUrl": "https://unsplash.com/@bipow",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-06.jpg",
+    "unsplashId": "photo-1776186243408-3c0489503faa",
+    "photographer": "Caroline Badran",
+    "photographerUrl": "https://unsplash.com/@___atmos",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-07.jpg",
+    "unsplashId": "photo-1706808849780-7a04fbac83ef",
+    "photographer": "Salman Saqib",
+    "photographerUrl": "https://unsplash.com/@salmansaqib",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-08.jpg",
+    "unsplashId": "photo-1628012209120-d9db7abf7eab",
+    "photographer": "Felix",
+    "photographerUrl": "https://unsplash.com/@felifox",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-09.jpg",
+    "unsplashId": "photo-1783125127199-860da9744dcc",
+    "photographer": "Salvo Media LLC",
+    "photographerUrl": "https://unsplash.com/@salvomedia",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-10.jpg",
+    "unsplashId": "photo-1613977257363-707ba9348227",
+    "photographer": "John Fornander",
+    "photographerUrl": "https://unsplash.com/@johnfo",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-11.jpg",
+    "unsplashId": "photo-1711114378455-b1f479d94a19",
+    "photographer": "Zoshua Colah",
+    "photographerUrl": "https://unsplash.com/@zoshuacolah",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-villa-12.jpg",
+    "unsplashId": "photo-1571168538867-ad36fe110cc4",
+    "photographer": "Alexander Faé",
+    "photographerUrl": "https://unsplash.com/@alexfae",
+    "kind": "cover",
+    "fits": [
+      "Villa"
+    ]
+  },
+  {
+    "file": "cover-town-01.jpg",
+    "unsplashId": "photo-1625283518755-6047df2fb180",
+    "photographer": "Simi Iluyomade",
+    "photographerUrl": "https://unsplash.com/@simisola",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-02.jpg",
+    "unsplashId": "photo-1430285561322-7808604715df",
+    "photographer": "Terrah Holly",
+    "photographerUrl": "https://unsplash.com/@tlholly",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-03.jpg",
+    "unsplashId": "photo-1781264896328-c7ce738762fc",
+    "photographer": "ARRHEN FEJOKWU",
+    "photographerUrl": "https://unsplash.com/@513shutter",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-04.jpg",
+    "unsplashId": "photo-1605297507265-a46432d9c44d",
+    "photographer": "Mark Tryapichnikov",
+    "photographerUrl": "https://unsplash.com/@markinzone",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-05.jpg",
+    "unsplashId": "photo-1698362695891-8628b6ff6802",
+    "photographer": "Stacie Ong",
+    "photographerUrl": "https://unsplash.com/@sohl_",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-06.jpg",
+    "unsplashId": "photo-1782116987589-046f4908e130",
+    "photographer": "T",
+    "photographerUrl": "https://unsplash.com/@tanyabarrow",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-07.jpg",
+    "unsplashId": "photo-1576375801517-45814f908aa4",
+    "photographer": "the Bialons",
+    "photographerUrl": "https://unsplash.com/@bialons",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-08.jpg",
+    "unsplashId": "photo-1782061817947-f1bf3c0a7e0e",
+    "photographer": "Konrad Nowacki",
+    "photographerUrl": "https://unsplash.com/@knowacki",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-town-09.jpg",
+    "unsplashId": "photo-1598232973707-41b8faa2592c",
+    "photographer": "Joan Tran",
+    "photographerUrl": "https://unsplash.com/@joanofarts",
+    "kind": "cover",
+    "fits": [
+      "Townhouse"
+    ]
+  },
+  {
+    "file": "cover-cottage-01.jpg",
+    "unsplashId": "photo-1654535095187-769ba364ad7a",
+    "photographer": "George Barros",
+    "photographerUrl": "https://unsplash.com/@geo_bar",
+    "kind": "cover",
+    "fits": [
+      "Cottage"
+    ]
+  },
+  {
+    "file": "cover-cottage-02.jpg",
+    "unsplashId": "photo-1653569511862-8a0320ae66cc",
+    "photographer": "Jamie Hagan",
+    "photographerUrl": "https://unsplash.com/@dearjamie",
+    "kind": "cover",
+    "fits": [
+      "Cottage"
+    ]
+  },
+  {
+    "file": "cover-cottage-03.jpg",
+    "unsplashId": "photo-1759355787118-92cce7fe9e90",
+    "photographer": "ubeyonroad",
+    "photographerUrl": "https://unsplash.com/@ubeyonroad",
+    "kind": "cover",
+    "fits": [
+      "Cottage"
+    ]
+  },
+  {
+    "file": "cover-cottage-04.jpg",
+    "unsplashId": "photo-1787491581113-954d5f16eeb5",
+    "photographer": "Eli Chamoun",
+    "photographerUrl": "https://unsplash.com/@nvision_3d",
+    "kind": "cover",
+    "fits": [
+      "Cottage"
+    ]
+  },
+  {
+    "file": "cover-cottage-05.jpg",
+    "unsplashId": "photo-1434082033009-b81d41d32e1c",
+    "photographer": "Redd Francisco",
+    "photographerUrl": "https://unsplash.com/@reddfrancisco",
+    "kind": "cover",
+    "fits": [
+      "Cottage"
+    ]
+  },
+  {
+    "file": "cover-tiny-01.jpg",
+    "unsplashId": "photo-1668015642451-a3bb11afb441",
+    "photographer": "Thomas Werneken",
+    "photographerUrl": "https://unsplash.com/@thomaswerneken",
+    "kind": "cover",
+    "fits": [
+      "Tinyhouse"
+    ]
+  },
+  {
+    "file": "cover-tiny-02.jpg",
+    "unsplashId": "photo-1692897990597-66575345d11f",
+    "photographer": "Florian",
+    "photographerUrl": "https://unsplash.com/@flolu",
+    "kind": "cover",
+    "fits": [
+      "Tinyhouse"
+    ]
+  },
+  {
+    "file": "cover-tiny-03.jpg",
+    "unsplashId": "photo-1601312044126-06d550c15beb",
+    "photographer": "Aysegul Yahsi",
+    "photographerUrl": "https://unsplash.com/@aysegulyahsi",
+    "kind": "cover",
+    "fits": [
+      "Tinyhouse"
+    ]
+  },
+  {
+    "file": "cover-tiny-04.jpg",
+    "unsplashId": "photo-1782392455081-a09db8267afb",
+    "photographer": "Maverick Frame",
+    "photographerUrl": "https://unsplash.com/@maverickframe",
+    "kind": "cover",
+    "fits": [
+      "Tinyhouse"
+    ]
+  },
+  {
+    "file": "cover-tiny-05.jpg",
+    "unsplashId": "photo-1628394029761-acc83a2a08a6",
+    "photographer": "Jed Owen",
+    "photographerUrl": "https://unsplash.com/@jediahowen",
+    "kind": "cover",
+    "fits": [
+      "Tinyhouse"
+    ]
+  },
+  {
+    "file": "interior-bed-01.jpg",
+    "unsplashId": "photo-1616594039964-ae9021a400a0",
+    "photographer": "Spacejoy",
+    "photographerUrl": "https://unsplash.com/@spacejoy",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-02.jpg",
+    "unsplashId": "photo-1615874959474-d609969a20ed",
+    "photographer": "Spacejoy",
+    "photographerUrl": "https://unsplash.com/@spacejoy",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-03.jpg",
+    "unsplashId": "photo-1778731525620-ae459167c176",
+    "photographer": "Franco Debartolo",
+    "photographerUrl": "https://unsplash.com/@francotheshooter",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-04.jpg",
+    "unsplashId": "photo-1618220179428-22790b461013",
+    "photographer": "Spacejoy",
+    "photographerUrl": "https://unsplash.com/@spacejoy",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-05.jpg",
+    "unsplashId": "photo-1616047006789-b7af5afb8c20",
+    "photographer": "Spacejoy",
+    "photographerUrl": "https://unsplash.com/@spacejoy",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-06.jpg",
+    "unsplashId": "photo-1768487422639-7ba3900d0f02",
+    "photographer": "Clay Banks",
+    "photographerUrl": "https://unsplash.com/@claybanks",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-07.jpg",
+    "unsplashId": "photo-1560185893-a55cbc8c57e8",
+    "photographer": "Francesca Tosolini",
+    "photographerUrl": "https://unsplash.com/@fromitaly",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-08.jpg",
+    "unsplashId": "photo-1616486029423-aaa4789e8c9a",
+    "photographer": "Spacejoy",
+    "photographerUrl": "https://unsplash.com/@spacejoy",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-09.jpg",
+    "unsplashId": "photo-1770941633927-b7a15557e0e1",
+    "photographer": "Clay Banks",
+    "photographerUrl": "https://unsplash.com/@claybanks",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-10.jpg",
+    "unsplashId": "photo-1586023492125-27b2c045efd7",
+    "photographer": "Kam Idris",
+    "photographerUrl": "https://unsplash.com/@ka_idris",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-11.jpg",
+    "unsplashId": "photo-1595526114035-0d45ed16cfbf",
+    "photographer": "Lotus Design N Print",
+    "photographerUrl": "https://unsplash.com/@lotusdnp",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-12.jpg",
+    "unsplashId": "photo-1774578342100-f779e988c83d",
+    "photographer": "Franco Debartolo",
+    "photographerUrl": "https://unsplash.com/@francotheshooter",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-13.jpg",
+    "unsplashId": "photo-1566665797739-1674de7a421a",
+    "photographer": "mark champs",
+    "photographerUrl": "https://unsplash.com/@markchamps21",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-14.jpg",
+    "unsplashId": "photo-1616046229478-9901c5536a45",
+    "photographer": "Spacejoy",
+    "photographerUrl": "https://unsplash.com/@spacejoy",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-bed-15.jpg",
+    "unsplashId": "photo-1758060215425-303300b1c7e2",
+    "photographer": "Clay Banks",
+    "photographerUrl": "https://unsplash.com/@claybanks",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Villa",
+      "Cottage",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-kitchen-01.jpg",
+    "unsplashId": "photo-1778731660397-6a66493be391",
+    "photographer": "Franco Debartolo",
+    "photographerUrl": "https://unsplash.com/@francotheshooter",
+    "kind": "interior",
+    "fits": [
+      "Villa",
+      "Townhouse",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-02.jpg",
+    "unsplashId": "photo-1588854337221-4cf9fa96059c",
+    "photographer": "Lotus Design N Print",
+    "photographerUrl": "https://unsplash.com/@lotusdnp",
+    "kind": "interior",
+    "fits": [
+      "Villa",
+      "Townhouse",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-03.jpg",
+    "unsplashId": "photo-1771372125074-5c7c4332095f",
+    "photographer": "GoodLifeConstruction",
+    "photographerUrl": "https://unsplash.com/@goodlifeconstruction",
+    "kind": "interior",
+    "fits": [
+      "Villa",
+      "Townhouse",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-04.jpg",
+    "unsplashId": "photo-1507089947368-19c1da9775ae",
+    "photographer": "Aaron Huber",
+    "photographerUrl": "https://unsplash.com/@aahubs",
+    "kind": "interior",
+    "fits": [
+      "Villa",
+      "Townhouse",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-05.jpg",
+    "unsplashId": "photo-1769326541248-5e09a8ace25b",
+    "photographer": "Puscas Adryan",
+    "photographerUrl": "https://unsplash.com/@adryan_studio",
+    "kind": "interior",
+    "fits": [
+      "Villa",
+      "Townhouse",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-06.jpg",
+    "unsplashId": "photo-1628745277862-bc0b2d68c50c",
+    "photographer": "Zac Gudakov",
+    "photographerUrl": "https://unsplash.com/@zacgudakov",
+    "kind": "interior",
+    "fits": [
+      "Villa",
+      "Townhouse",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-07.jpg",
+    "unsplashId": "photo-1600489000022-c2086d79f9d4",
+    "photographer": "Collov Home Design",
+    "photographerUrl": "https://unsplash.com/@collovhome",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-08.jpg",
+    "unsplashId": "photo-1556911220-bff31c812dba",
+    "photographer": "Jason Briscoe",
+    "photographerUrl": "https://unsplash.com/@jsnbrsc",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-09.jpg",
+    "unsplashId": "photo-1617228069096-4638a7ffc906",
+    "photographer": "Cat Han",
+    "photographerUrl": "https://unsplash.com/@figmentprints",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-10.jpg",
+    "unsplashId": "photo-1785535573585-8f962fa3cda5",
+    "photographer": "Franco Debartolo",
+    "photographerUrl": "https://unsplash.com/@francotheshooter",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-11.jpg",
+    "unsplashId": "photo-1565538810643-b5bdb714032a",
+    "photographer": "Christian Mackie",
+    "photographerUrl": "https://unsplash.com/@mackiec",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-12.jpg",
+    "unsplashId": "photo-1632583824020-937ae9564495",
+    "photographer": "Kam Idris",
+    "photographerUrl": "https://unsplash.com/@ka_idris",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-13.jpg",
+    "unsplashId": "photo-1588854337236-6889d631faa8",
+    "photographer": "Lotus Design N Print",
+    "photographerUrl": "https://unsplash.com/@lotusdnp",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-14.jpg",
+    "unsplashId": "photo-1556912167-f556f1f39fdf",
+    "photographer": "roam in color",
+    "photographerUrl": "https://unsplash.com/@roamincolor",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-kitchen-15.jpg",
+    "unsplashId": "photo-1600684388091-627109f3cd60",
+    "photographer": "Sven Brandsma",
+    "photographerUrl": "https://unsplash.com/@seffen99",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms",
+      "Cottage"
+    ]
+  },
+  {
+    "file": "interior-room-01.jpg",
+    "unsplashId": "photo-1594873604892-b599f847e859",
+    "photographer": "Nathan Van Egmond",
+    "photographerUrl": "https://unsplash.com/@thevanegmond",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-02.jpg",
+    "unsplashId": "photo-1642976975710-1d8890dbf5ab",
+    "photographer": "Valton Myrtaj",
+    "photographerUrl": "https://unsplash.com/@valtonmyrtaj",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-03.jpg",
+    "unsplashId": "photo-1662454419716-c4c504728811",
+    "photographer": "mahmoud azmy",
+    "photographerUrl": "https://unsplash.com/@mahmoud_azmy",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-04.jpg",
+    "unsplashId": "photo-1614622350812-96b09c78af77",
+    "photographer": "Michael Oxendine",
+    "photographerUrl": "https://unsplash.com/@oxendine_",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-05.jpg",
+    "unsplashId": "photo-1630699144867-37acec97df5a",
+    "photographer": "Point3D Commercial Imaging Ltd.",
+    "photographerUrl": "https://unsplash.com/@3dottawa",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-06.jpg",
+    "unsplashId": "photo-1630699144919-681cf308ae82",
+    "photographer": "Point3D Commercial Imaging Ltd.",
+    "photographerUrl": "https://unsplash.com/@3dottawa",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-07.jpg",
+    "unsplashId": "photo-1630699375895-fe5996d163ee",
+    "photographer": "Point3D Commercial Imaging Ltd.",
+    "photographerUrl": "https://unsplash.com/@3dottawa",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-08.jpg",
+    "unsplashId": "photo-1629042306558-7d1e15cc02fa",
+    "photographer": "Zac Gudakov",
+    "photographerUrl": "https://unsplash.com/@zacgudakov",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-09.jpg",
+    "unsplashId": "photo-1629042306548-afec37a5e46b",
+    "photographer": "Zac Gudakov",
+    "photographerUrl": "https://unsplash.com/@zacgudakov",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-room-10.jpg",
+    "unsplashId": "photo-1663756915301-2ba688e078cf",
+    "photographer": "Bozica Uglesic",
+    "photographerUrl": "https://unsplash.com/@bozica24",
+    "kind": "interior",
+    "fits": [
+      "Apartment",
+      "Townhouse",
+      "Rooms"
+    ]
+  },
+  {
+    "file": "interior-tiny-01.jpg",
+    "unsplashId": "photo-1628394029749-ea3dcce4caa6",
+    "photographer": "Jed Owen",
+    "photographerUrl": "https://unsplash.com/@jediahowen",
+    "kind": "interior",
+    "fits": [
+      "Tinyhouse"
+    ]
+  },
+  {
+    "file": "interior-tiny-02.jpg",
+    "unsplashId": "photo-1761657456935-2e9fcb390cf3",
+    "photographer": "Clay Banks",
+    "photographerUrl": "https://unsplash.com/@claybanks",
+    "kind": "interior",
+    "fits": [
+      "Tinyhouse"
+    ]
+  }
+]
