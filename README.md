@@ -80,7 +80,7 @@ The application is built on AWS infrastructure providing scalability, reliabilit
 
 ### Prerequisites
 
-- Node.js v22+
+- Node.js v22+ (`.nvmrc` pins 26)
 - PostgreSQL with PostGIS extension
 - AWS account (for S3 and Cognito)
 
