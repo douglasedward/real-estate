@@ -9,7 +9,8 @@
     "seed": "ts-node prisma/seed.ts",
     "prisma:generate": "prisma generate",
     "postprisma:generate": "shx cp node_modules/.prisma/client/index.d.ts ../client/src/types/prismaTypes.d.ts",
-    "test": "vitest run"
+    "test": "vitest run",
+    "eval:intent": "ts-node src/ai/evalIntent.ts"
   },
   "author": "Douglas Eduardo",
   "license": "ISC",
