@@ -1,81 +1,52 @@
-import Link from "next/link";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import {
-  faFacebook,
-  faInstagram,
-  faTwitter,
-  faLinkedin,
-  faYoutube,
-} from "@fortawesome/free-brands-svg-icons";
+"use client";
 
-const FooterSection = () => {
+import { useRef, type MouseEvent } from "react";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
+import { prefersReducedMotion, scrollToSection, useMotionPrefs } from "./motion";
+
+export default function FooterSection() {
+  const root = useRef<HTMLElement>(null);
+  const { reduce } = useMotionPrefs();
+
+  useGSAP(
+    () => {
+      if (!root.current || reduce || prefersReducedMotion()) return;
+      gsap.from(".foot-word .line > span", {
+        yPercent: 100,
+        duration: 1.4,
+        ease: "expo.out",
+        scrollTrigger: { trigger: root.current, start: "top 85%" },
+      });
+    },
+    { scope: root, dependencies: [reduce] }
+  );
+
+  const toTop = (e: MouseEvent<HTMLAnchorElement>) => {
+    e.preventDefault();
+    scrollToSection("top");
+  };
+
   return (
-    <footer className="border-t border-gray-200 py-20">
-      <div className="max-w-4xl mx-auto px-6 sm:px-8">
-        <div className="flex flex-col md:flex-row justify-between items-center">
-          <div className="mb-4">
-            <Link href="/" className="text-xl font-bold" scroll={false}>
-              RENTIFY
-            </Link>
-          </div>
-          <nav className="mb-4">
-            <ul className="flex space-x-6">
-              <li>
-                <Link href="/about">About Us</Link>
-              </li>
-              <li>
-                <Link href="/contact">Contact Us</Link>
-              </li>
-              <li>
-                <Link href="/faq">FAQ</Link>
-              </li>
-              <li>
-                <Link href="/terms">Terms</Link>
-              </li>
-              <li>
-                <Link href="/privacy">Privacy</Link>
-              </li>
-            </ul>
-          </nav>
-          <div className="flex space-x-4 mb-4">
-            <a
-              href="#"
-              aria-label="Facebook"
-              className="hover:text-primary-600"
-            >
-              <FontAwesomeIcon icon={faFacebook} className="h-6 w-6" />
-            </a>
-            <a
-              href="#"
-              aria-label="Instagram"
-              className="hover:text-primary-600"
-            >
-              <FontAwesomeIcon icon={faInstagram} className="h-6 w-6" />
-            </a>
-            <a href="#" aria-label="Twitter" className="hover:text-primary-600">
-              <FontAwesomeIcon icon={faTwitter} className="h-6 w-6" />
-            </a>
-            <a
-              href="#"
-              aria-label="Linkedin"
-              className="hover:text-primary-600"
-            >
-              <FontAwesomeIcon icon={faLinkedin} className="h-6 w-6" />
-            </a>
-            <a href="#" aria-label="Youtube" className="hover:text-primary-600">
-              <FontAwesomeIcon icon={faYoutube} className="h-6 w-6" />
-            </a>
-          </div>
-        </div>
-        <div className="mt-8 text-center text-sm text-gray-500 flex justify-center space-x-4">
-          <span>© RENTify. All rights reserved.</span>
-          <Link href="/privacy">Privacy Policy</Link>
-          <Link href="/terms">Terms of Service</Link>
-          <Link href="/cookies">Cookie Policy</Link>
-        </div>
+    <footer className="foot" ref={root}>
+      <div className="foot-word">
+        <span className="line">
+          <span>rentify</span>
+        </span>
+      </div>
+      <div className="foot-row">
+        <span>© 2026 Rentify</span>
+        <span>
+          Listings are sample data. Photographs from{" "}
+          <a href="https://unsplash.com" target="_blank" rel="noreferrer">
+            Unsplash
+          </a>
+          .
+        </span>
+        <a href="#top" onClick={toTop}>
+          Back to top ↑
+        </a>
       </div>
     </footer>
   );
-};
-
-export default FooterSection;
+}

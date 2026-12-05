@@ -124,6 +124,8 @@ npx prisma migrate dev --name init
 npm run seed
 ```
 
+   The seed loads 80 sample listings around Los Angeles. Their photographs are from Unsplash; per-photo credits are in [docs/photo-credits.md](docs/photo-credits.md).
+
 5. Start development servers
 
 ```bash

@@ -4,8 +4,9 @@ import { LandingSentenceProvider } from "./LandingSentence";
 import HeroSection from "./HeroSection";
 import ParseSection from "./ParseSection";
 import ResultsSection from "./ResultsSection";
+import CloseSection from "./CloseSection";
+import FooterSection from "./FooterSection";
 
-// A placeholder keeps the #start anchor until the close section lands.
 const Landing = () => {
   return (
     <LandingShell>
@@ -15,8 +16,9 @@ const Landing = () => {
           <HeroSection />
           <ParseSection />
           <ResultsSection />
-          <section className="close" id="start" aria-label="Start" />
+          <CloseSection />
         </main>
+        <FooterSection />
       </LandingSentenceProvider>
     </LandingShell>
   );
