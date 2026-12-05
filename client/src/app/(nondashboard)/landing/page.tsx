@@ -2,9 +2,10 @@ import LandingShell from "./LandingShell";
 import LandingNav from "./LandingNav";
 import { LandingSentenceProvider } from "./LandingSentence";
 import HeroSection from "./HeroSection";
+import ParseSection from "./ParseSection";
 
-// Placeholder sections keep the anchors (#how, #results, #start) until the
-// parse, results and close sections land.
+// Placeholder sections keep the anchors (#results, #start) until the
+// results and close sections land.
 const Landing = () => {
   return (
     <LandingShell>
@@ -12,7 +13,7 @@ const Landing = () => {
         <LandingNav />
         <main>
           <HeroSection />
-          <section className="parse" id="how" aria-label="How it works" />
+          <ParseSection />
           <section className="results" id="results" aria-label="Listings" />
           <section className="close" id="start" aria-label="Start" />
         </main>
