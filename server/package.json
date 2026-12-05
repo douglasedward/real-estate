@@ -11,7 +11,8 @@
     "postprisma:generate": "shx cp node_modules/.prisma/client/index.d.ts ../client/src/types/prismaTypes.d.ts",
     "test": "vitest run",
     "eval:intent": "ts-node src/ai/evalIntent.ts",
-    "seed:photos": "ts-node prisma/uploadSeedPhotos.ts"
+    "seed:photos": "ts-node prisma/uploadSeedPhotos.ts",
+    "seed:generate": "ts-node prisma/generateSeed.ts"
   },
   "author": "Douglas Eduardo",
   "license": "ISC",

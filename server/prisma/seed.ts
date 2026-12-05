@@ -1,6 +1,7 @@
 import { PrismaClient, Prisma } from "@prisma/client";
 import fs from "fs";
 import path from "path";
+import { assertLocalDatabase } from "./seedGuard";
 
 const prisma = new PrismaClient();
 
@@ -76,6 +77,8 @@ async function deleteAllData(orderedFileNames: string[]) {
 }
 
 async function main() {
+  assertLocalDatabase(process.env.DATABASE_URL);
+
   const dataDirectory = path.join(__dirname, "seedData");
 
   const orderedFileNames = [

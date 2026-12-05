@@ -2,91 +2,721 @@
   {
     "id": 1,
     "country": "United States",
-    "city": "Pasadena",
+    "city": "Downtown",
     "state": "CA",
-    "address": "123 Colorado Blvd",
-    "postalCode": "91105",
-    "coordinates": "POINT(-118.144516 34.147785)"
+    "address": "992 S Main St",
+    "postalCode": "90014",
+    "coordinates": "POINT(-118.250592 34.047386)"
   },
   {
     "id": 2,
     "country": "United States",
-    "city": "Santa Monica",
+    "city": "Downtown",
     "state": "CA",
-    "address": "456 Ocean Ave",
-    "postalCode": "90401",
-    "coordinates": "POINT(-118.496513 34.013654)"
+    "address": "4854 E 3rd St",
+    "postalCode": "90012",
+    "coordinates": "POINT(-118.237926 34.052057)"
   },
   {
     "id": 3,
     "country": "United States",
-    "city": "Burbank",
+    "city": "Downtown",
     "state": "CA",
-    "address": "789 Hollywood Way",
-    "postalCode": "91505",
-    "coordinates": "POINT(-118.328661 34.180839)"
+    "address": "131 E 3rd St",
+    "postalCode": "90013",
+    "coordinates": "POINT(-118.258322 34.056153)"
   },
   {
     "id": 4,
     "country": "United States",
-    "city": "Long Beach",
+    "city": "Downtown",
     "state": "CA",
-    "address": "101 Pine Ave",
-    "postalCode": "90802",
-    "coordinates": "POINT(-118.192604 33.766720)"
+    "address": "4243 S Spring St",
+    "postalCode": "90015",
+    "coordinates": "POINT(-118.252362 34.053963)"
   },
   {
     "id": 5,
     "country": "United States",
-    "city": "New York",
-    "state": "NY",
-    "address": "555 Manhattan Ave",
-    "postalCode": "10001",
-    "coordinates": "POINT(-74.005941 40.712784)"
+    "city": "Downtown",
+    "state": "CA",
+    "address": "4136 S Main St",
+    "postalCode": "90017",
+    "coordinates": "POINT(-118.247381 34.049051)"
   },
   {
     "id": 6,
     "country": "United States",
-    "city": "Malibu",
+    "city": "Downtown",
     "state": "CA",
-    "address": "888 Malibu Road",
-    "postalCode": "90265",
-    "coordinates": "POINT(-118.774518 34.025922)"
+    "address": "2852 W 7th St",
+    "postalCode": "90015",
+    "coordinates": "POINT(-118.252869 34.059407)"
   },
   {
     "id": 7,
     "country": "United States",
-    "city": "Glendale",
+    "city": "Downtown",
     "state": "CA",
-    "address": "777 Brand Blvd",
-    "postalCode": "91203",
-    "coordinates": "POINT(-118.254708 34.142508)"
+    "address": "4357 W 7th St",
+    "postalCode": "90012",
+    "coordinates": "POINT(-118.255592 34.056331)"
   },
   {
     "id": 8,
     "country": "United States",
-    "city": "Torrance",
+    "city": "Downtown",
     "state": "CA",
-    "address": "555 Torrance Blvd",
-    "postalCode": "90503",
-    "coordinates": "POINT(-118.352575 33.835849)"
+    "address": "3411 S Spring St",
+    "postalCode": "90012",
+    "coordinates": "POINT(-118.252379 34.041619)"
   },
   {
     "id": 9,
     "country": "United States",
-    "city": "Miami",
-    "state": "FL",
-    "address": "1234 Ocean Dr",
-    "postalCode": "33139",
-    "coordinates": "POINT(-80.130045 25.782551)"
+    "city": "Downtown",
+    "state": "CA",
+    "address": "2992 S Broadway",
+    "postalCode": "90017",
+    "coordinates": "POINT(-118.240423 34.062106)"
   },
   {
     "id": 10,
     "country": "United States",
-    "city": "Beverly Hills",
+    "city": "Downtown",
     "state": "CA",
-    "address": "789 Rodeo Dr",
-    "postalCode": "90210",
-    "coordinates": "POINT(-118.400356 34.073620)"
+    "address": "4829 S Main St",
+    "postalCode": "90013",
+    "coordinates": "POINT(-118.238417 34.041178)"
+  },
+  {
+    "id": 11,
+    "country": "United States",
+    "city": "Downtown",
+    "state": "CA",
+    "address": "4357 W 7th St",
+    "postalCode": "90014",
+    "coordinates": "POINT(-118.254988 34.058658)"
+  },
+  {
+    "id": 12,
+    "country": "United States",
+    "city": "Downtown",
+    "state": "CA",
+    "address": "4839 S Spring St",
+    "postalCode": "90014",
+    "coordinates": "POINT(-118.240313 34.065114)"
+  },
+  {
+    "id": 13,
+    "country": "United States",
+    "city": "Downtown",
+    "state": "CA",
+    "address": "1644 S Hope St",
+    "postalCode": "90014",
+    "coordinates": "POINT(-118.248428 34.055456)"
+  },
+  {
+    "id": 14,
+    "country": "United States",
+    "city": "Downtown",
+    "state": "CA",
+    "address": "4856 S Hope St",
+    "postalCode": "90013",
+    "coordinates": "POINT(-118.230556 34.050685)"
+  },
+  {
+    "id": 15,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "4684 W 6th St",
+    "postalCode": "90006",
+    "coordinates": "POINT(-118.294574 34.069411)"
+  },
+  {
+    "id": 16,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "4084 S Normandie Ave",
+    "postalCode": "90006",
+    "coordinates": "POINT(-118.300246 34.053746)"
+  },
+  {
+    "id": 17,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "2409 W 6th St",
+    "postalCode": "90020",
+    "coordinates": "POINT(-118.313378 34.056644)"
+  },
+  {
+    "id": 18,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "3234 W 6th St",
+    "postalCode": "90020",
+    "coordinates": "POINT(-118.300068 34.053781)"
+  },
+  {
+    "id": 19,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "1361 S Normandie Ave",
+    "postalCode": "90010",
+    "coordinates": "POINT(-118.31019 34.055416)"
+  },
+  {
+    "id": 20,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "3761 S Kingsley Dr",
+    "postalCode": "90005",
+    "coordinates": "POINT(-118.299988 34.070861)"
+  },
+  {
+    "id": 21,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "4819 S Catalina St",
+    "postalCode": "90010",
+    "coordinates": "POINT(-118.293987 34.053761)"
+  },
+  {
+    "id": 22,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "2935 S Catalina St",
+    "postalCode": "90006",
+    "coordinates": "POINT(-118.314295 34.058501)"
+  },
+  {
+    "id": 23,
+    "country": "United States",
+    "city": "Koreatown",
+    "state": "CA",
+    "address": "1058 S Catalina St",
+    "postalCode": "90020",
+    "coordinates": "POINT(-118.294054 34.051546)"
+  },
+  {
+    "id": 24,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "3007 Silver Lake Blvd",
+    "postalCode": "90039",
+    "coordinates": "POINT(-118.258989 34.079532)"
+  },
+  {
+    "id": 25,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "2518 Hyperion Ave",
+    "postalCode": "90039",
+    "coordinates": "POINT(-118.257273 34.090361)"
+  },
+  {
+    "id": 26,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "1117 Griffith Park Blvd",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.265572 34.094302)"
+  },
+  {
+    "id": 27,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "4024 Lucile Ave",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.269746 34.073909)"
+  },
+  {
+    "id": 28,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "2986 Hyperion Ave",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.259593 34.076764)"
+  },
+  {
+    "id": 29,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "4687 Lucile Ave",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.284379 34.084378)"
+  },
+  {
+    "id": 30,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "4945 Silver Lake Blvd",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.271832 34.074506)"
+  },
+  {
+    "id": 31,
+    "country": "United States",
+    "city": "Silver Lake",
+    "state": "CA",
+    "address": "454 Griffith Park Blvd",
+    "postalCode": "90039",
+    "coordinates": "POINT(-118.274571 34.07739)"
+  },
+  {
+    "id": 32,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "3852 Echo Park Ave",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.261209 34.072482)"
+  },
+  {
+    "id": 33,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "2664 Montana St",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.251546 34.080798)"
+  },
+  {
+    "id": 34,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "4152 Logan St",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.257587 34.068813)"
+  },
+  {
+    "id": 35,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "3072 Logan St",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.270087 34.074604)"
+  },
+  {
+    "id": 36,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "698 Montana St",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.262505 34.067707)"
+  },
+  {
+    "id": 37,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "4848 Laguna Ave",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.251033 34.081516)"
+  },
+  {
+    "id": 38,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "1604 Montana St",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.256536 34.06862)"
+  },
+  {
+    "id": 39,
+    "country": "United States",
+    "city": "Echo Park",
+    "state": "CA",
+    "address": "4559 Baxter St",
+    "postalCode": "90026",
+    "coordinates": "POINT(-118.257471 34.07123)"
+  },
+  {
+    "id": 40,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "2456 Pico Blvd",
+    "postalCode": "90402",
+    "coordinates": "POINT(-118.487458 34.005522)"
+  },
+  {
+    "id": 41,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "1649 Montana Ave",
+    "postalCode": "90402",
+    "coordinates": "POINT(-118.495108 34.021698)"
+  },
+  {
+    "id": 42,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "1429 Ocean Ave",
+    "postalCode": "90405",
+    "coordinates": "POINT(-118.478537 34.010981)"
+  },
+  {
+    "id": 43,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "3981 Montana Ave",
+    "postalCode": "90403",
+    "coordinates": "POINT(-118.481566 34.025167)"
+  },
+  {
+    "id": 44,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "2509 Pico Blvd",
+    "postalCode": "90405",
+    "coordinates": "POINT(-118.493999 34.01819)"
+  },
+  {
+    "id": 45,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "704 Ocean Ave",
+    "postalCode": "90402",
+    "coordinates": "POINT(-118.484328 34.016076)"
+  },
+  {
+    "id": 46,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "1871 4th St",
+    "postalCode": "90401",
+    "coordinates": "POINT(-118.491306 34.003644)"
+  },
+  {
+    "id": 47,
+    "country": "United States",
+    "city": "Santa Monica",
+    "state": "CA",
+    "address": "3665 Montana Ave",
+    "postalCode": "90402",
+    "coordinates": "POINT(-118.480791 34.019076)"
+  },
+  {
+    "id": 48,
+    "country": "United States",
+    "city": "Venice",
+    "state": "CA",
+    "address": "2547 Electric Ave",
+    "postalCode": "90291",
+    "coordinates": "POINT(-118.483678 33.98648)"
+  },
+  {
+    "id": 49,
+    "country": "United States",
+    "city": "Venice",
+    "state": "CA",
+    "address": "2968 Venice Blvd",
+    "postalCode": "90291",
+    "coordinates": "POINT(-118.463869 33.985147)"
+  },
+  {
+    "id": 50,
+    "country": "United States",
+    "city": "Venice",
+    "state": "CA",
+    "address": "4243 Venice Blvd",
+    "postalCode": "90291",
+    "coordinates": "POINT(-118.458958 33.980808)"
+  },
+  {
+    "id": 51,
+    "country": "United States",
+    "city": "Venice",
+    "state": "CA",
+    "address": "320 Abbot Kinney Blvd",
+    "postalCode": "90291",
+    "coordinates": "POINT(-118.47372 33.995064)"
+  },
+  {
+    "id": 52,
+    "country": "United States",
+    "city": "Venice",
+    "state": "CA",
+    "address": "3891 Venice Blvd",
+    "postalCode": "90291",
+    "coordinates": "POINT(-118.465272 33.976059)"
+  },
+  {
+    "id": 53,
+    "country": "United States",
+    "city": "Venice",
+    "state": "CA",
+    "address": "3791 Main St",
+    "postalCode": "90291",
+    "coordinates": "POINT(-118.465339 33.981603)"
+  },
+  {
+    "id": 54,
+    "country": "United States",
+    "city": "Venice",
+    "state": "CA",
+    "address": "141 Main St",
+    "postalCode": "90291",
+    "coordinates": "POINT(-118.473191 33.996073)"
+  },
+  {
+    "id": 55,
+    "country": "United States",
+    "city": "Pasadena",
+    "state": "CA",
+    "address": "4814 N Los Robles Ave",
+    "postalCode": "91101",
+    "coordinates": "POINT(-118.137996 34.160812)"
+  },
+  {
+    "id": 56,
+    "country": "United States",
+    "city": "Pasadena",
+    "state": "CA",
+    "address": "3778 N Los Robles Ave",
+    "postalCode": "91106",
+    "coordinates": "POINT(-118.147269 34.157774)"
+  },
+  {
+    "id": 57,
+    "country": "United States",
+    "city": "Pasadena",
+    "state": "CA",
+    "address": "4529 E California Blvd",
+    "postalCode": "91103",
+    "coordinates": "POINT(-118.144121 34.161045)"
+  },
+  {
+    "id": 58,
+    "country": "United States",
+    "city": "Pasadena",
+    "state": "CA",
+    "address": "3640 S Marengo Ave",
+    "postalCode": "91101",
+    "coordinates": "POINT(-118.145134 34.163991)"
+  },
+  {
+    "id": 59,
+    "country": "United States",
+    "city": "Pasadena",
+    "state": "CA",
+    "address": "1489 S Marengo Ave",
+    "postalCode": "91103",
+    "coordinates": "POINT(-118.143435 34.150556)"
+  },
+  {
+    "id": 60,
+    "country": "United States",
+    "city": "Pasadena",
+    "state": "CA",
+    "address": "4271 N Los Robles Ave",
+    "postalCode": "91106",
+    "coordinates": "POINT(-118.160306 34.157127)"
+  },
+  {
+    "id": 61,
+    "country": "United States",
+    "city": "Pasadena",
+    "state": "CA",
+    "address": "4245 N Los Robles Ave",
+    "postalCode": "91101",
+    "coordinates": "POINT(-118.135501 34.155173)"
+  },
+  {
+    "id": 62,
+    "country": "United States",
+    "city": "West Hollywood",
+    "state": "CA",
+    "address": "1616 N Fairfax Ave",
+    "postalCode": "90046",
+    "coordinates": "POINT(-118.365145 34.084728)"
+  },
+  {
+    "id": 63,
+    "country": "United States",
+    "city": "West Hollywood",
+    "state": "CA",
+    "address": "4458 N Kings Rd",
+    "postalCode": "90069",
+    "coordinates": "POINT(-118.3681 34.085254)"
+  },
+  {
+    "id": 64,
+    "country": "United States",
+    "city": "West Hollywood",
+    "state": "CA",
+    "address": "1856 N Fairfax Ave",
+    "postalCode": "90046",
+    "coordinates": "POINT(-118.35782 34.081737)"
+  },
+  {
+    "id": 65,
+    "country": "United States",
+    "city": "West Hollywood",
+    "state": "CA",
+    "address": "499 N Kings Rd",
+    "postalCode": "90048",
+    "coordinates": "POINT(-118.374137 34.092499)"
+  },
+  {
+    "id": 66,
+    "country": "United States",
+    "city": "West Hollywood",
+    "state": "CA",
+    "address": "3093 N Fairfax Ave",
+    "postalCode": "90069",
+    "coordinates": "POINT(-118.374189 34.08686)"
+  },
+  {
+    "id": 67,
+    "country": "United States",
+    "city": "West Hollywood",
+    "state": "CA",
+    "address": "4479 N Crescent Heights Blvd",
+    "postalCode": "90048",
+    "coordinates": "POINT(-118.372575 34.096025)"
+  },
+  {
+    "id": 68,
+    "country": "United States",
+    "city": "West Hollywood",
+    "state": "CA",
+    "address": "2118 Santa Monica Blvd",
+    "postalCode": "90069",
+    "coordinates": "POINT(-118.364556 34.099334)"
+  },
+  {
+    "id": 69,
+    "country": "United States",
+    "city": "Highland Park",
+    "state": "CA",
+    "address": "4044 York Blvd",
+    "postalCode": "90042",
+    "coordinates": "POINT(-118.179998 34.10955)"
+  },
+  {
+    "id": 70,
+    "country": "United States",
+    "city": "Highland Park",
+    "state": "CA",
+    "address": "2414 Aldama St",
+    "postalCode": "90042",
+    "coordinates": "POINT(-118.183519 34.119243)"
+  },
+  {
+    "id": 71,
+    "country": "United States",
+    "city": "Highland Park",
+    "state": "CA",
+    "address": "102 Avenue 56",
+    "postalCode": "90042",
+    "coordinates": "POINT(-118.177383 34.113612)"
+  },
+  {
+    "id": 72,
+    "country": "United States",
+    "city": "Highland Park",
+    "state": "CA",
+    "address": "995 Aldama St",
+    "postalCode": "90042",
+    "coordinates": "POINT(-118.192823 34.101076)"
+  },
+  {
+    "id": 73,
+    "country": "United States",
+    "city": "Highland Park",
+    "state": "CA",
+    "address": "4945 Monte Vista St",
+    "postalCode": "90042",
+    "coordinates": "POINT(-118.186899 34.12096)"
+  },
+  {
+    "id": 74,
+    "country": "United States",
+    "city": "Highland Park",
+    "state": "CA",
+    "address": "2102 Avenue 56",
+    "postalCode": "90042",
+    "coordinates": "POINT(-118.18539 34.121237)"
+  },
+  {
+    "id": 75,
+    "country": "United States",
+    "city": "Culver City",
+    "state": "CA",
+    "address": "2900 Overland Ave",
+    "postalCode": "90232",
+    "coordinates": "POINT(-118.411825 34.017105)"
+  },
+  {
+    "id": 76,
+    "country": "United States",
+    "city": "Culver City",
+    "state": "CA",
+    "address": "4451 Culver Blvd",
+    "postalCode": "90230",
+    "coordinates": "POINT(-118.388731 34.015981)"
+  },
+  {
+    "id": 77,
+    "country": "United States",
+    "city": "Culver City",
+    "state": "CA",
+    "address": "1972 Main St",
+    "postalCode": "90232",
+    "coordinates": "POINT(-118.409982 34.015585)"
+  },
+  {
+    "id": 78,
+    "country": "United States",
+    "city": "Culver City",
+    "state": "CA",
+    "address": "423 Motor Ave",
+    "postalCode": "90232",
+    "coordinates": "POINT(-118.389027 34.018191)"
+  },
+  {
+    "id": 79,
+    "country": "United States",
+    "city": "Culver City",
+    "state": "CA",
+    "address": "2163 Culver Blvd",
+    "postalCode": "90230",
+    "coordinates": "POINT(-118.385554 34.021805)"
+  },
+  {
+    "id": 80,
+    "country": "United States",
+    "city": "Culver City",
+    "state": "CA",
+    "address": "749 Washington Blvd",
+    "postalCode": "90230",
+    "coordinates": "POINT(-118.408662 34.027579)"
   }
 ]
