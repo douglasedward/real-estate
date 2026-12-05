@@ -141,7 +141,14 @@ export default function OpeningSequence({
           .to("#ask-hero", { opacity: 1, duration: 0.6 }, "wipe+=.35")
           .add(travel, "wipe")
           .from(".hero-title .line > span", { yPercent: 110, duration: 1.15, stagger: 0.1, ease: "expo.out" }, "wipe+=.55")
-          .from([".hero-sub", ".nav", ".hero-foot"], { opacity: 0, y: 18, duration: 0.9, stagger: 0.08, ease: "power3.out" }, "wipe+=.8");
+          // clearProps hands the nav back to its CSS: .nav has a transform
+          // transition, and an inline transform left behind would both sit
+          // 18 px low and override .nav.hide.
+          .from(
+            [".hero-sub", ".nav", ".hero-foot"],
+            { opacity: 0, y: 18, duration: 0.9, stagger: 0.08, ease: "power3.out", clearProps: "transform,opacity" },
+            "wipe+=.8"
+          );
       });
 
     Promise.race([document.fonts?.ready, wait(FONT_WAIT_MS)]).then(() => {

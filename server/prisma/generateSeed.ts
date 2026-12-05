@@ -6,6 +6,7 @@ import path from "path";
 import type { Amenity, Highlight, PropertyType } from "@prisma/client";
 import {
   DEMO_MATCHES_IN_DOWNTOWN,
+  DEMO_NEAR_MISSES,
   NEIGHBOURHOODS,
   type Neighbourhood,
 } from "./neighbourhoods";
@@ -186,6 +187,9 @@ const main = () => {
   const locations: object[] = [];
   const properties: object[] = [];
   let demoCount = 0;
+  const misses = new Map(
+    Object.entries(DEMO_NEAR_MISSES).map(([name, list]) => [name, [...list]])
+  );
   const postedFrom = Date.UTC(2026, 8, 1);
   const postedTo = Date.UTC(2026, 11, 1);
 
@@ -203,15 +207,21 @@ const main = () => {
       const demo =
         n.name === "Downtown" && type === "Apartment" && demoCount < DEMO_MATCHES_IN_DOWNTOWN;
       if (demo) demoCount++;
+      const miss = !demo && type === "Apartment" ? misses.get(n.name)?.shift() : undefined;
+      const near = demo || miss !== undefined;
 
-      const beds = demo ? 2 : bedsFor(type);
+      const beds = near ? (miss === "beds" ? 1 : 2) : bedsFor(type);
       const baths = bathsFor(beds, type);
       const sqft = sqftFor(beds, type);
-      const price = demo ? roundTo(between(1650, 1990), 25) : priceFor(n, beds, type);
-      const pets = demo ? true : chance(0.47);
+      const price = near
+        ? miss === "price"
+          ? roundTo(between(2150, 2400), 25)
+          : roundTo(between(1650, 1990), 25)
+        : priceFor(n, beds, type);
+      const pets = near ? miss !== "pets" : chance(0.47);
 
       const highlights = new Set<Highlight>();
-      if (demo || chance(n.odds.quiet)) highlights.add("QuietNeighborhood");
+      if (near ? miss !== "quiet" : chance(n.odds.quiet)) highlights.add("QuietNeighborhood");
       if (chance(n.odds.transit)) highlights.add("CloseToTransit");
       if (chance(n.odds.view)) highlights.add("GreatView");
       if (chance(n.odds.renovated)) highlights.add("RecentlyRenovated");
@@ -223,7 +233,7 @@ const main = () => {
       // Shared gyms belong to buildings, not standalone homes.
       if (!["Apartment", "Rooms", "Townhouse"].includes(type)) amenities.delete("Gym");
 
-      const coordinates = scatter(n.center, demo ? 1.5 : n.spreadKm);
+      const coordinates = scatter(n.center, near && miss !== "place" ? 1.5 : n.spreadKm);
       const street = pick(n.streets);
       const cover = pickCover(type, n.name);
       const fitting = shuffle(interiors.filter((p) => p.fits.includes(type)));

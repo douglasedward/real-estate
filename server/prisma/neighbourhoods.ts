@@ -20,7 +20,7 @@ export const NEIGHBOURHOODS: Neighbourhood[] = [
     name: "Downtown",
     center: [-118.2437, 34.0522],
     spreadKm: 1.6,
-    count: 14,
+    count: 15,
     postalCodes: ["90012", "90013", "90014", "90015", "90017", "90071"],
     streets: ["S Spring St", "S Broadway", "W 7th St", "S Hope St", "S Main St", "E 3rd St"],
     priceBand: [1600, 3800],
@@ -152,3 +152,12 @@ export const NEIGHBOURHOODS: Neighbourhood[] = [
 // These Downtown listings are generated to match it, so the landing page shows
 // a believable result count for its opening sentence.
 export const DEMO_MATCHES_IN_DOWNTOWN = 10;
+
+// Near misses: homes that match the demo sentence on every criterion but one,
+// so removing any one of its filters on /search changes the count. "place"
+// misses sit outside the 3 km Downtown radius.
+export type DemoMiss = "beds" | "price" | "quiet" | "pets" | "place";
+export const DEMO_NEAR_MISSES: Record<string, DemoMiss[]> = {
+  Downtown: ["beds", "price", "quiet", "pets"],
+  Koreatown: ["place"],
+};

@@ -51,14 +51,19 @@ const share = (pred: (p: SeedProperty) => boolean) =>
 
 // The demo sentence: "a quiet 2-bed near downtown under $2k, dog friendly".
 const DOWNTOWN: [number, number] = [-118.2437, 34.0522];
-const demoMatches = properties.filter(
-  (p) =>
-    p.beds >= 2 &&
-    p.pricePerMonth <= 2000 &&
-    p.highlights.includes("QuietNeighborhood") &&
-    p.isPetsAllowed &&
-    haversineKm(point(locationOf(p).coordinates), DOWNTOWN) <= 3
-);
+const DEMO_CRITERIA = {
+  beds: (p: SeedProperty) => p.beds >= 2,
+  price: (p: SeedProperty) => p.pricePerMonth <= 2000,
+  quiet: (p: SeedProperty) => p.highlights.includes("QuietNeighborhood"),
+  pets: (p: SeedProperty) => p.isPetsAllowed,
+  place: (p: SeedProperty) => haversineKm(point(locationOf(p).coordinates), DOWNTOWN) <= 3,
+};
+type Criterion = keyof typeof DEMO_CRITERIA;
+const matchingAllBut = (skip?: Criterion) =>
+  properties.filter((p) =>
+    (Object.keys(DEMO_CRITERIA) as Criterion[]).every((c) => c === skip || DEMO_CRITERIA[c](p))
+  );
+const demoMatches = matchingAllBut();
 
 describe("seed data", () => {
   it("has 75-85 properties with contiguous ids, one location each", () => {
@@ -72,6 +77,15 @@ describe("seed data", () => {
     expect(demoMatches.length).toBeGreaterThanOrEqual(8);
     expect(demoMatches.length).toBeLessThanOrEqual(30);
   });
+
+  // Each chip the demo sentence produces must change the count on /search when
+  // it is removed, or the filters look like they do nothing.
+  it.each(Object.keys(DEMO_CRITERIA) as Criterion[])(
+    "dropping the demo's %s criterion adds matches",
+    (criterion) => {
+      expect(matchingAllBut(criterion).length).toBeGreaterThan(demoMatches.length);
+    }
+  );
 
   it.each(["QuietNeighborhood", "CloseToTransit", "RecentlyRenovated", "GreatView"])(
     "%s on at least 20% of listings",

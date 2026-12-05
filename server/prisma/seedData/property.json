@@ -1,39 +1,38 @@
 [
   {
     "id": 1,
-    "name": "Two-bedroom apartment on S Main St",
-    "description": "A two-bedroom apartment in Downtown, about 1,105 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has hardwood floors. Dogs and cats are welcome.",
-    "pricePerMonth": 1900,
-    "securityDeposit": 1900,
-    "applicationFee": 55,
+    "name": "Two-bedroom apartment on S Spring St",
+    "description": "A two-bedroom apartment in Downtown, about 926 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a walk-in closet. Dogs and cats are welcome.",
+    "pricePerMonth": 1775,
+    "securityDeposit": 1775,
+    "applicationFee": 60,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-19.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-06.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-10.jpg"
     ],
     "amenities": [
-      "Microwave",
       "Refrigerator",
-      "WiFi",
-      "HardwoodFloors",
+      "HighSpeedInternet",
+      "Microwave",
+      "WalkInClosets",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
+      "GreatView",
       "RecentlyRenovated",
       "TubShower",
-      "WasherDryer",
-      "HighSpeedInternetAccess"
+      "Heating"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": false,
     "beds": 2,
-    "baths": 1,
-    "squareFeet": 1105,
+    "baths": 2,
+    "squareFeet": 926,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-23T15:32:31.182Z",
+    "postedDate": "2026-10-31T03:25:35.174Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 1,
@@ -41,38 +40,37 @@
   },
   {
     "id": 2,
-    "name": "Two-bedroom apartment on E 3rd St",
-    "description": "A two-bedroom apartment in Downtown, about 1,103 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a walk-in closet, hardwood floors, air conditioning and a parking space. Dogs and cats are welcome.",
-    "pricePerMonth": 1900,
-    "securityDeposit": 1900,
-    "applicationFee": 40,
+    "name": "Two-bedroom apartment on S Spring St",
+    "description": "A two-bedroom apartment in Downtown, about 1,180 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a parking space, a dishwasher and hardwood floors. Dogs and cats are welcome.",
+    "pricePerMonth": 1700,
+    "securityDeposit": 1700,
+    "applicationFee": 35,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-37.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-07.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg"
     ],
     "amenities": [
-      "WalkInClosets",
-      "WiFi",
-      "HardwoodFloors",
-      "AirConditioning",
       "Parking",
+      "Dishwasher",
+      "HardwoodFloors",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
+      "GreatView",
       "RecentlyRenovated",
-      "WasherDryer"
+      "Intercom"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": true,
     "beds": 2,
     "baths": 2,
-    "squareFeet": 1103,
+    "squareFeet": 1180,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-03T20:16:49.446Z",
+    "postedDate": "2026-09-21T21:31:39.733Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 2,
@@ -80,37 +78,39 @@
   },
   {
     "id": 3,
-    "name": "Two-bedroom apartment on E 3rd St",
-    "description": "A two-bedroom apartment in Downtown, about 882 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has hardwood floors, a parking space, an in-unit washer and dryer and a dishwasher. Dogs and cats are welcome.",
-    "pricePerMonth": 1975,
-    "securityDeposit": 1975,
-    "applicationFee": 75,
+    "name": "Two-bedroom apartment on S Broadway",
+    "description": "A two-bedroom apartment in Downtown, about 1,108 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a dishwasher, an in-unit washer and dryer, a walk-in closet and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 1925,
+    "securityDeposit": 1925,
+    "applicationFee": 55,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-12.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
-      "Parking",
-      "WasherDryer",
+      "WiFi",
+      "Microwave",
       "Dishwasher",
+      "WasherDryer",
+      "WalkInClosets",
+      "Gym",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
       "GreatView",
-      "SmokeFree",
-      "WasherDryer"
+      "WasherDryer",
+      "AirConditioning"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": true,
+    "isParkingIncluded": false,
     "beds": 2,
-    "baths": 1,
-    "squareFeet": 882,
+    "baths": 2,
+    "squareFeet": 1108,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-14T19:31:12.002Z",
+    "postedDate": "2026-11-14T16:44:04.969Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 3,
@@ -118,30 +118,29 @@
   },
   {
     "id": 4,
-    "name": "Two-bedroom apartment on S Spring St",
-    "description": "A two-bedroom apartment in Downtown, about 1,178 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has hardwood floors, a dishwasher and air conditioning. Dogs and cats are welcome.",
-    "pricePerMonth": 1675,
-    "securityDeposit": 1675,
-    "applicationFee": 35,
+    "name": "Two-bedroom apartment on S Hope St",
+    "description": "A two-bedroom apartment in Downtown, about 1,087 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a shared gym, hardwood floors, a walk-in closet and air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 1900,
+    "securityDeposit": 1900,
+    "applicationFee": 70,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-27.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg",
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-06.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-07.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg"
     ],
     "amenities": [
-      "WiFi",
-      "HighSpeedInternet",
+      "Gym",
       "HardwoodFloors",
-      "Dishwasher",
+      "WalkInClosets",
       "AirConditioning",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
+      "GreatView",
       "RecentlyRenovated",
-      "Heating",
       "SmokeFree",
       "TubShower"
     ],
@@ -149,9 +148,9 @@
     "isParkingIncluded": false,
     "beds": 2,
     "baths": 2,
-    "squareFeet": 1178,
+    "squareFeet": 1087,
     "propertyType": "Apartment",
-    "postedDate": "2026-11-23T11:10:11.934Z",
+    "postedDate": "2026-11-22T04:29:40.763Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 4,
@@ -159,38 +158,36 @@
   },
   {
     "id": 5,
-    "name": "Two-bedroom apartment on S Main St",
-    "description": "A two-bedroom apartment in Downtown, about 983 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has an in-unit washer and dryer and a walk-in closet. Dogs and cats are welcome.",
+    "name": "Two-bedroom apartment on W 7th St",
+    "description": "A two-bedroom apartment in Downtown, about 1,056 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has hardwood floors and air conditioning. Dogs and cats are welcome.",
     "pricePerMonth": 1750,
     "securityDeposit": 1750,
-    "applicationFee": 65,
+    "applicationFee": 75,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-22.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg"
     ],
     "amenities": [
-      "Microwave",
-      "WiFi",
-      "WasherDryer",
-      "HighSpeedInternet",
-      "WalkInClosets",
+      "HardwoodFloors",
+      "AirConditioning",
+      "Refrigerator",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
-      "RecentlyRenovated",
-      "Heating"
+      "GreatView",
+      "TubShower"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": false,
     "beds": 2,
-    "baths": 2,
-    "squareFeet": 983,
+    "baths": 1,
+    "squareFeet": 1056,
     "propertyType": "Apartment",
-    "postedDate": "2026-11-26T06:29:01.362Z",
+    "postedDate": "2026-09-10T23:38:24.171Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 5,
@@ -198,38 +195,36 @@
   },
   {
     "id": 6,
-    "name": "Two-bedroom apartment on W 7th St",
-    "description": "A two-bedroom apartment in Downtown, about 1,153 sq ft. It sits on a quiet residential street. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a shared gym. Dogs and cats are welcome.",
-    "pricePerMonth": 1975,
-    "securityDeposit": 1975,
-    "applicationFee": 50,
+    "name": "Two-bedroom apartment on S Main St",
+    "description": "A two-bedroom apartment in Downtown, about 1,048 sq ft. It sits on a quiet residential street. It has a parking space, a shared gym and hardwood floors. Dogs and cats are welcome.",
+    "pricePerMonth": 1900,
+    "securityDeposit": 1900,
+    "applicationFee": 60,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-09.jpg"
     ],
     "amenities": [
-      "Gym",
-      "Microwave",
+      "Parking",
       "Refrigerator",
       "HighSpeedInternet",
-      "WiFi",
+      "Gym",
+      "HardwoodFloors",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
-      "CloseToTransit",
-      "Intercom",
-      "HighSpeedInternetAccess"
+      "Heating"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": false,
+    "isParkingIncluded": true,
     "beds": 2,
     "baths": 1,
-    "squareFeet": 1153,
+    "squareFeet": 1048,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-23T17:04:39.798Z",
+    "postedDate": "2026-09-22T12:29:03.625Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 6,
@@ -237,38 +232,39 @@
   },
   {
     "id": 7,
-    "name": "Two-bedroom apartment on W 7th St",
-    "description": "A two-bedroom apartment in Downtown, about 1,036 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has an in-unit washer and dryer, a parking space and a shared gym. Dogs and cats are welcome.",
-    "pricePerMonth": 1775,
-    "securityDeposit": 1775,
-    "applicationFee": 75,
+    "name": "Two-bedroom apartment on S Spring St",
+    "description": "A two-bedroom apartment in Downtown, about 1,092 sq ft. It sits on a quiet residential street. Pershing Square and 7th St/Metro Center stations are a short walk away. It has an in-unit washer and dryer, a shared gym, hardwood floors and a parking space. Dogs and cats are welcome.",
+    "pricePerMonth": 1900,
+    "securityDeposit": 1900,
+    "applicationFee": 50,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-42.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-09.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
     ],
     "amenities": [
       "WasherDryer",
-      "WiFi",
-      "Microwave",
-      "Parking",
       "Gym",
+      "HardwoodFloors",
+      "Parking",
+      "Refrigerator",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
-      "GreatView",
+      "TubShower",
       "HighSpeedInternetAccess",
-      "WasherDryer"
+      "Heating"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": true,
     "beds": 2,
-    "baths": 1,
-    "squareFeet": 1036,
+    "baths": 2,
+    "squareFeet": 1092,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-30T08:10:26.788Z",
+    "postedDate": "2026-10-20T10:03:14.826Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 7,
@@ -276,35 +272,40 @@
   },
   {
     "id": 8,
-    "name": "Two-bedroom apartment on S Spring St",
-    "description": "A two-bedroom apartment in Downtown, about 1,141 sq ft. It sits on a quiet residential street. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a parking space, a walk-in closet and a shared gym. Dogs and cats are welcome.",
-    "pricePerMonth": 1700,
-    "securityDeposit": 1700,
-    "applicationFee": 35,
+    "name": "Two-bedroom apartment on S Broadway",
+    "description": "A two-bedroom apartment in Downtown, about 1,038 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has a walk-in closet, a parking space and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 1825,
+    "securityDeposit": 1825,
+    "applicationFee": 60,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-46.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg"
     ],
     "amenities": [
+      "Refrigerator",
+      "WalkInClosets",
       "Microwave",
       "Parking",
-      "WalkInClosets",
+      "WiFi",
       "Gym",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
-      "CloseToTransit",
-      "AirConditioning"
+      "RecentlyRenovated",
+      "AirConditioning",
+      "Heating",
+      "WasherDryer"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": true,
     "beds": 2,
-    "baths": 2,
-    "squareFeet": 1141,
+    "baths": 1,
+    "squareFeet": 1038,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-22T07:40:10.774Z",
+    "postedDate": "2026-10-03T04:44:19.084Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 8,
@@ -312,38 +313,39 @@
   },
   {
     "id": 9,
-    "name": "Two-bedroom apartment on S Broadway",
-    "description": "A two-bedroom apartment in Downtown, about 907 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a shared gym, a parking space and hardwood floors. Dogs and cats are welcome.",
-    "pricePerMonth": 1675,
-    "securityDeposit": 1675,
-    "applicationFee": 65,
+    "name": "Two-bedroom apartment on W 7th St",
+    "description": "A two-bedroom apartment in Downtown, about 1,097 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has an in-unit washer and dryer, a shared gym and hardwood floors. Dogs and cats are welcome.",
+    "pricePerMonth": 1775,
+    "securityDeposit": 1775,
+    "applicationFee": 45,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-18.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg"
     ],
     "amenities": [
-      "Microwave",
-      "Gym",
-      "Parking",
-      "HardwoodFloors",
       "WiFi",
       "Refrigerator",
+      "WasherDryer",
+      "Gym",
+      "HardwoodFloors",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
+      "GreatView",
       "RecentlyRenovated",
-      "SmokeFree"
+      "WasherDryer"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": true,
+    "isParkingIncluded": false,
     "beds": 2,
-    "baths": 1,
-    "squareFeet": 907,
+    "baths": 2,
+    "squareFeet": 1097,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-24T18:22:08.108Z",
+    "postedDate": "2026-10-06T14:16:41.576Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 9,
@@ -351,38 +353,39 @@
   },
   {
     "id": 10,
-    "name": "Two-bedroom apartment on S Main St",
-    "description": "A two-bedroom apartment in Downtown, about 1,092 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has hardwood floors, a shared gym, an in-unit washer and dryer, air conditioning and a dishwasher. Dogs and cats are welcome.",
-    "pricePerMonth": 1900,
-    "securityDeposit": 1900,
-    "applicationFee": 55,
+    "name": "Two-bedroom apartment on S Broadway",
+    "description": "A two-bedroom apartment in Downtown, about 890 sq ft. It sits on a quiet residential street. Pershing Square and 7th St/Metro Center stations are a short walk away. It has an in-unit washer and dryer, a parking space, a shared gym, hardwood floors, air conditioning and a dishwasher. Dogs and cats are welcome.",
+    "pricePerMonth": 1725,
+    "securityDeposit": 1725,
+    "applicationFee": 50,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-10.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
-      "Gym",
       "WasherDryer",
+      "Parking",
+      "Gym",
+      "HardwoodFloors",
       "AirConditioning",
       "Dishwasher",
-      "Refrigerator",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "CloseToTransit",
-      "GreatView",
-      "WasherDryer"
+      "WasherDryer",
+      "Heating"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": false,
+    "isParkingIncluded": true,
     "beds": 2,
     "baths": 1,
-    "squareFeet": 1092,
+    "squareFeet": 890,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-06T13:22:13.149Z",
+    "postedDate": "2026-09-28T13:21:10.003Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 10,
@@ -390,27 +393,30 @@
   },
   {
     "id": 11,
-    "name": "One-bedroom apartment on W 7th St",
-    "description": "A one-bedroom apartment in Downtown, about 676 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has hardwood floors. Dogs and cats are welcome.",
-    "pricePerMonth": 2225,
-    "securityDeposit": 2225,
-    "applicationFee": 50,
+    "name": "One-bedroom apartment on S Hope St",
+    "description": "A one-bedroom apartment in Downtown, about 676 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a shared gym, an in-unit washer and dryer and a walk-in closet. Dogs and cats are welcome.",
+    "pricePerMonth": 1925,
+    "securityDeposit": 1925,
+    "applicationFee": 70,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-47.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg"
     ],
     "amenities": [
-      "Microwave",
-      "HardwoodFloors",
       "Refrigerator",
+      "Gym",
+      "WasherDryer",
+      "WalkInClosets",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
-      "RecentlyRenovated",
+      "CloseToTransit",
+      "GreatView",
       "HighSpeedInternetAccess",
-      "Heating"
+      "SmokeFree"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": false,
@@ -418,7 +424,7 @@
     "baths": 1,
     "squareFeet": 676,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-19T12:51:42.217Z",
+    "postedDate": "2026-10-14T04:06:34.218Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 11,
@@ -426,37 +432,35 @@
   },
   {
     "id": 12,
-    "name": "Two-bedroom apartment on S Spring St",
-    "description": "A two-bedroom apartment in Downtown, about 1,102 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. It has hardwood floors, a parking space, a shared gym and air conditioning. Dogs and cats are welcome.",
-    "pricePerMonth": 2575,
-    "securityDeposit": 2575,
-    "applicationFee": 65,
+    "name": "Two-bedroom apartment on S Hope St",
+    "description": "A two-bedroom apartment in Downtown, about 1,175 sq ft. It sits on a quiet residential street. The main windows look out over the downtown skyline. It has hardwood floors, a dishwasher and air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 2350,
+    "securityDeposit": 2350,
+    "applicationFee": 70,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-40.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
     ],
     "amenities": [
       "HardwoodFloors",
-      "Parking",
-      "Gym",
+      "Dishwasher",
+      "WiFi",
       "AirConditioning",
-      "Microwave",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "GreatView",
-      "Intercom",
-      "WasherDryer"
+      "Heating"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": true,
+    "isParkingIncluded": false,
     "beds": 2,
-    "baths": 2,
-    "squareFeet": 1102,
+    "baths": 1,
+    "squareFeet": 1175,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-20T19:25:05.757Z",
+    "postedDate": "2026-11-26T03:42:57.348Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 12,
@@ -464,38 +468,38 @@
   },
   {
     "id": 13,
-    "name": "Room in a shared apartment on S Hope St",
-    "description": "A private bedroom in a shared apartment in Downtown, about 227 sq ft, with a shared kitchen and living room. It sits on a quiet residential street. Pershing Square and 7th St/Metro Center stations are a short walk away. It has hardwood floors, a parking space, a shared gym and air conditioning. No pets, please.",
-    "pricePerMonth": 1450,
-    "securityDeposit": 1450,
+    "name": "Two-bedroom apartment on S Spring St",
+    "description": "A two-bedroom apartment in Downtown, about 1,111 sq ft. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a walk-in closet and a parking space. Dogs and cats are welcome.",
+    "pricePerMonth": 1825,
+    "securityDeposit": 1825,
     "applicationFee": 50,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-23.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
-      "Parking",
+      "WiFi",
       "Refrigerator",
-      "Gym",
-      "AirConditioning",
-      "Microwave"
+      "WalkInClosets",
+      "Parking",
+      "PetsAllowed"
     ],
     "highlights": [
-      "QuietNeighborhood",
       "CloseToTransit",
-      "Intercom",
-      "WasherDryer"
+      "GreatView",
+      "Heating",
+      "AirConditioning",
+      "Intercom"
     ],
-    "isPetsAllowed": false,
+    "isPetsAllowed": true,
     "isParkingIncluded": true,
-    "beds": 1,
+    "beds": 2,
     "baths": 1,
-    "squareFeet": 227,
-    "propertyType": "Rooms",
-    "postedDate": "2026-09-16T03:02:06.287Z",
+    "squareFeet": 1111,
+    "propertyType": "Apartment",
+    "postedDate": "2026-10-11T11:51:21.888Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 13,
@@ -503,38 +507,38 @@
   },
   {
     "id": 14,
-    "name": "Two-bedroom apartment on S Hope St",
-    "description": "A two-bedroom apartment in Downtown, about 1,101 sq ft. Pershing Square and 7th St/Metro Center stations are a short walk away. It has a walk-in closet, a parking space, a dishwasher and air conditioning. Dogs and cats are welcome.",
-    "pricePerMonth": 2625,
-    "securityDeposit": 2625,
-    "applicationFee": 65,
+    "name": "Room in a shared apartment on S Hope St",
+    "description": "A private bedroom in a shared apartment in Downtown, about 204 sq ft, with a shared kitchen and living room. The main windows look out over the downtown skyline. Pershing Square and 7th St/Metro Center stations are a short walk away. It has hardwood floors, a dishwasher, an in-unit washer and dryer and a shared gym. No pets, please.",
+    "pricePerMonth": 1350,
+    "securityDeposit": 1350,
+    "applicationFee": 45,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-49.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-11.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-24.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg"
     ],
     "amenities": [
-      "WalkInClosets",
+      "WiFi",
+      "HardwoodFloors",
       "Refrigerator",
-      "Parking",
       "Dishwasher",
-      "AirConditioning",
-      "HighSpeedInternet",
-      "PetsAllowed"
+      "WasherDryer",
+      "Gym"
     ],
     "highlights": [
       "CloseToTransit",
+      "GreatView",
       "Intercom",
-      "Heating"
+      "WasherDryer",
+      "AirConditioning"
     ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 2,
-    "baths": 2,
-    "squareFeet": 1101,
-    "propertyType": "Apartment",
-    "postedDate": "2026-09-17T23:47:02.614Z",
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 204,
+    "propertyType": "Rooms",
+    "postedDate": "2026-09-19T00:56:30.752Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 14,
@@ -542,37 +546,36 @@
   },
   {
     "id": 15,
-    "name": "Three-bedroom apartment on W 6th St",
-    "description": "A three-bedroom apartment in Koreatown, about 1,303 sq ft. The main windows look out over the Hollywood Hills. It has a dishwasher and a walk-in closet. Dogs and cats are welcome.",
-    "pricePerMonth": 2400,
-    "securityDeposit": 2400,
-    "applicationFee": 45,
+    "name": "Two-bedroom apartment on S Broadway",
+    "description": "A two-bedroom apartment in Downtown, about 1,086 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Pershing Square and 7th St/Metro Center stations are a short walk away. It has an in-unit washer and dryer and a walk-in closet. No pets, please.",
+    "pricePerMonth": 1925,
+    "securityDeposit": 1925,
+    "applicationFee": 70,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-24.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-49.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-04.jpg"
     ],
     "amenities": [
-      "Dishwasher",
-      "WiFi",
-      "Refrigerator",
-      "Microwave",
+      "WasherDryer",
       "WalkInClosets",
-      "PetsAllowed"
+      "HighSpeedInternet"
     ],
     "highlights": [
-      "GreatView",
-      "Heating",
+      "QuietNeighborhood",
+      "CloseToTransit",
+      "RecentlyRenovated",
       "WasherDryer",
-      "TubShower"
+      "SmokeFree",
+      "Heating"
     ],
-    "isPetsAllowed": true,
+    "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 3,
+    "beds": 2,
     "baths": 2,
-    "squareFeet": 1303,
+    "squareFeet": 1086,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-01T04:39:50.239Z",
+    "postedDate": "2026-11-07T17:40:25.356Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 15,
@@ -580,37 +583,36 @@
   },
   {
     "id": 16,
-    "name": "Three-bedroom apartment on S Normandie Ave",
-    "description": "A three-bedroom apartment in Koreatown, about 1,302 sq ft. It has a parking space, hardwood floors, a shared gym and an in-unit washer and dryer. Dogs and cats are welcome.",
-    "pricePerMonth": 2225,
-    "securityDeposit": 2225,
-    "applicationFee": 35,
+    "name": "Two-bedroom apartment on S Kingsley Dr",
+    "description": "A two-bedroom apartment in Koreatown, about 1,144 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has an in-unit washer and dryer, a parking space and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 1675,
+    "securityDeposit": 1675,
+    "applicationFee": 55,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-48.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-11.jpg"
     ],
     "amenities": [
-      "Parking",
-      "HardwoodFloors",
-      "Gym",
-      "WiFi",
       "WasherDryer",
+      "HighSpeedInternet",
+      "Parking",
+      "Refrigerator",
+      "Gym",
       "PetsAllowed"
     ],
     "highlights": [
-      "AirConditioning",
-      "SmokeFree",
-      "HighSpeedInternetAccess"
+      "QuietNeighborhood",
+      "RecentlyRenovated",
+      "SmokeFree"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": true,
-    "beds": 3,
+    "beds": 2,
     "baths": 2,
-    "squareFeet": 1302,
+    "squareFeet": 1144,
     "propertyType": "Apartment",
-    "postedDate": "2026-11-17T13:28:35.885Z",
+    "postedDate": "2026-10-08T07:28:35.253Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 16,
@@ -618,38 +620,36 @@
   },
   {
     "id": 17,
-    "name": "Two-bedroom apartment on W 6th St",
-    "description": "A two-bedroom apartment in Koreatown, about 889 sq ft. The kitchen and bathroom were renovated recently. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has air conditioning, a walk-in closet and a shared gym. No pets, please.",
-    "pricePerMonth": 1850,
-    "securityDeposit": 1850,
-    "applicationFee": 55,
+    "name": "Two-bedroom townhouse on S Kingsley Dr",
+    "description": "A two-bedroom townhouse in Koreatown, about 943 sq ft. The kitchen and bathroom were renovated recently. It has a parking space and air conditioning. No pets, please.",
+    "pricePerMonth": 2050,
+    "securityDeposit": 2050,
+    "applicationFee": 45,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg"
     ],
     "amenities": [
-      "AirConditioning",
+      "Parking",
+      "Refrigerator",
       "Microwave",
-      "WalkInClosets",
-      "Gym",
-      "Refrigerator"
+      "WiFi",
+      "AirConditioning"
     ],
     "highlights": [
-      "CloseToTransit",
       "RecentlyRenovated",
       "AirConditioning",
-      "HighSpeedInternetAccess",
-      "WasherDryer"
+      "Intercom",
+      "HighSpeedInternetAccess"
     ],
     "isPetsAllowed": false,
-    "isParkingIncluded": false,
+    "isParkingIncluded": true,
     "beds": 2,
-    "baths": 2,
-    "squareFeet": 889,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-18T06:06:31.460Z",
+    "baths": 1,
+    "squareFeet": 943,
+    "propertyType": "Townhouse",
+    "postedDate": "2026-09-28T06:40:23.924Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 17,
@@ -657,35 +657,34 @@
   },
   {
     "id": 18,
-    "name": "Two-bedroom apartment on W 6th St",
-    "description": "A two-bedroom apartment in Koreatown, about 1,001 sq ft. The kitchen and bathroom were renovated recently. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a shared gym and a dishwasher. No pets, please.",
-    "pricePerMonth": 1950,
-    "securityDeposit": 1950,
-    "applicationFee": 60,
+    "name": "Studio apartment on S Catalina St",
+    "description": "A studio apartment in Koreatown, about 516 sq ft. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has an in-unit washer and dryer and a parking space. No pets, please.",
+    "pricePerMonth": 1325,
+    "securityDeposit": 1325,
+    "applicationFee": 75,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-15.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-15.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg"
     ],
     "amenities": [
-      "Gym",
-      "HighSpeedInternet",
-      "Dishwasher"
+      "WiFi",
+      "WasherDryer",
+      "Parking"
     ],
     "highlights": [
       "CloseToTransit",
-      "RecentlyRenovated",
-      "AirConditioning",
-      "Intercom",
+      "Heating",
       "HighSpeedInternetAccess"
     ],
     "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 2,
-    "squareFeet": 1001,
+    "isParkingIncluded": true,
+    "beds": 0,
+    "baths": 1,
+    "squareFeet": 516,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-07T08:34:53.513Z",
+    "postedDate": "2026-09-07T16:22:05.197Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 18,
@@ -693,34 +692,35 @@
   },
   {
     "id": 19,
-    "name": "Room in a shared apartment on S Normandie Ave",
-    "description": "A private bedroom in a shared apartment in Koreatown, about 182 sq ft, with a shared kitchen and living room. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a dishwasher, air conditioning and an in-unit washer and dryer. Dogs and cats are welcome.",
-    "pricePerMonth": 1525,
-    "securityDeposit": 1525,
-    "applicationFee": 45,
+    "name": "Three-bedroom apartment on S Serrano Ave",
+    "description": "A three-bedroom apartment in Koreatown, about 1,488 sq ft. It sits on a quiet residential street. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 2300,
+    "securityDeposit": 2300,
+    "applicationFee": 40,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg"
     ],
     "amenities": [
-      "Dishwasher",
-      "Microwave",
+      "WiFi",
       "AirConditioning",
-      "WasherDryer",
+      "HighSpeedInternet",
       "PetsAllowed"
     ],
     "highlights": [
+      "QuietNeighborhood",
       "CloseToTransit",
-      "TubShower"
+      "HighSpeedInternetAccess"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 182,
-    "propertyType": "Rooms",
-    "postedDate": "2026-10-22T03:53:15.153Z",
+    "beds": 3,
+    "baths": 2.5,
+    "squareFeet": 1488,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-24T10:10:26.763Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 19,
@@ -728,36 +728,37 @@
   },
   {
     "id": 20,
-    "name": "Room in a shared apartment on S Kingsley Dr",
-    "description": "A private bedroom in a shared apartment in Koreatown, about 236 sq ft, with a shared kitchen and living room. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has an in-unit washer and dryer, air conditioning and a dishwasher. No pets, please.",
-    "pricePerMonth": 1600,
-    "securityDeposit": 1600,
-    "applicationFee": 45,
+    "name": "Room in a shared apartment on S Serrano Ave",
+    "description": "A private bedroom in a shared apartment in Koreatown, about 221 sq ft, with a shared kitchen and living room. The kitchen and bathroom were renovated recently. It has an in-unit washer and dryer, a walk-in closet, air conditioning and a shared gym. No pets, please.",
+    "pricePerMonth": 1350,
+    "securityDeposit": 1350,
+    "applicationFee": 70,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg"
     ],
     "amenities": [
       "WasherDryer",
-      "Refrigerator",
+      "WalkInClosets",
       "AirConditioning",
-      "Dishwasher"
+      "Refrigerator",
+      "Gym"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "CloseToTransit",
       "RecentlyRenovated",
+      "Intercom",
+      "Heating",
       "TubShower"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": false,
     "beds": 1,
     "baths": 1,
-    "squareFeet": 236,
+    "squareFeet": 221,
     "propertyType": "Rooms",
-    "postedDate": "2026-11-24T23:40:10.809Z",
+    "postedDate": "2026-11-08T00:01:10.305Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 20,
@@ -765,34 +766,38 @@
   },
   {
     "id": 21,
-    "name": "Two-bedroom apartment on S Catalina St",
-    "description": "A two-bedroom apartment in Koreatown, about 887 sq ft. The kitchen and bathroom were renovated recently. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a dishwasher, air conditioning and an in-unit washer and dryer. No pets, please.",
-    "pricePerMonth": 1900,
-    "securityDeposit": 1900,
-    "applicationFee": 45,
+    "name": "One-bedroom apartment on S Normandie Ave",
+    "description": "A one-bedroom apartment in Koreatown, about 806 sq ft. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has air conditioning, a parking space and a walk-in closet. Dogs and cats are welcome.",
+    "pricePerMonth": 1750,
+    "securityDeposit": 1750,
+    "applicationFee": 60,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-32.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
     ],
     "amenities": [
-      "Dishwasher",
+      "WiFi",
       "AirConditioning",
-      "WasherDryer"
+      "Parking",
+      "WalkInClosets",
+      "HighSpeedInternet",
+      "Microwave",
+      "PetsAllowed"
     ],
     "highlights": [
       "CloseToTransit",
-      "RecentlyRenovated",
-      "AirConditioning",
-      "WasherDryer"
+      "HighSpeedInternetAccess",
+      "SmokeFree",
+      "TubShower"
     ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 2,
-    "squareFeet": 887,
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 806,
     "propertyType": "Apartment",
-    "postedDate": "2026-11-20T08:54:49.882Z",
+    "postedDate": "2026-10-08T15:34:19.076Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 21,
@@ -800,39 +805,37 @@
   },
   {
     "id": 22,
-    "name": "Two-bedroom townhouse on S Catalina St",
-    "description": "A two-bedroom townhouse in Koreatown, about 1,094 sq ft. It sits on a quiet residential street. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a shared gym, hardwood floors and air conditioning. Dogs and cats are welcome.",
-    "pricePerMonth": 2050,
-    "securityDeposit": 2050,
-    "applicationFee": 40,
+    "name": "Three-bedroom apartment on W 6th St",
+    "description": "A three-bedroom apartment in Koreatown, about 1,432 sq ft. The kitchen and bathroom were renovated recently. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a dishwasher, hardwood floors, an in-unit washer and dryer and a shared gym. No pets, please.",
+    "pricePerMonth": 2275,
+    "securityDeposit": 2275,
+    "applicationFee": 50,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-45.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg"
     ],
     "amenities": [
-      "Gym",
+      "Dishwasher",
       "HardwoodFloors",
-      "Refrigerator",
-      "Microwave",
-      "AirConditioning",
-      "PetsAllowed"
+      "WasherDryer",
+      "Gym"
     ],
     "highlights": [
-      "QuietNeighborhood",
       "CloseToTransit",
+      "RecentlyRenovated",
       "Heating",
-      "Intercom",
-      "TubShower"
+      "TubShower",
+      "SmokeFree"
     ],
-    "isPetsAllowed": true,
+    "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 2,
-    "squareFeet": 1094,
-    "propertyType": "Townhouse",
-    "postedDate": "2026-09-30T07:03:11.072Z",
+    "beds": 3,
+    "baths": 2.5,
+    "squareFeet": 1432,
+    "propertyType": "Apartment",
+    "postedDate": "2026-10-28T17:47:30.120Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 22,
@@ -840,33 +843,36 @@
   },
   {
     "id": 23,
-    "name": "One-bedroom apartment on S Catalina St",
-    "description": "A one-bedroom apartment in Koreatown, about 813 sq ft. The main windows look out over the Hollywood Hills. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a shared gym and a walk-in closet. No pets, please.",
-    "pricePerMonth": 1700,
-    "securityDeposit": 1700,
-    "applicationFee": 75,
+    "name": "Two-bedroom apartment on S Catalina St",
+    "description": "A two-bedroom apartment in Koreatown, about 1,176 sq ft. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a walk-in closet and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 1950,
+    "securityDeposit": 1950,
+    "applicationFee": 65,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-45.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-43.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg"
     ],
     "amenities": [
-      "Gym",
       "WalkInClosets",
-      "Microwave"
+      "WiFi",
+      "HighSpeedInternet",
+      "Gym",
+      "PetsAllowed"
     ],
     "highlights": [
       "CloseToTransit",
-      "GreatView",
-      "SmokeFree"
+      "WasherDryer",
+      "AirConditioning"
     ],
-    "isPetsAllowed": false,
+    "isPetsAllowed": true,
     "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 813,
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 1176,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-26T12:25:10.205Z",
+    "postedDate": "2026-09-01T07:30:02.087Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 23,
@@ -874,35 +880,34 @@
   },
   {
     "id": 24,
-    "name": "Two-bedroom townhouse on Silver Lake Blvd",
-    "description": "A two-bedroom townhouse in Silver Lake, about 1,063 sq ft. The main windows look out over the reservoir and the hills around it. It has air conditioning and a parking space. No pets, please.",
-    "pricePerMonth": 2700,
-    "securityDeposit": 2700,
-    "applicationFee": 40,
+    "name": "Room in a shared apartment on S Serrano Ave",
+    "description": "A private bedroom in a shared apartment in Koreatown, about 189 sq ft, with a shared kitchen and living room. Wilshire/Vermont and Wilshire/Normandie stations are nearby. It has a shared gym, a parking space and a walk-in closet. No pets, please.",
+    "pricePerMonth": 1325,
+    "securityDeposit": 1325,
+    "applicationFee": 75,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-01.jpg",
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg"
     ],
     "amenities": [
-      "WiFi",
-      "AirConditioning",
-      "Parking"
+      "Gym",
+      "Parking",
+      "Microwave",
+      "WalkInClosets",
+      "HighSpeedInternet"
     ],
     "highlights": [
-      "GreatView",
-      "HighSpeedInternetAccess",
-      "TubShower",
-      "Heating"
+      "CloseToTransit",
+      "HighSpeedInternetAccess"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": true,
-    "beds": 2,
+    "beds": 1,
     "baths": 1,
-    "squareFeet": 1063,
-    "propertyType": "Townhouse",
-    "postedDate": "2026-11-09T15:25:53.525Z",
+    "squareFeet": 189,
+    "propertyType": "Rooms",
+    "postedDate": "2026-11-27T04:07:27.178Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 24,
@@ -910,36 +915,35 @@
   },
   {
     "id": 25,
-    "name": "One-bedroom apartment on Hyperion Ave",
-    "description": "A one-bedroom apartment in Silver Lake, about 737 sq ft. It sits on a quiet residential street. The main windows look out over the reservoir and the hills around it. The kitchen and bathroom were renovated recently. It has a dishwasher, a parking space and a shared gym. No pets, please.",
-    "pricePerMonth": 2250,
-    "securityDeposit": 2250,
-    "applicationFee": 55,
+    "name": "Two-bedroom apartment on Effie St",
+    "description": "A two-bedroom apartment in Silver Lake, about 1,034 sq ft. The main windows look out over the reservoir and the hills around it. It has air conditioning and a parking space. No pets, please.",
+    "pricePerMonth": 2700,
+    "securityDeposit": 2700,
+    "applicationFee": 45,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-43.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-25.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg"
     ],
     "amenities": [
-      "Dishwasher",
-      "Microwave",
-      "HighSpeedInternet",
+      "AirConditioning",
+      "Refrigerator",
       "Parking",
-      "Gym"
+      "WiFi",
+      "Microwave",
+      "HighSpeedInternet"
     ],
     "highlights": [
-      "QuietNeighborhood",
       "GreatView",
-      "RecentlyRenovated",
-      "AirConditioning"
+      "HighSpeedInternetAccess"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": true,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 737,
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 1034,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-09T07:57:52.390Z",
+    "postedDate": "2026-10-23T02:40:09.814Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 25,
@@ -947,37 +951,36 @@
   },
   {
     "id": 26,
-    "name": "Studio tiny house on Griffith Park Blvd",
-    "description": "A studio tiny house in Silver Lake, about 355 sq ft. It sits on a quiet residential street. The main windows look out over the reservoir and the hills around it. The kitchen and bathroom were renovated recently. It has hardwood floors. No pets, please.",
-    "pricePerMonth": 1650,
-    "securityDeposit": 1650,
-    "applicationFee": 50,
+    "name": "Two-bedroom apartment on Effie St",
+    "description": "A two-bedroom apartment in Silver Lake, about 1,114 sq ft. The kitchen and bathroom were renovated recently. It has hardwood floors, a shared gym and a dishwasher. Dogs and cats are welcome.",
+    "pricePerMonth": 2750,
+    "securityDeposit": 2750,
+    "applicationFee": 65,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-21.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg"
     ],
     "amenities": [
       "HardwoodFloors",
-      "Microwave",
-      "Refrigerator",
-      "HighSpeedInternet"
+      "Gym",
+      "Dishwasher",
+      "WiFi",
+      "PetsAllowed"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "GreatView",
       "RecentlyRenovated",
-      "AirConditioning",
-      "TubShower",
-      "WasherDryer"
+      "Heating",
+      "HighSpeedInternetAccess"
     ],
-    "isPetsAllowed": false,
+    "isPetsAllowed": true,
     "isParkingIncluded": false,
-    "beds": 0,
+    "beds": 2,
     "baths": 1,
-    "squareFeet": 355,
-    "propertyType": "Tinyhouse",
-    "postedDate": "2026-11-02T08:52:49.453Z",
+    "squareFeet": 1114,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-06T03:19:52.566Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 26,
@@ -985,39 +988,35 @@
   },
   {
     "id": 27,
-    "name": "Four-bedroom house on Lucile Ave",
-    "description": "A four-bedroom house in Silver Lake, about 2,730 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has hardwood floors, a parking space, a walk-in closet, a dishwasher and a pool. Dogs and cats are welcome.",
-    "pricePerMonth": 4150,
-    "securityDeposit": 4150,
-    "applicationFee": 70,
+    "name": "Three-bedroom townhouse on Hyperion Ave",
+    "description": "A three-bedroom townhouse in Silver Lake, about 1,366 sq ft. It has a dishwasher, an in-unit washer and dryer and air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 3550,
+    "securityDeposit": 3550,
+    "applicationFee": 60,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-12.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
-      "Parking",
-      "WiFi",
-      "WalkInClosets",
       "Dishwasher",
-      "Pool",
+      "WasherDryer",
+      "AirConditioning",
+      "HighSpeedInternet",
+      "WiFi",
       "PetsAllowed"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "RecentlyRenovated",
-      "SmokeFree",
-      "Heating",
-      "Intercom"
+      "HighSpeedInternetAccess"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 4,
-    "baths": 3,
-    "squareFeet": 2730,
-    "propertyType": "Villa",
-    "postedDate": "2026-10-29T12:00:28.878Z",
+    "isParkingIncluded": false,
+    "beds": 3,
+    "baths": 2,
+    "squareFeet": 1366,
+    "propertyType": "Townhouse",
+    "postedDate": "2026-11-18T22:39:30.754Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 27,
@@ -1025,36 +1024,38 @@
   },
   {
     "id": 28,
-    "name": "Three-bedroom cottage on Hyperion Ave",
-    "description": "A three-bedroom cottage in Silver Lake, about 1,592 sq ft. The main windows look out over the reservoir and the hills around it. The kitchen and bathroom were renovated recently. It has air conditioning, an in-unit washer and dryer and a parking space. Dogs and cats are welcome.",
-    "pricePerMonth": 3325,
-    "securityDeposit": 3325,
-    "applicationFee": 70,
+    "name": "Two-bedroom cottage on Effie St",
+    "description": "A two-bedroom cottage in Silver Lake, about 998 sq ft. It sits on a quiet residential street. The main windows look out over the reservoir and the hills around it. Bus lines on Sunset Blvd connect to the Red Line in a few stops. It has a parking space, an in-unit washer and dryer and air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 2750,
+    "securityDeposit": 2750,
+    "applicationFee": 75,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-10.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-10.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg"
     ],
     "amenities": [
-      "AirConditioning",
-      "WasherDryer",
       "Parking",
+      "HighSpeedInternet",
+      "WasherDryer",
+      "Refrigerator",
+      "AirConditioning",
       "PetsAllowed"
     ],
     "highlights": [
+      "QuietNeighborhood",
+      "CloseToTransit",
       "GreatView",
-      "RecentlyRenovated",
-      "AirConditioning",
-      "Intercom"
+      "AirConditioning"
     ],
     "isPetsAllowed": true,
     "isParkingIncluded": true,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 1592,
+    "beds": 2,
+    "baths": 1,
+    "squareFeet": 998,
     "propertyType": "Cottage",
-    "postedDate": "2026-09-25T06:38:09.403Z",
+    "postedDate": "2026-10-09T12:48:44.602Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 28,
@@ -1062,35 +1063,35 @@
   },
   {
     "id": 29,
-    "name": "One-bedroom apartment on Lucile Ave",
-    "description": "A one-bedroom apartment in Silver Lake, about 767 sq ft. The kitchen and bathroom were renovated recently. It has hardwood floors and air conditioning. No pets, please.",
-    "pricePerMonth": 2325,
-    "securityDeposit": 2325,
-    "applicationFee": 45,
+    "name": "Three-bedroom house on Lucile Ave",
+    "description": "A three-bedroom house in Silver Lake, about 3,372 sq ft. It has an in-unit washer and dryer, a walk-in closet, air conditioning, a parking space, hardwood floors and a pool. No pets, please.",
+    "pricePerMonth": 3900,
+    "securityDeposit": 3900,
+    "applicationFee": 55,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-25.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
     ],
     "amenities": [
+      "WasherDryer",
+      "WalkInClosets",
+      "AirConditioning",
+      "Parking",
       "HardwoodFloors",
-      "WiFi",
-      "AirConditioning"
+      "HighSpeedInternet",
+      "Pool"
     ],
     "highlights": [
-      "RecentlyRenovated",
-      "Heating",
-      "WasherDryer",
-      "AirConditioning"
+      "SmokeFree"
     ],
     "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 767,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-23T16:49:16.783Z",
+    "isParkingIncluded": true,
+    "beds": 3,
+    "baths": 2.5,
+    "squareFeet": 3372,
+    "propertyType": "Villa",
+    "postedDate": "2026-09-28T06:11:19.771Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 29,
@@ -1098,37 +1099,37 @@
   },
   {
     "id": 30,
-    "name": "Two-bedroom apartment on Silver Lake Blvd",
-    "description": "A two-bedroom apartment in Silver Lake, about 883 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has a walk-in closet, hardwood floors, an in-unit washer and dryer and a parking space. Dogs and cats are welcome.",
-    "pricePerMonth": 2700,
-    "securityDeposit": 2700,
-    "applicationFee": 60,
+    "name": "One-bedroom tiny house on Hyperion Ave",
+    "description": "A one-bedroom tiny house in Silver Lake, about 316 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has an in-unit washer and dryer and air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 1525,
+    "securityDeposit": 1525,
+    "applicationFee": 50,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-21.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-15.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg"
     ],
     "amenities": [
-      "WalkInClosets",
-      "HardwoodFloors",
+      "Refrigerator",
       "WasherDryer",
-      "Parking",
+      "AirConditioning",
+      "Microwave",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
       "RecentlyRenovated",
+      "WasherDryer",
       "SmokeFree",
-      "AirConditioning"
+      "TubShower"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 2,
+    "isParkingIncluded": false,
+    "beds": 1,
     "baths": 1,
-    "squareFeet": 883,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-09T12:08:26.264Z",
+    "squareFeet": 316,
+    "propertyType": "Tinyhouse",
+    "postedDate": "2026-09-28T05:20:32.486Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 30,
@@ -1136,33 +1137,33 @@
   },
   {
     "id": 31,
-    "name": "One-bedroom apartment on Griffith Park Blvd",
-    "description": "A one-bedroom apartment in Silver Lake, about 619 sq ft. The main windows look out over the reservoir and the hills around it. It has a dishwasher, a shared gym and a walk-in closet. No pets, please.",
-    "pricePerMonth": 2525,
-    "securityDeposit": 2525,
-    "applicationFee": 60,
+    "name": "Two-bedroom apartment on Silver Lake Blvd",
+    "description": "A two-bedroom apartment in Silver Lake, about 892 sq ft. The kitchen and bathroom were renovated recently. It has a parking space and an in-unit washer and dryer. No pets, please.",
+    "pricePerMonth": 2925,
+    "securityDeposit": 2925,
+    "applicationFee": 55,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-17.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
     ],
     "amenities": [
-      "Dishwasher",
-      "HighSpeedInternet",
-      "Gym",
-      "WalkInClosets"
+      "Parking",
+      "WasherDryer",
+      "Microwave"
     ],
     "highlights": [
-      "GreatView",
-      "SmokeFree"
+      "RecentlyRenovated",
+      "WasherDryer",
+      "AirConditioning"
     ],
     "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 619,
+    "isParkingIncluded": true,
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 892,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-27T16:46:07.984Z",
+    "postedDate": "2026-09-23T17:07:58.079Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 31,
@@ -1170,35 +1171,35 @@
   },
   {
     "id": 32,
-    "name": "Three-bedroom apartment on Echo Park Ave",
-    "description": "A three-bedroom apartment in Echo Park, about 1,646 sq ft. The main windows look out over Echo Park Lake and the downtown towers. It has a walk-in closet, an in-unit washer and dryer and a parking space. No pets, please.",
-    "pricePerMonth": 2600,
-    "securityDeposit": 2600,
-    "applicationFee": 55,
+    "name": "One-bedroom apartment on Griffith Park Blvd",
+    "description": "A one-bedroom apartment in Silver Lake, about 600 sq ft. The main windows look out over the reservoir and the hills around it. It has a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 2325,
+    "securityDeposit": 2325,
+    "applicationFee": 50,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-44.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-12.jpg"
     ],
     "amenities": [
-      "WalkInClosets",
-      "WasherDryer",
-      "Parking",
-      "Refrigerator"
+      "Refrigerator",
+      "Gym",
+      "HighSpeedInternet",
+      "PetsAllowed"
     ],
     "highlights": [
       "GreatView",
+      "WasherDryer",
       "AirConditioning",
-      "TubShower"
+      "Intercom"
     ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 1646,
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 600,
     "propertyType": "Apartment",
-    "postedDate": "2026-11-15T16:56:21.398Z",
+    "postedDate": "2026-10-28T01:24:49.910Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 32,
@@ -1206,35 +1207,34 @@
   },
   {
     "id": 33,
-    "name": "One-bedroom cottage on Montana St",
-    "description": "A one-bedroom cottage in Echo Park, about 761 sq ft. The kitchen and bathroom were renovated recently. It has an in-unit washer and dryer, a dishwasher and air conditioning. Dogs and cats are welcome.",
-    "pricePerMonth": 1900,
-    "securityDeposit": 1900,
-    "applicationFee": 55,
+    "name": "One-bedroom tiny house on Echo Park Ave",
+    "description": "A one-bedroom tiny house in Echo Park, about 398 sq ft. It has air conditioning, a dishwasher and a parking space. No pets, please.",
+    "pricePerMonth": 1325,
+    "securityDeposit": 1325,
+    "applicationFee": 70,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg"
     ],
     "amenities": [
-      "WasherDryer",
-      "HighSpeedInternet",
-      "Refrigerator",
-      "Dishwasher",
       "AirConditioning",
-      "PetsAllowed"
+      "Dishwasher",
+      "Microwave",
+      "Parking"
     ],
     "highlights": [
-      "RecentlyRenovated",
-      "TubShower"
+      "WasherDryer",
+      "AirConditioning",
+      "HighSpeedInternetAccess"
     ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
     "beds": 1,
     "baths": 1,
-    "squareFeet": 761,
-    "propertyType": "Cottage",
-    "postedDate": "2026-09-28T12:35:21.259Z",
+    "squareFeet": 398,
+    "propertyType": "Tinyhouse",
+    "postedDate": "2026-10-22T21:31:03.256Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 33,
@@ -1243,34 +1243,36 @@
   {
     "id": 34,
     "name": "Two-bedroom apartment on Logan St",
-    "description": "A two-bedroom apartment in Echo Park, about 956 sq ft. The main windows look out over Echo Park Lake and the downtown towers. It has a shared gym, a walk-in closet and a dishwasher. No pets, please.",
-    "pricePerMonth": 2325,
-    "securityDeposit": 2325,
-    "applicationFee": 45,
+    "description": "A two-bedroom apartment in Echo Park, about 1,091 sq ft. It sits on a quiet residential street. The main windows look out over Echo Park Lake and the downtown towers. It has a shared gym, hardwood floors, a walk-in closet, an in-unit washer and dryer and air conditioning. No pets, please.",
+    "pricePerMonth": 2450,
+    "securityDeposit": 2450,
+    "applicationFee": 60,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-29.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg"
     ],
     "amenities": [
-      "WiFi",
       "Gym",
+      "HardwoodFloors",
+      "Microwave",
       "WalkInClosets",
-      "Dishwasher"
+      "WasherDryer",
+      "AirConditioning"
     ],
     "highlights": [
+      "QuietNeighborhood",
       "GreatView",
-      "WasherDryer",
-      "TubShower",
-      "Heating"
+      "WasherDryer"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": false,
     "beds": 2,
     "baths": 2,
-    "squareFeet": 956,
+    "squareFeet": 1091,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-28T08:44:55.756Z",
+    "postedDate": "2026-09-30T22:03:45.164Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 34,
@@ -1278,35 +1280,35 @@
   },
   {
     "id": 35,
-    "name": "Three-bedroom townhouse on Logan St",
-    "description": "A three-bedroom townhouse in Echo Park, about 1,453 sq ft. The kitchen and bathroom were renovated recently. Downtown is ten minutes away by bus on Sunset Blvd. It has a walk-in closet, a shared gym, a dishwasher and a parking space. No pets, please.",
-    "pricePerMonth": 2850,
-    "securityDeposit": 2850,
+    "name": "Two-bedroom cottage on Montana St",
+    "description": "A two-bedroom cottage in Echo Park, about 1,120 sq ft. The main windows look out over Echo Park Lake and the downtown towers. Downtown is ten minutes away by bus on Sunset Blvd. It has air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 2475,
+    "securityDeposit": 2475,
     "applicationFee": 50,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-06.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg"
     ],
     "amenities": [
       "Microwave",
-      "WalkInClosets",
-      "Gym",
-      "Dishwasher",
-      "Parking"
+      "AirConditioning",
+      "WiFi",
+      "PetsAllowed"
     ],
     "highlights": [
       "CloseToTransit",
-      "RecentlyRenovated",
-      "AirConditioning"
+      "GreatView",
+      "Intercom",
+      "Heating"
     ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 3,
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 2,
     "baths": 2,
-    "squareFeet": 1453,
-    "propertyType": "Townhouse",
-    "postedDate": "2026-10-29T01:43:59.234Z",
+    "squareFeet": 1120,
+    "propertyType": "Cottage",
+    "postedDate": "2026-10-15T15:30:37.361Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 35,
@@ -1314,37 +1316,37 @@
   },
   {
     "id": 36,
-    "name": "One-bedroom apartment on Montana St",
-    "description": "A one-bedroom apartment in Echo Park, about 767 sq ft. It sits on a quiet residential street. It has a shared gym, a parking space and a dishwasher. No pets, please.",
-    "pricePerMonth": 2075,
-    "securityDeposit": 2075,
-    "applicationFee": 35,
+    "name": "Studio apartment on Echo Park Ave",
+    "description": "A studio apartment in Echo Park, about 435 sq ft. The main windows look out over Echo Park Lake and the downtown towers. It has air conditioning, an in-unit washer and dryer and hardwood floors. No pets, please.",
+    "pricePerMonth": 1675,
+    "securityDeposit": 1675,
+    "applicationFee": 75,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-16.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-15.jpg"
     ],
     "amenities": [
-      "Microwave",
-      "Gym",
-      "Parking",
-      "Refrigerator",
-      "Dishwasher"
+      "AirConditioning",
+      "WiFi",
+      "WasherDryer",
+      "HardwoodFloors",
+      "HighSpeedInternet",
+      "Microwave"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "Heating",
-      "AirConditioning",
-      "SmokeFree"
+      "GreatView",
+      "HighSpeedInternetAccess",
+      "TubShower"
     ],
     "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 1,
+    "isParkingIncluded": false,
+    "beds": 0,
     "baths": 1,
-    "squareFeet": 767,
+    "squareFeet": 435,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-22T20:16:37.275Z",
+    "postedDate": "2026-09-13T10:01:39.638Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 36,
@@ -1352,35 +1354,35 @@
   },
   {
     "id": 37,
-    "name": "One-bedroom tiny house on Laguna Ave",
-    "description": "A one-bedroom tiny house in Echo Park, about 294 sq ft. It sits on a quiet residential street. It has air conditioning and an in-unit washer and dryer. No pets, please.",
-    "pricePerMonth": 1375,
-    "securityDeposit": 1375,
-    "applicationFee": 50,
+    "name": "Two-bedroom townhouse on Laguna Ave",
+    "description": "A two-bedroom townhouse in Echo Park, about 864 sq ft. The main windows look out over Echo Park Lake and the downtown towers. It has air conditioning. No pets, please.",
+    "pricePerMonth": 2250,
+    "securityDeposit": 2250,
+    "applicationFee": 60,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-09.jpg"
     ],
     "amenities": [
-      "Refrigerator",
       "AirConditioning",
-      "WasherDryer",
+      "HighSpeedInternet",
       "WiFi"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "SmokeFree",
-      "Intercom",
-      "HighSpeedInternetAccess"
+      "GreatView",
+      "AirConditioning",
+      "HighSpeedInternetAccess",
+      "Heating"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 294,
-    "propertyType": "Tinyhouse",
-    "postedDate": "2026-09-12T03:57:50.271Z",
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 864,
+    "propertyType": "Townhouse",
+    "postedDate": "2026-11-27T00:20:34.161Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 37,
@@ -1388,34 +1390,34 @@
   },
   {
     "id": 38,
-    "name": "One-bedroom apartment on Montana St",
-    "description": "A one-bedroom apartment in Echo Park, about 724 sq ft. The kitchen and bathroom were renovated recently. Downtown is ten minutes away by bus on Sunset Blvd. It has air conditioning and hardwood floors. No pets, please.",
-    "pricePerMonth": 1975,
-    "securityDeposit": 1975,
-    "applicationFee": 60,
+    "name": "Studio apartment on Montana St",
+    "description": "A studio apartment in Echo Park, about 560 sq ft. The main windows look out over Echo Park Lake and the downtown towers. It has hardwood floors and a walk-in closet. No pets, please.",
+    "pricePerMonth": 1650,
+    "securityDeposit": 1650,
+    "applicationFee": 70,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-06.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg"
     ],
     "amenities": [
-      "Microwave",
-      "AirConditioning",
-      "HighSpeedInternet",
-      "HardwoodFloors"
+      "HardwoodFloors",
+      "WiFi",
+      "WalkInClosets"
     ],
     "highlights": [
-      "CloseToTransit",
-      "RecentlyRenovated",
-      "WasherDryer"
+      "GreatView",
+      "WasherDryer",
+      "AirConditioning"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 1,
+    "beds": 0,
     "baths": 1,
-    "squareFeet": 724,
+    "squareFeet": 560,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-25T01:28:55.355Z",
+    "postedDate": "2026-10-18T09:08:37.470Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 38,
@@ -1424,36 +1426,36 @@
   {
     "id": 39,
     "name": "Two-bedroom apartment on Baxter St",
-    "description": "A two-bedroom apartment in Echo Park, about 986 sq ft. The kitchen and bathroom were renovated recently. It has an in-unit washer and dryer, hardwood floors, a parking space and air conditioning. No pets, please.",
-    "pricePerMonth": 2300,
-    "securityDeposit": 2300,
+    "description": "A two-bedroom apartment in Echo Park, about 1,061 sq ft. It has a dishwasher, a parking space, a shared gym, air conditioning and hardwood floors. Dogs and cats are welcome.",
+    "pricePerMonth": 2275,
+    "securityDeposit": 2275,
     "applicationFee": 60,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
     ],
     "amenities": [
-      "WiFi",
-      "WasherDryer",
-      "HardwoodFloors",
-      "Parking",
+      "Dishwasher",
       "Microwave",
-      "AirConditioning"
+      "Parking",
+      "Gym",
+      "AirConditioning",
+      "HardwoodFloors",
+      "PetsAllowed"
     ],
     "highlights": [
-      "RecentlyRenovated",
-      "Heating",
-      "Intercom",
-      "HighSpeedInternetAccess"
+      "SmokeFree",
+      "HighSpeedInternetAccess",
+      "TubShower"
     ],
-    "isPetsAllowed": false,
+    "isPetsAllowed": true,
     "isParkingIncluded": true,
     "beds": 2,
-    "baths": 2,
-    "squareFeet": 986,
+    "baths": 1,
+    "squareFeet": 1061,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-25T00:12:15.910Z",
+    "postedDate": "2026-11-30T20:45:53.071Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 39,
@@ -1461,37 +1463,36 @@
   },
   {
     "id": 40,
-    "name": "One-bedroom apartment on Pico Blvd",
-    "description": "A one-bedroom apartment in Santa Monica, about 768 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has hardwood floors, a parking space, a dishwasher and an in-unit washer and dryer. No pets, please.",
-    "pricePerMonth": 3150,
-    "securityDeposit": 3150,
-    "applicationFee": 60,
+    "name": "Two-bedroom apartment on Logan St",
+    "description": "A two-bedroom apartment in Echo Park, about 1,165 sq ft. The main windows look out over Echo Park Lake and the downtown towers. Downtown is ten minutes away by bus on Sunset Blvd. It has a parking space and a dishwasher. Dogs and cats are welcome.",
+    "pricePerMonth": 2475,
+    "securityDeposit": 2475,
+    "applicationFee": 50,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-41.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-07.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
+      "HighSpeedInternet",
       "Parking",
       "Dishwasher",
-      "WasherDryer"
+      "PetsAllowed"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "RecentlyRenovated",
-      "TubShower",
+      "CloseToTransit",
+      "GreatView",
       "WasherDryer",
+      "HighSpeedInternetAccess",
       "SmokeFree"
     ],
-    "isPetsAllowed": false,
+    "isPetsAllowed": true,
     "isParkingIncluded": true,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 768,
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 1165,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-16T12:50:23.228Z",
+    "postedDate": "2026-09-01T12:04:13.889Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 40,
@@ -1499,36 +1500,37 @@
   },
   {
     "id": 41,
-    "name": "One-bedroom apartment on Montana Ave",
-    "description": "A one-bedroom apartment in Santa Monica, about 776 sq ft. The kitchen and bathroom were renovated recently. The E Line's Downtown Santa Monica station is close by. It has a shared gym and air conditioning. No pets, please.",
-    "pricePerMonth": 3575,
-    "securityDeposit": 3575,
-    "applicationFee": 35,
+    "name": "Studio apartment on Wilshire Blvd",
+    "description": "A studio apartment in Santa Monica, about 489 sq ft. The main windows look out over the ocean. It has air conditioning, a walk-in closet and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 2650,
+    "securityDeposit": 2650,
+    "applicationFee": 45,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-13.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg"
     ],
     "amenities": [
+      "HighSpeedInternet",
+      "AirConditioning",
+      "WalkInClosets",
+      "WiFi",
       "Gym",
-      "Refrigerator",
-      "Microwave",
-      "AirConditioning"
+      "PetsAllowed"
     ],
     "highlights": [
-      "CloseToTransit",
-      "RecentlyRenovated",
-      "Heating",
+      "GreatView",
       "WasherDryer",
-      "AirConditioning"
+      "SmokeFree"
     ],
-    "isPetsAllowed": false,
+    "isPetsAllowed": true,
     "isParkingIncluded": false,
-    "beds": 1,
+    "beds": 0,
     "baths": 1,
-    "squareFeet": 776,
+    "squareFeet": 489,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-25T09:39:09.409Z",
+    "postedDate": "2026-09-21T20:17:55.427Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 41,
@@ -1536,35 +1538,34 @@
   },
   {
     "id": 42,
-    "name": "Two-bedroom apartment on Ocean Ave",
-    "description": "A two-bedroom apartment in Santa Monica, about 891 sq ft. It sits on a quiet residential street. It has a shared gym, a parking space and a walk-in closet. Dogs and cats are welcome.",
-    "pricePerMonth": 4075,
-    "securityDeposit": 4075,
-    "applicationFee": 40,
+    "name": "One-bedroom apartment on Ocean Ave",
+    "description": "A one-bedroom apartment in Santa Monica, about 791 sq ft. It sits on a quiet residential street. The main windows look out over the ocean. The kitchen and bathroom were renovated recently. It has a walk-in closet and a parking space. No pets, please.",
+    "pricePerMonth": 3300,
+    "securityDeposit": 3300,
+    "applicationFee": 70,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
     ],
     "amenities": [
-      "Gym",
-      "Parking",
-      "WalkInClosets",
       "Refrigerator",
-      "PetsAllowed"
+      "WalkInClosets",
+      "Parking"
     ],
     "highlights": [
       "QuietNeighborhood",
-      "Heating"
+      "GreatView",
+      "RecentlyRenovated",
+      "AirConditioning"
     ],
-    "isPetsAllowed": true,
+    "isPetsAllowed": false,
     "isParkingIncluded": true,
-    "beds": 2,
+    "beds": 1,
     "baths": 1,
-    "squareFeet": 891,
+    "squareFeet": 791,
     "propertyType": "Apartment",
-    "postedDate": "2026-09-10T20:02:03.826Z",
+    "postedDate": "2026-09-13T18:23:19.137Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 42,
@@ -1572,36 +1573,38 @@
   },
   {
     "id": 43,
-    "name": "One-bedroom apartment on Montana Ave",
-    "description": "A one-bedroom apartment in Santa Monica, about 781 sq ft. The main windows look out over the ocean. The kitchen and bathroom were renovated recently. It has a dishwasher, an in-unit washer and dryer, a parking space, a shared gym and a walk-in closet. No pets, please.",
-    "pricePerMonth": 3350,
-    "securityDeposit": 3350,
-    "applicationFee": 35,
+    "name": "Two-bedroom townhouse on Pico Blvd",
+    "description": "A two-bedroom townhouse in Santa Monica, about 954 sq ft. It sits on a quiet residential street. The main windows look out over the ocean. The kitchen and bathroom were renovated recently. The E Line's Downtown Santa Monica station is close by. It has an in-unit washer and dryer and a walk-in closet. No pets, please.",
+    "pricePerMonth": 4000,
+    "securityDeposit": 4000,
+    "applicationFee": 50,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-35.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg"
     ],
     "amenities": [
-      "Dishwasher",
       "WasherDryer",
-      "Parking",
-      "Gym",
+      "Refrigerator",
       "WalkInClosets"
     ],
     "highlights": [
+      "QuietNeighborhood",
+      "CloseToTransit",
       "GreatView",
       "RecentlyRenovated",
-      "WasherDryer",
-      "Intercom"
+      "Intercom",
+      "SmokeFree",
+      "AirConditioning"
     ],
     "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 1,
+    "isParkingIncluded": false,
+    "beds": 2,
     "baths": 1,
-    "squareFeet": 781,
-    "propertyType": "Apartment",
-    "postedDate": "2026-09-25T22:48:53.103Z",
+    "squareFeet": 954,
+    "propertyType": "Townhouse",
+    "postedDate": "2026-10-04T04:07:00.281Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 43,
@@ -1609,43 +1612,39 @@
   },
   {
     "id": 44,
-    "name": "Three-bedroom house on Pico Blvd",
-    "description": "A three-bedroom house in Santa Monica, about 3,255 sq ft. It sits on a quiet residential street. The main windows look out over the ocean. The kitchen and bathroom were renovated recently. The E Line's Downtown Santa Monica station is close by. It has an in-unit washer and dryer, a dishwasher, air conditioning, hardwood floors and a pool. Dogs and cats are welcome.",
-    "pricePerMonth": 5650,
-    "securityDeposit": 5650,
-    "applicationFee": 60,
+    "name": "Four-bedroom house on Ocean Ave",
+    "description": "A four-bedroom house in Santa Monica, about 3,114 sq ft. It sits on a quiet residential street. It has an in-unit washer and dryer, a parking space, a dishwasher, hardwood floors and a pool. Dogs and cats are welcome.",
+    "pricePerMonth": 5325,
+    "securityDeposit": 5325,
+    "applicationFee": 70,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg",
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
     ],
     "amenities": [
-      "Refrigerator",
       "WasherDryer",
+      "HighSpeedInternet",
+      "Parking",
       "Dishwasher",
       "Microwave",
-      "AirConditioning",
       "HardwoodFloors",
       "Pool",
       "PetsAllowed"
     ],
     "highlights": [
       "QuietNeighborhood",
-      "CloseToTransit",
-      "GreatView",
-      "RecentlyRenovated",
-      "Intercom",
-      "AirConditioning",
-      "TubShower"
+      "TubShower",
+      "SmokeFree"
     ],
     "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 3255,
+    "isParkingIncluded": true,
+    "beds": 4,
+    "baths": 3,
+    "squareFeet": 3114,
     "propertyType": "Villa",
-    "postedDate": "2026-11-09T16:47:51.787Z",
+    "postedDate": "2026-10-14T05:16:43.367Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 44,
@@ -1653,35 +1652,36 @@
   },
   {
     "id": 45,
-    "name": "Three-bedroom townhouse on Ocean Ave",
-    "description": "A three-bedroom townhouse in Santa Monica, about 1,370 sq ft. It has a dishwasher, a walk-in closet, air conditioning and an in-unit washer and dryer. Dogs and cats are welcome.",
-    "pricePerMonth": 4975,
-    "securityDeposit": 4975,
+    "name": "Two-bedroom apartment on Wilshire Blvd",
+    "description": "A two-bedroom apartment in Santa Monica, about 1,105 sq ft. It sits on a quiet residential street. The main windows look out over the ocean. It has a shared gym and air conditioning. No pets, please.",
+    "pricePerMonth": 4175,
+    "securityDeposit": 4175,
     "applicationFee": 70,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-06.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-35.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg"
     ],
     "amenities": [
-      "Dishwasher",
-      "WalkInClosets",
-      "AirConditioning",
-      "WasherDryer",
-      "PetsAllowed"
+      "WiFi",
+      "Microwave",
+      "Gym",
+      "HighSpeedInternet",
+      "AirConditioning"
     ],
     "highlights": [
-      "SmokeFree",
-      "WasherDryer"
+      "QuietNeighborhood",
+      "GreatView",
+      "SmokeFree"
     ],
-    "isPetsAllowed": true,
+    "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 3,
-    "baths": 2,
-    "squareFeet": 1370,
-    "propertyType": "Townhouse",
-    "postedDate": "2026-10-31T00:28:14.628Z",
+    "beds": 2,
+    "baths": 1,
+    "squareFeet": 1105,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-30T22:44:30.691Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 45,
@@ -1689,36 +1689,36 @@
   },
   {
     "id": 46,
-    "name": "Two-bedroom apartment on 4th St",
-    "description": "A two-bedroom apartment in Santa Monica, about 1,030 sq ft. The kitchen and bathroom were renovated recently. It has a walk-in closet, hardwood floors, an in-unit washer and dryer and a shared gym. Dogs and cats are welcome.",
-    "pricePerMonth": 4275,
-    "securityDeposit": 4275,
-    "applicationFee": 35,
+    "name": "Three-bedroom house on Montana Ave",
+    "description": "A three-bedroom house in Santa Monica, about 3,799 sq ft. It sits on a quiet residential street. The main windows look out over the ocean. The kitchen and bathroom were renovated recently. It has air conditioning and a pool. No pets, please.",
+    "pricePerMonth": 5675,
+    "securityDeposit": 5675,
+    "applicationFee": 45,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-14.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-11.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-06.jpg"
     ],
     "amenities": [
-      "WalkInClosets",
       "WiFi",
-      "HardwoodFloors",
-      "WasherDryer",
-      "Gym",
-      "PetsAllowed"
+      "Microwave",
+      "AirConditioning",
+      "Pool"
     ],
     "highlights": [
+      "QuietNeighborhood",
+      "GreatView",
       "RecentlyRenovated",
-      "AirConditioning",
-      "TubShower"
+      "HighSpeedInternetAccess",
+      "Heating"
     ],
-    "isPetsAllowed": true,
+    "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 1030,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-06T18:36:12.820Z",
+    "beds": 3,
+    "baths": 2.5,
+    "squareFeet": 3799,
+    "propertyType": "Villa",
+    "postedDate": "2026-10-23T04:54:44.938Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 46,
@@ -1726,37 +1726,34 @@
   },
   {
     "id": 47,
-    "name": "Three-bedroom house on Montana Ave",
-    "description": "A three-bedroom house in Santa Monica, about 2,834 sq ft. The E Line's Downtown Santa Monica station is close by. It has a parking space, a walk-in closet, a dishwasher, air conditioning and a pool. No pets, please.",
-    "pricePerMonth": 5850,
-    "securityDeposit": 5850,
-    "applicationFee": 55,
+    "name": "One-bedroom apartment on Pico Blvd",
+    "description": "A one-bedroom apartment in Santa Monica, about 750 sq ft. The E Line's Downtown Santa Monica station is close by. It has a walk-in closet and a shared gym. No pets, please.",
+    "pricePerMonth": 3475,
+    "securityDeposit": 3475,
+    "applicationFee": 50,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-14.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
     ],
     "amenities": [
-      "Parking",
       "WalkInClosets",
-      "Dishwasher",
       "Refrigerator",
-      "Microwave",
-      "AirConditioning",
-      "Pool"
+      "Gym",
+      "Microwave"
     ],
     "highlights": [
       "CloseToTransit",
-      "SmokeFree"
+      "TubShower",
+      "WasherDryer"
     ],
     "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 3,
-    "baths": 2,
-    "squareFeet": 2834,
-    "propertyType": "Villa",
-    "postedDate": "2026-09-26T00:34:27.516Z",
+    "isParkingIncluded": false,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 750,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-06T14:53:43.413Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 47,
@@ -1764,945 +1761,27 @@
   },
   {
     "id": 48,
-    "name": "Four-bedroom house on Electric Ave",
-    "description": "A four-bedroom house in Venice, about 3,427 sq ft. It has air conditioning, an in-unit washer and dryer, a walk-in closet and a dishwasher. Dogs and cats are welcome.",
-    "pricePerMonth": 5225,
-    "securityDeposit": 5225,
-    "applicationFee": 35,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg"
-    ],
-    "amenities": [
-      "AirConditioning",
-      "WasherDryer",
-      "WalkInClosets",
-      "Dishwasher",
-      "Refrigerator",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "TubShower"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 4,
-    "baths": 3,
-    "squareFeet": 3427,
-    "propertyType": "Villa",
-    "postedDate": "2026-11-14T17:58:49.892Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 48,
-    "managerCognitoId": "us-east-2:90123456-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 49,
-    "name": "Room in a shared apartment on Venice Blvd",
-    "description": "A private bedroom in a shared apartment in Venice, about 223 sq ft, with a shared kitchen and living room. It sits on a quiet residential street. It has a parking space, an in-unit washer and dryer and a walk-in closet. Dogs and cats are welcome.",
-    "pricePerMonth": 1450,
-    "securityDeposit": 1450,
-    "applicationFee": 60,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-26.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg"
-    ],
-    "amenities": [
-      "Parking",
-      "WasherDryer",
-      "WalkInClosets",
-      "Refrigerator",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "SmokeFree",
-      "TubShower"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 223,
-    "propertyType": "Rooms",
-    "postedDate": "2026-09-21T05:00:11.467Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 49,
-    "managerCognitoId": "us-east-2:01234567-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 50,
-    "name": "Two-bedroom apartment on Venice Blvd",
-    "description": "A two-bedroom apartment in Venice, about 1,049 sq ft. The kitchen and bathroom were renovated recently. Big Blue Bus lines run along Main St and Lincoln Blvd. It has hardwood floors, a parking space and a shared gym. Dogs and cats are welcome.",
-    "pricePerMonth": 4150,
-    "securityDeposit": 4150,
-    "applicationFee": 60,
+    "name": "Two-bedroom apartment on Pico Blvd",
+    "description": "A two-bedroom apartment in Santa Monica, about 1,129 sq ft. It sits on a quiet residential street. The main windows look out over the ocean. It has a walk-in closet, a shared gym, a parking space and an in-unit washer and dryer. No pets, please.",
+    "pricePerMonth": 4300,
+    "securityDeposit": 4300,
+    "applicationFee": 70,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-39.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
-      "Parking",
-      "Gym",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "CloseToTransit",
-      "RecentlyRenovated",
-      "AirConditioning",
-      "WasherDryer"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 1049,
-    "propertyType": "Apartment",
-    "postedDate": "2026-10-19T15:11:34.926Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 50,
-    "managerCognitoId": "010be580-60a1-70ae-780e-18a6fd94ad32"
-  },
-  {
-    "id": 51,
-    "name": "Three-bedroom cottage on Abbot Kinney Blvd",
-    "description": "A three-bedroom cottage in Venice, about 1,650 sq ft. It has hardwood floors and an in-unit washer and dryer. Dogs and cats are welcome.",
-    "pricePerMonth": 4525,
-    "securityDeposit": 4525,
-    "applicationFee": 40,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg"
-    ],
-    "amenities": [
-      "HardwoodFloors",
-      "WasherDryer",
-      "Microwave",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "TubShower"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 1650,
-    "propertyType": "Cottage",
-    "postedDate": "2026-09-22T06:29:52.624Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 51,
-    "managerCognitoId": "us-east-2:23456789-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 52,
-    "name": "One-bedroom tiny house on Venice Blvd",
-    "description": "A one-bedroom tiny house in Venice, about 384 sq ft. The main windows look out over the canals. It has air conditioning, hardwood floors and a walk-in closet. No pets, please.",
-    "pricePerMonth": 2200,
-    "securityDeposit": 2200,
-    "applicationFee": 45,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg"
-    ],
-    "amenities": [
-      "AirConditioning",
-      "Microwave",
-      "Refrigerator",
-      "HardwoodFloors",
-      "WalkInClosets"
-    ],
-    "highlights": [
-      "GreatView",
-      "SmokeFree",
-      "TubShower"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 384,
-    "propertyType": "Tinyhouse",
-    "postedDate": "2026-11-29T15:34:09.912Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 52,
-    "managerCognitoId": "us-east-2:34567890-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 53,
-    "name": "Three-bedroom apartment on Main St",
-    "description": "A three-bedroom apartment in Venice, about 1,437 sq ft. Big Blue Bus lines run along Main St and Lincoln Blvd. It has a shared gym, hardwood floors, a walk-in closet, a parking space and a dishwasher. No pets, please.",
-    "pricePerMonth": 4475,
-    "securityDeposit": 4475,
-    "applicationFee": 55,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg"
-    ],
-    "amenities": [
-      "Gym",
-      "HardwoodFloors",
-      "WalkInClosets",
-      "Parking",
-      "Dishwasher"
-    ],
-    "highlights": [
-      "CloseToTransit",
-      "TubShower",
-      "Heating",
-      "SmokeFree"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 1437,
-    "propertyType": "Apartment",
-    "postedDate": "2026-10-08T19:12:09.414Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 53,
-    "managerCognitoId": "us-east-2:45678901-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 54,
-    "name": "Studio apartment on Main St",
-    "description": "A studio apartment in Venice, about 516 sq ft. It sits on a quiet residential street. It has an in-unit washer and dryer, a walk-in closet and hardwood floors. Dogs and cats are welcome.",
-    "pricePerMonth": 2225,
-    "securityDeposit": 2225,
-    "applicationFee": 70,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-28.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
-    ],
-    "amenities": [
-      "WasherDryer",
-      "WalkInClosets",
-      "HighSpeedInternet",
-      "HardwoodFloors",
-      "WiFi",
-      "Microwave",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "SmokeFree",
-      "AirConditioning",
-      "TubShower"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 0,
-    "baths": 1,
-    "squareFeet": 516,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-08T08:21:22.362Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 54,
-    "managerCognitoId": "us-east-2:56789012-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 55,
-    "name": "Three-bedroom cottage on N Los Robles Ave",
-    "description": "A three-bedroom cottage in Pasadena, about 1,315 sq ft. It sits on a quiet residential street. It has air conditioning, hardwood floors and an in-unit washer and dryer. No pets, please.",
-    "pricePerMonth": 3150,
-    "securityDeposit": 3150,
-    "applicationFee": 65,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-01.jpg"
-    ],
-    "amenities": [
-      "HighSpeedInternet",
-      "Microwave",
-      "AirConditioning",
-      "HardwoodFloors",
-      "WasherDryer"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "WasherDryer",
-      "TubShower",
-      "Heating"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 3,
-    "baths": 2,
-    "squareFeet": 1315,
-    "propertyType": "Cottage",
-    "postedDate": "2026-10-21T15:09:53.848Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 55,
-    "managerCognitoId": "us-east-2:67890123-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 56,
-    "name": "Four-bedroom house on N Los Robles Ave",
-    "description": "A four-bedroom house in Pasadena, about 2,919 sq ft. It has a walk-in closet. No pets, please.",
-    "pricePerMonth": 3775,
-    "securityDeposit": 3775,
-    "applicationFee": 70,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg"
-    ],
-    "amenities": [
-      "WiFi",
-      "HighSpeedInternet",
-      "WalkInClosets"
-    ],
-    "highlights": [
-      "AirConditioning",
-      "SmokeFree",
-      "HighSpeedInternetAccess"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 4,
-    "baths": 3,
-    "squareFeet": 2919,
-    "propertyType": "Villa",
-    "postedDate": "2026-10-08T01:38:47.840Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 56,
-    "managerCognitoId": "us-east-2:78901234-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 57,
-    "name": "Four-bedroom house on E California Blvd",
-    "description": "A four-bedroom house in Pasadena, about 3,778 sq ft. It sits on a quiet residential street. It has a dishwasher and a pool. Dogs and cats are welcome.",
-    "pricePerMonth": 3975,
-    "securityDeposit": 3975,
-    "applicationFee": 65,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-01.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg"
-    ],
-    "amenities": [
-      "Dishwasher",
-      "HighSpeedInternet",
-      "WiFi",
-      "Microwave",
-      "Pool",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "TubShower",
-      "Intercom"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 4,
-    "baths": 3,
-    "squareFeet": 3778,
-    "propertyType": "Villa",
-    "postedDate": "2026-09-24T23:25:31.877Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 57,
-    "managerCognitoId": "us-east-2:89012345-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 58,
-    "name": "One-bedroom apartment on S Marengo Ave",
-    "description": "A one-bedroom apartment in Pasadena, about 705 sq ft. The kitchen and bathroom were renovated recently. It has a walk-in closet, a dishwasher and an in-unit washer and dryer. No pets, please.",
-    "pricePerMonth": 2150,
-    "securityDeposit": 2150,
-    "applicationFee": 70,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-31.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg"
-    ],
-    "amenities": [
-      "WalkInClosets",
-      "Dishwasher",
-      "WasherDryer",
-      "WiFi",
-      "HighSpeedInternet"
-    ],
-    "highlights": [
-      "RecentlyRenovated",
-      "Intercom",
-      "AirConditioning",
-      "TubShower"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 705,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-24T18:47:56.120Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 58,
-    "managerCognitoId": "us-east-2:90123456-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 59,
-    "name": "Two-bedroom townhouse on S Marengo Ave",
-    "description": "A two-bedroom townhouse in Pasadena, about 871 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Memorial Park and Lake stations on the A Line are close. It has a dishwasher. No pets, please.",
-    "pricePerMonth": 2900,
-    "securityDeposit": 2900,
-    "applicationFee": 40,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-01.jpg"
-    ],
-    "amenities": [
-      "Refrigerator",
-      "Dishwasher",
-      "WiFi"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "CloseToTransit",
-      "RecentlyRenovated",
-      "AirConditioning",
-      "SmokeFree",
-      "HighSpeedInternetAccess"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 871,
-    "propertyType": "Townhouse",
-    "postedDate": "2026-11-02T06:10:23.473Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 59,
-    "managerCognitoId": "us-east-2:01234567-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 60,
-    "name": "Studio apartment on N Los Robles Ave",
-    "description": "A studio apartment in Pasadena, about 549 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has an in-unit washer and dryer, a walk-in closet, hardwood floors, a dishwasher and air conditioning. No pets, please.",
-    "pricePerMonth": 1750,
-    "securityDeposit": 1750,
-    "applicationFee": 70,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-20.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-15.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
-    ],
-    "amenities": [
-      "WasherDryer",
-      "WalkInClosets",
-      "HardwoodFloors",
-      "Dishwasher",
-      "AirConditioning",
-      "Microwave"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "RecentlyRenovated",
-      "HighSpeedInternetAccess"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 0,
-    "baths": 1,
-    "squareFeet": 549,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-28T03:54:15.924Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 60,
-    "managerCognitoId": "010be580-60a1-70ae-780e-18a6fd94ad32"
-  },
-  {
-    "id": 61,
-    "name": "One-bedroom apartment on N Los Robles Ave",
-    "description": "A one-bedroom apartment in Pasadena, about 783 sq ft. It sits on a quiet residential street. The main windows look out over the San Gabriel Mountains. It has hardwood floors, air conditioning, a shared gym and a dishwasher. Dogs and cats are welcome.",
-    "pricePerMonth": 2425,
-    "securityDeposit": 2425,
-    "applicationFee": 45,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-36.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-15.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
-    ],
-    "amenities": [
-      "HardwoodFloors",
-      "AirConditioning",
-      "Gym",
-      "Refrigerator",
-      "Dishwasher",
-      "Microwave",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "GreatView",
-      "Heating",
-      "SmokeFree",
-      "Intercom"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 1,
-    "baths": 1,
-    "squareFeet": 783,
-    "propertyType": "Apartment",
-    "postedDate": "2026-09-09T19:49:30.697Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 61,
-    "managerCognitoId": "us-east-2:23456789-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 62,
-    "name": "Two-bedroom apartment on N Fairfax Ave",
-    "description": "A two-bedroom apartment in West Hollywood, about 939 sq ft. The kitchen and bathroom were renovated recently. It has a parking space, hardwood floors and an in-unit washer and dryer. No pets, please.",
-    "pricePerMonth": 3425,
-    "securityDeposit": 3425,
-    "applicationFee": 45,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-33.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-02.jpg"
-    ],
-    "amenities": [
-      "HighSpeedInternet",
-      "Parking",
-      "WiFi",
-      "HardwoodFloors",
-      "WasherDryer"
-    ],
-    "highlights": [
-      "RecentlyRenovated",
-      "WasherDryer"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 939,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-09T23:25:44.985Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 62,
-    "managerCognitoId": "us-east-2:34567890-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 63,
-    "name": "Two-bedroom apartment on N Kings Rd",
-    "description": "A two-bedroom apartment in West Hollywood, about 1,023 sq ft. The main windows look out over the Hollywood Hills. It has an in-unit washer and dryer and a parking space. Dogs and cats are welcome.",
-    "pricePerMonth": 3475,
-    "securityDeposit": 3475,
-    "applicationFee": 50,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-04.jpg"
-    ],
-    "amenities": [
-      "WasherDryer",
-      "WiFi",
-      "Microwave",
-      "Parking",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "GreatView",
-      "AirConditioning",
-      "Intercom"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 1023,
-    "propertyType": "Apartment",
-    "postedDate": "2026-10-31T09:36:14.106Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 63,
-    "managerCognitoId": "us-east-2:45678901-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 64,
-    "name": "Four-bedroom house on N Fairfax Ave",
-    "description": "A four-bedroom house in West Hollywood, about 3,362 sq ft. It has air conditioning, a parking space, a dishwasher and a pool. No pets, please.",
-    "pricePerMonth": 5100,
-    "securityDeposit": 5100,
-    "applicationFee": 45,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
-    ],
-    "amenities": [
-      "AirConditioning",
-      "Parking",
-      "HighSpeedInternet",
-      "Refrigerator",
-      "Dishwasher",
-      "Pool"
-    ],
-    "highlights": [
-      "SmokeFree"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 4,
-    "baths": 3,
-    "squareFeet": 3362,
-    "propertyType": "Villa",
-    "postedDate": "2026-11-29T10:38:39.369Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 64,
-    "managerCognitoId": "us-east-2:56789012-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 65,
-    "name": "Studio apartment on N Kings Rd",
-    "description": "A studio apartment in West Hollywood, about 486 sq ft. The kitchen and bathroom were renovated recently. It has a parking space and hardwood floors. Dogs and cats are welcome.",
-    "pricePerMonth": 2175,
-    "securityDeposit": 2175,
-    "applicationFee": 50,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-30.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg"
-    ],
-    "amenities": [
-      "Parking",
-      "Refrigerator",
-      "HardwoodFloors",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "RecentlyRenovated",
-      "TubShower"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 0,
-    "baths": 1,
-    "squareFeet": 486,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-15T07:41:52.564Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 65,
-    "managerCognitoId": "us-east-2:67890123-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 66,
-    "name": "Two-bedroom apartment on N Fairfax Ave",
-    "description": "A two-bedroom apartment in West Hollywood, about 1,144 sq ft. The kitchen and bathroom were renovated recently. It has a walk-in closet, a shared gym, a parking space and a dishwasher. No pets, please.",
-    "pricePerMonth": 3475,
-    "securityDeposit": 3475,
-    "applicationFee": 65,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-38.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-15.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
-    ],
-    "amenities": [
       "WalkInClosets",
       "Gym",
       "Parking",
-      "Refrigerator",
-      "Dishwasher",
-      "WiFi"
-    ],
-    "highlights": [
-      "RecentlyRenovated",
-      "AirConditioning",
-      "WasherDryer",
-      "TubShower"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 1144,
-    "propertyType": "Apartment",
-    "postedDate": "2026-11-08T21:38:06.281Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 66,
-    "managerCognitoId": "us-east-2:78901234-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 67,
-    "name": "Two-bedroom townhouse on N Crescent Heights Blvd",
-    "description": "A two-bedroom townhouse in West Hollywood, about 1,081 sq ft. It sits on a quiet residential street. It has a walk-in closet, an in-unit washer and dryer, a dishwasher and hardwood floors. Dogs and cats are welcome.",
-    "pricePerMonth": 3600,
-    "securityDeposit": 3600,
-    "applicationFee": 55,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-11.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg"
-    ],
-    "amenities": [
-      "Microwave",
-      "WalkInClosets",
-      "WasherDryer",
-      "Dishwasher",
-      "HardwoodFloors",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "AirConditioning"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 2,
-    "squareFeet": 1081,
-    "propertyType": "Townhouse",
-    "postedDate": "2026-11-10T05:04:41.601Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 67,
-    "managerCognitoId": "us-east-2:89012345-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 68,
-    "name": "Two-bedroom apartment on Santa Monica Blvd",
-    "description": "A two-bedroom apartment in West Hollywood, about 1,118 sq ft. It has hardwood floors, a parking space, a dishwasher and an in-unit washer and dryer. Dogs and cats are welcome.",
-    "pricePerMonth": 3525,
-    "securityDeposit": 3525,
-    "applicationFee": 45,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg"
-    ],
-    "amenities": [
-      "HardwoodFloors",
-      "Parking",
-      "HighSpeedInternet",
-      "Dishwasher",
-      "WasherDryer",
-      "PetsAllowed"
-    ],
-    "highlights": [
-      "HighSpeedInternetAccess"
-    ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 1118,
-    "propertyType": "Apartment",
-    "postedDate": "2026-09-04T14:34:50.088Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 68,
-    "managerCognitoId": "us-east-2:90123456-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 69,
-    "name": "Two-bedroom apartment on York Blvd",
-    "description": "A two-bedroom apartment in Highland Park, about 920 sq ft. It sits on a quiet residential street. The main windows look out over the Arroyo Seco hills. The Highland Park station on the A Line is within walking distance. It has air conditioning, a shared gym, hardwood floors and an in-unit washer and dryer. No pets, please.",
-    "pricePerMonth": 2275,
-    "securityDeposit": 2275,
-    "applicationFee": 60,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-34.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg"
-    ],
-    "amenities": [
-      "Refrigerator",
-      "Microwave",
-      "AirConditioning",
-      "Gym",
-      "HardwoodFloors",
       "WasherDryer"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "CloseToTransit",
-      "GreatView",
-      "HighSpeedInternetAccess",
-      "AirConditioning"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 2,
-    "squareFeet": 920,
-    "propertyType": "Apartment",
-    "postedDate": "2026-09-19T02:23:38.856Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 69,
-    "managerCognitoId": "us-east-2:01234567-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 70,
-    "name": "Three-bedroom apartment on Aldama St",
-    "description": "A three-bedroom apartment in Highland Park, about 1,615 sq ft. It sits on a quiet residential street. The main windows look out over the Arroyo Seco hills. It has an in-unit washer and dryer and a parking space. No pets, please.",
-    "pricePerMonth": 2625,
-    "securityDeposit": 2625,
-    "applicationFee": 50,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-19.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg"
-    ],
-    "amenities": [
-      "Refrigerator",
-      "WasherDryer",
-      "Parking"
     ],
     "highlights": [
       "QuietNeighborhood",
       "GreatView",
-      "SmokeFree",
-      "TubShower"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 1615,
-    "propertyType": "Apartment",
-    "postedDate": "2026-09-10T17:30:13.243Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 70,
-    "managerCognitoId": "010be580-60a1-70ae-780e-18a6fd94ad32"
-  },
-  {
-    "id": 71,
-    "name": "Three-bedroom cottage on Avenue 56",
-    "description": "A three-bedroom cottage in Highland Park, about 1,341 sq ft. The Highland Park station on the A Line is within walking distance. It has a parking space. No pets, please.",
-    "pricePerMonth": 2525,
-    "securityDeposit": 2525,
-    "applicationFee": 75,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg"
-    ],
-    "amenities": [
-      "Refrigerator",
-      "Parking"
-    ],
-    "highlights": [
-      "CloseToTransit",
-      "AirConditioning",
-      "Heating"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": true,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 1341,
-    "propertyType": "Cottage",
-    "postedDate": "2026-09-11T04:25:33.908Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 71,
-    "managerCognitoId": "us-east-2:23456789-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 72,
-    "name": "Two-bedroom cottage on Aldama St",
-    "description": "A two-bedroom cottage in Highland Park, about 1,106 sq ft. The kitchen and bathroom were renovated recently. It has a dishwasher and air conditioning. No pets, please.",
-    "pricePerMonth": 2325,
-    "securityDeposit": 2325,
-    "applicationFee": 45,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg"
-    ],
-    "amenities": [
-      "HighSpeedInternet",
-      "Refrigerator",
-      "Dishwasher",
-      "AirConditioning",
-      "Microwave"
-    ],
-    "highlights": [
-      "RecentlyRenovated",
       "HighSpeedInternetAccess",
-      "AirConditioning",
-      "WasherDryer"
-    ],
-    "isPetsAllowed": false,
-    "isParkingIncluded": false,
-    "beds": 2,
-    "baths": 1,
-    "squareFeet": 1106,
-    "propertyType": "Cottage",
-    "postedDate": "2026-10-03T09:02:00.056Z",
-    "averageRating": 0,
-    "numberOfReviews": 0,
-    "locationId": 72,
-    "managerCognitoId": "us-east-2:34567890-90ab-cdef-1234-567890abcdef"
-  },
-  {
-    "id": 73,
-    "name": "Two-bedroom townhouse on Monte Vista St",
-    "description": "A two-bedroom townhouse in Highland Park, about 1,129 sq ft. It sits on a quiet residential street. The Highland Park station on the A Line is within walking distance. It has air conditioning and a parking space. No pets, please.",
-    "pricePerMonth": 2100,
-    "securityDeposit": 2100,
-    "applicationFee": 40,
-    "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-01.jpg"
-    ],
-    "amenities": [
-      "AirConditioning",
-      "WiFi",
-      "HighSpeedInternet",
-      "Parking",
-      "Refrigerator"
-    ],
-    "highlights": [
-      "QuietNeighborhood",
-      "CloseToTransit",
-      "Intercom",
-      "TubShower",
+      "WasherDryer",
       "Heating"
     ],
     "isPetsAllowed": false,
@@ -2710,8 +1789,932 @@
     "beds": 2,
     "baths": 1,
     "squareFeet": 1129,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-02T22:55:00.383Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 48,
+    "managerCognitoId": "us-east-2:90123456-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 49,
+    "name": "Two-bedroom apartment on Main St",
+    "description": "A two-bedroom apartment in Venice, about 956 sq ft. It sits on a quiet residential street. It has a walk-in closet, a dishwasher and hardwood floors. No pets, please.",
+    "pricePerMonth": 4175,
+    "securityDeposit": 4175,
+    "applicationFee": 65,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-26.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg"
+    ],
+    "amenities": [
+      "WalkInClosets",
+      "Microwave",
+      "Dishwasher",
+      "WiFi",
+      "HardwoodFloors"
+    ],
+    "highlights": [
+      "QuietNeighborhood",
+      "AirConditioning",
+      "HighSpeedInternetAccess"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 956,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-04T01:31:00.416Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 49,
+    "managerCognitoId": "us-east-2:01234567-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 50,
+    "name": "Three-bedroom apartment on Venice Blvd",
+    "description": "A three-bedroom apartment in Venice, about 1,275 sq ft. The main windows look out over the canals. It has air conditioning, hardwood floors, a walk-in closet and a dishwasher. Dogs and cats are welcome.",
+    "pricePerMonth": 4375,
+    "securityDeposit": 4375,
+    "applicationFee": 55,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg"
+    ],
+    "amenities": [
+      "AirConditioning",
+      "HighSpeedInternet",
+      "WiFi",
+      "HardwoodFloors",
+      "WalkInClosets",
+      "Dishwasher",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "GreatView",
+      "WasherDryer"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 3,
+    "baths": 2,
+    "squareFeet": 1275,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-27T09:27:03.290Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 50,
+    "managerCognitoId": "010be580-60a1-70ae-780e-18a6fd94ad32"
+  },
+  {
+    "id": 51,
+    "name": "Four-bedroom house on Electric Ave",
+    "description": "A four-bedroom house in Venice, about 3,647 sq ft. The main windows look out over the canals. It has a dishwasher, a walk-in closet, a parking space and a pool. No pets, please.",
+    "pricePerMonth": 5350,
+    "securityDeposit": 5350,
+    "applicationFee": 35,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg"
+    ],
+    "amenities": [
+      "Dishwasher",
+      "WalkInClosets",
+      "Refrigerator",
+      "Parking",
+      "Pool"
+    ],
+    "highlights": [
+      "GreatView",
+      "Heating",
+      "TubShower",
+      "SmokeFree"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 4,
+    "baths": 3,
+    "squareFeet": 3647,
+    "propertyType": "Villa",
+    "postedDate": "2026-11-14T23:01:14.443Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 51,
+    "managerCognitoId": "us-east-2:23456789-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 52,
+    "name": "One-bedroom cottage on Electric Ave",
+    "description": "A one-bedroom cottage in Venice, about 725 sq ft. It sits on a quiet residential street. The main windows look out over the canals. The kitchen and bathroom were renovated recently. It has a parking space and air conditioning. No pets, please.",
+    "pricePerMonth": 3350,
+    "securityDeposit": 3350,
+    "applicationFee": 40,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg"
+    ],
+    "amenities": [
+      "HighSpeedInternet",
+      "Parking",
+      "AirConditioning",
+      "Refrigerator",
+      "Microwave"
+    ],
+    "highlights": [
+      "QuietNeighborhood",
+      "GreatView",
+      "RecentlyRenovated",
+      "TubShower",
+      "HighSpeedInternetAccess",
+      "WasherDryer"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 725,
+    "propertyType": "Cottage",
+    "postedDate": "2026-11-04T13:02:23.560Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 52,
+    "managerCognitoId": "us-east-2:34567890-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 53,
+    "name": "Studio tiny house on Electric Ave",
+    "description": "A studio tiny house in Venice, about 378 sq ft. It has hardwood floors, a parking space and an in-unit washer and dryer. Dogs and cats are welcome.",
+    "pricePerMonth": 2225,
+    "securityDeposit": 2225,
+    "applicationFee": 70,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg"
+    ],
+    "amenities": [
+      "HardwoodFloors",
+      "Refrigerator",
+      "Microwave",
+      "Parking",
+      "WasherDryer",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "SmokeFree",
+      "HighSpeedInternetAccess",
+      "TubShower"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 0,
+    "baths": 1,
+    "squareFeet": 378,
+    "propertyType": "Tinyhouse",
+    "postedDate": "2026-10-08T23:51:52.108Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 53,
+    "managerCognitoId": "us-east-2:45678901-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 54,
+    "name": "Room in a shared apartment on Abbot Kinney Blvd",
+    "description": "A private bedroom in a shared apartment in Venice, about 251 sq ft, with a shared kitchen and living room. It has a shared gym, hardwood floors, a dishwasher, air conditioning and a parking space. Dogs and cats are welcome.",
+    "pricePerMonth": 1500,
+    "securityDeposit": 1500,
+    "applicationFee": 65,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-28.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg"
+    ],
+    "amenities": [
+      "Gym",
+      "HardwoodFloors",
+      "Dishwasher",
+      "AirConditioning",
+      "Parking",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "SmokeFree"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 251,
+    "propertyType": "Rooms",
+    "postedDate": "2026-09-14T20:51:02.943Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 54,
+    "managerCognitoId": "us-east-2:56789012-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 55,
+    "name": "Two-bedroom apartment on Electric Ave",
+    "description": "A two-bedroom apartment in Venice, about 960 sq ft. It has a walk-in closet, air conditioning, hardwood floors and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 4000,
+    "securityDeposit": 4000,
+    "applicationFee": 35,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-31.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg"
+    ],
+    "amenities": [
+      "WalkInClosets",
+      "AirConditioning",
+      "WiFi",
+      "Refrigerator",
+      "HardwoodFloors",
+      "Gym",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "TubShower",
+      "Intercom"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 2,
+    "baths": 1,
+    "squareFeet": 960,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-23T15:04:04.694Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 55,
+    "managerCognitoId": "us-east-2:67890123-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 56,
+    "name": "One-bedroom cottage on N Los Robles Ave",
+    "description": "A one-bedroom cottage in Pasadena, about 642 sq ft. The main windows look out over the San Gabriel Mountains. It has a dishwasher and hardwood floors. No pets, please.",
+    "pricePerMonth": 2375,
+    "securityDeposit": 2375,
+    "applicationFee": 55,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg"
+    ],
+    "amenities": [
+      "Dishwasher",
+      "HardwoodFloors",
+      "HighSpeedInternet"
+    ],
+    "highlights": [
+      "GreatView",
+      "HighSpeedInternetAccess",
+      "AirConditioning"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 642,
+    "propertyType": "Cottage",
+    "postedDate": "2026-09-21T20:18:59.127Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 56,
+    "managerCognitoId": "us-east-2:78901234-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 57,
+    "name": "Four-bedroom house on E Colorado Blvd",
+    "description": "A four-bedroom house in Pasadena, about 3,041 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Memorial Park and Lake stations on the A Line are close. It has hardwood floors, a parking space, a walk-in closet and a pool. No pets, please.",
+    "pricePerMonth": 3850,
+    "securityDeposit": 3850,
+    "applicationFee": 55,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg"
+    ],
+    "amenities": [
+      "Microwave",
+      "HardwoodFloors",
+      "Parking",
+      "WalkInClosets",
+      "HighSpeedInternet",
+      "Pool"
+    ],
+    "highlights": [
+      "QuietNeighborhood",
+      "CloseToTransit",
+      "RecentlyRenovated",
+      "WasherDryer",
+      "AirConditioning"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 4,
+    "baths": 3,
+    "squareFeet": 3041,
+    "propertyType": "Villa",
+    "postedDate": "2026-09-02T10:54:40.804Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 57,
+    "managerCognitoId": "us-east-2:89012345-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 58,
+    "name": "Three-bedroom townhouse on S Marengo Ave",
+    "description": "A three-bedroom townhouse in Pasadena, about 1,585 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. It has an in-unit washer and dryer, a walk-in closet and a parking space. Dogs and cats are welcome.",
+    "pricePerMonth": 3250,
+    "securityDeposit": 3250,
+    "applicationFee": 55,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg"
+    ],
+    "amenities": [
+      "WasherDryer",
+      "WalkInClosets",
+      "Refrigerator",
+      "Parking",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "QuietNeighborhood",
+      "RecentlyRenovated",
+      "HighSpeedInternetAccess"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 3,
+    "baths": 2,
+    "squareFeet": 1585,
     "propertyType": "Townhouse",
-    "postedDate": "2026-09-19T18:13:49.183Z",
+    "postedDate": "2026-09-15T19:22:55.186Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 58,
+    "managerCognitoId": "us-east-2:90123456-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 59,
+    "name": "Three-bedroom house on N Los Robles Ave",
+    "description": "A three-bedroom house in Pasadena, about 3,372 sq ft. Memorial Park and Lake stations on the A Line are close. It has a dishwasher, a walk-in closet, a parking space, hardwood floors and a pool. No pets, please.",
+    "pricePerMonth": 4125,
+    "securityDeposit": 4125,
+    "applicationFee": 55,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg"
+    ],
+    "amenities": [
+      "Dishwasher",
+      "WalkInClosets",
+      "Parking",
+      "HardwoodFloors",
+      "Pool"
+    ],
+    "highlights": [
+      "CloseToTransit",
+      "TubShower",
+      "HighSpeedInternetAccess",
+      "SmokeFree"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 3,
+    "baths": 2,
+    "squareFeet": 3372,
+    "propertyType": "Villa",
+    "postedDate": "2026-10-17T14:50:55.207Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 59,
+    "managerCognitoId": "us-east-2:01234567-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 60,
+    "name": "One-bedroom apartment on N Los Robles Ave",
+    "description": "A one-bedroom apartment in Pasadena, about 776 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. Memorial Park and Lake stations on the A Line are close. It has a shared gym and a parking space. Dogs and cats are welcome.",
+    "pricePerMonth": 2125,
+    "securityDeposit": 2125,
+    "applicationFee": 40,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-20.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg"
+    ],
+    "amenities": [
+      "Gym",
+      "WiFi",
+      "Parking",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "QuietNeighborhood",
+      "CloseToTransit",
+      "RecentlyRenovated",
+      "HighSpeedInternetAccess",
+      "SmokeFree"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 776,
+    "propertyType": "Apartment",
+    "postedDate": "2026-11-20T01:53:32.509Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 60,
+    "managerCognitoId": "010be580-60a1-70ae-780e-18a6fd94ad32"
+  },
+  {
+    "id": 61,
+    "name": "Studio apartment on E Colorado Blvd",
+    "description": "A studio apartment in Pasadena, about 521 sq ft. It has a parking space, a walk-in closet and hardwood floors. No pets, please.",
+    "pricePerMonth": 1800,
+    "securityDeposit": 1800,
+    "applicationFee": 50,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-36.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg"
+    ],
+    "amenities": [
+      "Parking",
+      "HighSpeedInternet",
+      "Microwave",
+      "WalkInClosets",
+      "HardwoodFloors",
+      "WiFi"
+    ],
+    "highlights": [
+      "Intercom"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 0,
+    "baths": 1,
+    "squareFeet": 521,
+    "propertyType": "Apartment",
+    "postedDate": "2026-11-29T23:40:29.100Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 61,
+    "managerCognitoId": "us-east-2:23456789-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 62,
+    "name": "Three-bedroom apartment on N Los Robles Ave",
+    "description": "A three-bedroom apartment in Pasadena, about 1,572 sq ft. It sits on a quiet residential street. Memorial Park and Lake stations on the A Line are close. It has a shared gym, a parking space and a walk-in closet. Dogs and cats are welcome.",
+    "pricePerMonth": 3475,
+    "securityDeposit": 3475,
+    "applicationFee": 65,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-33.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg"
+    ],
+    "amenities": [
+      "Refrigerator",
+      "Gym",
+      "Parking",
+      "WalkInClosets",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "QuietNeighborhood",
+      "CloseToTransit",
+      "Intercom",
+      "WasherDryer",
+      "AirConditioning"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 3,
+    "baths": 2,
+    "squareFeet": 1572,
+    "propertyType": "Apartment",
+    "postedDate": "2026-11-22T17:30:14.059Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 62,
+    "managerCognitoId": "us-east-2:34567890-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 63,
+    "name": "Three-bedroom house on N Kings Rd",
+    "description": "A three-bedroom house in West Hollywood, about 2,890 sq ft. The main windows look out over the Hollywood Hills. The kitchen and bathroom were renovated recently. It has hardwood floors and air conditioning. No pets, please.",
+    "pricePerMonth": 4575,
+    "securityDeposit": 4575,
+    "applicationFee": 60,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-09.jpg"
+    ],
+    "amenities": [
+      "Microwave",
+      "HardwoodFloors",
+      "AirConditioning"
+    ],
+    "highlights": [
+      "GreatView",
+      "RecentlyRenovated",
+      "HighSpeedInternetAccess",
+      "TubShower"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 3,
+    "baths": 2,
+    "squareFeet": 2890,
+    "propertyType": "Villa",
+    "postedDate": "2026-10-13T14:44:10.202Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 63,
+    "managerCognitoId": "us-east-2:45678901-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 64,
+    "name": "Two-bedroom townhouse on Fountain Ave",
+    "description": "A two-bedroom townhouse in West Hollywood, about 1,079 sq ft. It has a parking space, a dishwasher and hardwood floors. Dogs and cats are welcome.",
+    "pricePerMonth": 3725,
+    "securityDeposit": 3725,
+    "applicationFee": 45,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-07.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-11.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg"
+    ],
+    "amenities": [
+      "Parking",
+      "Microwave",
+      "Dishwasher",
+      "HardwoodFloors",
+      "WiFi",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "Heating",
+      "SmokeFree",
+      "HighSpeedInternetAccess"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 1079,
+    "propertyType": "Townhouse",
+    "postedDate": "2026-10-27T00:26:47.636Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 64,
+    "managerCognitoId": "us-east-2:56789012-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 65,
+    "name": "One-bedroom apartment on N Kings Rd",
+    "description": "A one-bedroom apartment in West Hollywood, about 658 sq ft. The main windows look out over the Hollywood Hills. The kitchen and bathroom were renovated recently. It has a dishwasher, hardwood floors, a parking space and air conditioning. No pets, please.",
+    "pricePerMonth": 3075,
+    "securityDeposit": 3075,
+    "applicationFee": 55,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg"
+    ],
+    "amenities": [
+      "Dishwasher",
+      "HardwoodFloors",
+      "Parking",
+      "Microwave",
+      "AirConditioning",
+      "WiFi"
+    ],
+    "highlights": [
+      "GreatView",
+      "RecentlyRenovated",
+      "Intercom"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 658,
+    "propertyType": "Apartment",
+    "postedDate": "2026-10-21T22:55:17.208Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 65,
+    "managerCognitoId": "us-east-2:67890123-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 66,
+    "name": "Studio apartment on N Fairfax Ave",
+    "description": "A studio apartment in West Hollywood, about 492 sq ft. It has hardwood floors and an in-unit washer and dryer. Dogs and cats are welcome.",
+    "pricePerMonth": 2175,
+    "securityDeposit": 2175,
+    "applicationFee": 35,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-30.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg"
+    ],
+    "amenities": [
+      "HighSpeedInternet",
+      "HardwoodFloors",
+      "Refrigerator",
+      "WiFi",
+      "WasherDryer",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "AirConditioning"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 0,
+    "baths": 1,
+    "squareFeet": 492,
+    "propertyType": "Apartment",
+    "postedDate": "2026-11-14T10:45:04.277Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 66,
+    "managerCognitoId": "us-east-2:78901234-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 67,
+    "name": "Two-bedroom apartment on N Fairfax Ave",
+    "description": "A two-bedroom apartment in West Hollywood, about 1,103 sq ft. It has a parking space and a dishwasher. No pets, please.",
+    "pricePerMonth": 3650,
+    "securityDeposit": 3650,
+    "applicationFee": 40,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-38.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
+    ],
+    "amenities": [
+      "Parking",
+      "Dishwasher",
+      "WiFi"
+    ],
+    "highlights": [
+      "WasherDryer"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 2,
+    "baths": 2,
+    "squareFeet": 1103,
+    "propertyType": "Apartment",
+    "postedDate": "2026-10-03T14:25:29.264Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 67,
+    "managerCognitoId": "us-east-2:89012345-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 68,
+    "name": "One-bedroom apartment on Fountain Ave",
+    "description": "A one-bedroom apartment in West Hollywood, about 793 sq ft. It has air conditioning, a dishwasher and a walk-in closet. No pets, please.",
+    "pricePerMonth": 2900,
+    "securityDeposit": 2900,
+    "applicationFee": 50,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-11.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg"
+    ],
+    "amenities": [
+      "Microwave",
+      "WiFi",
+      "AirConditioning",
+      "Dishwasher",
+      "WalkInClosets"
+    ],
+    "highlights": [
+      "WasherDryer",
+      "AirConditioning"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 793,
+    "propertyType": "Apartment",
+    "postedDate": "2026-11-22T13:11:43.910Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 68,
+    "managerCognitoId": "us-east-2:90123456-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 69,
+    "name": "Two-bedroom apartment on N Crescent Heights Blvd",
+    "description": "A two-bedroom apartment in West Hollywood, about 972 sq ft. The main windows look out over the Hollywood Hills. Frequent buses run along Santa Monica Blvd. It has a dishwasher and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 3300,
+    "securityDeposit": 3300,
+    "applicationFee": 45,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-34.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-03.jpg"
+    ],
+    "amenities": [
+      "HighSpeedInternet",
+      "Dishwasher",
+      "Gym",
+      "Refrigerator",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "CloseToTransit",
+      "GreatView",
+      "Intercom",
+      "TubShower"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 2,
+    "baths": 1,
+    "squareFeet": 972,
+    "propertyType": "Apartment",
+    "postedDate": "2026-10-10T20:53:38.757Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 69,
+    "managerCognitoId": "us-east-2:01234567-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 70,
+    "name": "One-bedroom cottage on York Blvd",
+    "description": "A one-bedroom cottage in Highland Park, about 714 sq ft. The kitchen and bathroom were renovated recently. It has a parking space, air conditioning and a walk-in closet. Dogs and cats are welcome.",
+    "pricePerMonth": 1900,
+    "securityDeposit": 1900,
+    "applicationFee": 40,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
+    ],
+    "amenities": [
+      "Refrigerator",
+      "Parking",
+      "WiFi",
+      "HighSpeedInternet",
+      "AirConditioning",
+      "WalkInClosets",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "RecentlyRenovated",
+      "WasherDryer",
+      "Heating",
+      "AirConditioning"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 714,
+    "propertyType": "Cottage",
+    "postedDate": "2026-09-12T04:10:14.816Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 70,
+    "managerCognitoId": "010be580-60a1-70ae-780e-18a6fd94ad32"
+  },
+  {
+    "id": 71,
+    "name": "One-bedroom apartment on Aldama St",
+    "description": "A one-bedroom apartment in Highland Park, about 748 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. The Highland Park station on the A Line is within walking distance. It has a walk-in closet and a parking space. Dogs and cats are welcome.",
+    "pricePerMonth": 1800,
+    "securityDeposit": 1800,
+    "applicationFee": 55,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-19.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-06.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-02.jpg"
+    ],
+    "amenities": [
+      "WalkInClosets",
+      "Parking",
+      "Microwave",
+      "WiFi",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "QuietNeighborhood",
+      "CloseToTransit",
+      "RecentlyRenovated",
+      "TubShower",
+      "SmokeFree"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": true,
+    "beds": 1,
+    "baths": 1,
+    "squareFeet": 748,
+    "propertyType": "Apartment",
+    "postedDate": "2026-09-10T20:47:32.651Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 71,
+    "managerCognitoId": "us-east-2:23456789-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 72,
+    "name": "Three-bedroom cottage on Monte Vista St",
+    "description": "A three-bedroom cottage in Highland Park, about 1,380 sq ft. The Highland Park station on the A Line is within walking distance. It has an in-unit washer and dryer, a dishwasher and air conditioning. Dogs and cats are welcome.",
+    "pricePerMonth": 2550,
+    "securityDeposit": 2550,
+    "applicationFee": 45,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-cottage-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
+    ],
+    "amenities": [
+      "WasherDryer",
+      "WiFi",
+      "Dishwasher",
+      "AirConditioning",
+      "Microwave",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "CloseToTransit",
+      "WasherDryer",
+      "SmokeFree",
+      "AirConditioning"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 3,
+    "baths": 2.5,
+    "squareFeet": 1380,
+    "propertyType": "Cottage",
+    "postedDate": "2026-11-05T03:42:03.329Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 72,
+    "managerCognitoId": "us-east-2:34567890-90ab-cdef-1234-567890abcdef"
+  },
+  {
+    "id": 73,
+    "name": "Three-bedroom townhouse on Monte Vista St",
+    "description": "A three-bedroom townhouse in Highland Park, about 1,379 sq ft. The kitchen and bathroom were renovated recently. The Highland Park station on the A Line is within walking distance. It has a dishwasher and a shared gym. Dogs and cats are welcome.",
+    "pricePerMonth": 2600,
+    "securityDeposit": 2600,
+    "applicationFee": 70,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-02.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg"
+    ],
+    "amenities": [
+      "Dishwasher",
+      "Gym",
+      "WiFi",
+      "PetsAllowed"
+    ],
+    "highlights": [
+      "CloseToTransit",
+      "RecentlyRenovated",
+      "WasherDryer",
+      "TubShower",
+      "SmokeFree"
+    ],
+    "isPetsAllowed": true,
+    "isParkingIncluded": false,
+    "beds": 3,
+    "baths": 2.5,
+    "squareFeet": 1379,
+    "propertyType": "Townhouse",
+    "postedDate": "2026-10-21T21:41:45.605Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 73,
@@ -2719,35 +2722,34 @@
   },
   {
     "id": 74,
-    "name": "Studio tiny house on Avenue 56",
-    "description": "A studio tiny house in Highland Park, about 400 sq ft. The main windows look out over the Arroyo Seco hills. The kitchen and bathroom were renovated recently. It has hardwood floors, a parking space and an in-unit washer and dryer. Dogs and cats are welcome.",
-    "pricePerMonth": 1350,
-    "securityDeposit": 1350,
-    "applicationFee": 65,
+    "name": "One-bedroom apartment on Aldama St",
+    "description": "A one-bedroom apartment in Highland Park, about 767 sq ft. It has air conditioning. No pets, please.",
+    "pricePerMonth": 1850,
+    "securityDeposit": 1850,
+    "applicationFee": 50,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-37.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-13.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
-      "Parking",
-      "HighSpeedInternet",
-      "WasherDryer",
-      "PetsAllowed"
+      "AirConditioning",
+      "Refrigerator",
+      "Microwave"
     ],
     "highlights": [
-      "GreatView",
-      "RecentlyRenovated",
-      "SmokeFree"
+      "WasherDryer",
+      "Intercom",
+      "Heating"
     ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 0,
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 1,
     "baths": 1,
-    "squareFeet": 400,
-    "propertyType": "Tinyhouse",
-    "postedDate": "2026-10-17T20:14:49.430Z",
+    "squareFeet": 767,
+    "propertyType": "Apartment",
+    "postedDate": "2026-11-11T06:52:06.169Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 74,
@@ -2755,36 +2757,34 @@
   },
   {
     "id": 75,
-    "name": "Four-bedroom house on Overland Ave",
-    "description": "A four-bedroom house in Culver City, about 3,760 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. The E Line's Culver City station is nearby. It has an in-unit washer and dryer, hardwood floors and a pool. No pets, please.",
-    "pricePerMonth": 4175,
-    "securityDeposit": 4175,
-    "applicationFee": 65,
+    "name": "Studio tiny house on York Blvd",
+    "description": "A studio tiny house in Highland Park, about 371 sq ft. The kitchen and bathroom were renovated recently. It has hardwood floors, air conditioning and an in-unit washer and dryer. No pets, please.",
+    "pricePerMonth": 1300,
+    "securityDeposit": 1300,
+    "applicationFee": 45,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-10.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-02.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-06.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-tiny-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-tiny-02.jpg"
     ],
     "amenities": [
-      "WasherDryer",
       "HardwoodFloors",
-      "Microwave",
-      "Pool"
+      "AirConditioning",
+      "WasherDryer"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "CloseToTransit",
       "RecentlyRenovated",
+      "AirConditioning",
       "Intercom",
-      "SmokeFree"
+      "HighSpeedInternetAccess"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 4,
-    "baths": 3,
-    "squareFeet": 3760,
-    "propertyType": "Villa",
-    "postedDate": "2026-10-04T13:02:28.331Z",
+    "beds": 0,
+    "baths": 1,
+    "squareFeet": 371,
+    "propertyType": "Tinyhouse",
+    "postedDate": "2026-10-23T00:10:39.256Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 75,
@@ -2792,32 +2792,35 @@
   },
   {
     "id": 76,
-    "name": "Two-bedroom apartment on Culver Blvd",
-    "description": "A two-bedroom apartment in Culver City, about 921 sq ft. It has hardwood floors and a dishwasher. No pets, please.",
-    "pricePerMonth": 3125,
-    "securityDeposit": 3125,
-    "applicationFee": 45,
+    "name": "One-bedroom apartment on Culver Blvd",
+    "description": "A one-bedroom apartment in Culver City, about 642 sq ft. The kitchen and bathroom were renovated recently. It has a walk-in closet. No pets, please.",
+    "pricePerMonth": 2750,
+    "securityDeposit": 2750,
+    "applicationFee": 70,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-37.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-14.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-06.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-12.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg"
     ],
     "amenities": [
-      "HardwoodFloors",
-      "Dishwasher",
-      "Microwave"
+      "WalkInClosets",
+      "HighSpeedInternet",
+      "Microwave",
+      "Refrigerator"
     ],
     "highlights": [
+      "RecentlyRenovated",
       "HighSpeedInternetAccess",
-      "WasherDryer"
+      "AirConditioning"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 2,
+    "beds": 1,
     "baths": 1,
-    "squareFeet": 921,
+    "squareFeet": 642,
     "propertyType": "Apartment",
-    "postedDate": "2026-11-19T01:45:54.177Z",
+    "postedDate": "2026-11-21T22:17:51.591Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 76,
@@ -2825,36 +2828,36 @@
   },
   {
     "id": 77,
-    "name": "Three-bedroom townhouse on Main St",
-    "description": "A three-bedroom townhouse in Culver City, about 1,404 sq ft. It sits on a quiet residential street. The kitchen and bathroom were renovated recently. The E Line's Culver City station is nearby. It has a dishwasher and a parking space. Dogs and cats are welcome.",
-    "pricePerMonth": 3525,
-    "securityDeposit": 3525,
-    "applicationFee": 55,
+    "name": "Four-bedroom house on Motor Ave",
+    "description": "A four-bedroom house in Culver City, about 3,395 sq ft. The main windows look out over the Baldwin Hills. The kitchen and bathroom were renovated recently. It has air conditioning and a pool. No pets, please.",
+    "pricePerMonth": 4375,
+    "securityDeposit": 4375,
+    "applicationFee": 65,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-04.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-07.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-villa-10.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-10.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-05.jpg"
     ],
     "amenities": [
+      "AirConditioning",
+      "WiFi",
       "Refrigerator",
-      "Dishwasher",
-      "HighSpeedInternet",
-      "Parking",
-      "PetsAllowed"
+      "Pool"
     ],
     "highlights": [
-      "QuietNeighborhood",
-      "CloseToTransit",
+      "GreatView",
       "RecentlyRenovated",
-      "HighSpeedInternetAccess"
+      "SmokeFree",
+      "WasherDryer",
+      "Intercom"
     ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": true,
-    "beds": 3,
-    "baths": 2.5,
-    "squareFeet": 1404,
-    "propertyType": "Townhouse",
-    "postedDate": "2026-10-29T07:22:14.659Z",
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 4,
+    "baths": 3,
+    "squareFeet": 3395,
+    "propertyType": "Villa",
+    "postedDate": "2026-09-19T23:54:11.504Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 77,
@@ -2862,36 +2865,33 @@
   },
   {
     "id": 78,
-    "name": "One-bedroom apartment on Motor Ave",
-    "description": "A one-bedroom apartment in Culver City, about 694 sq ft. It has air conditioning, a walk-in closet and a shared gym. Dogs and cats are welcome.",
-    "pricePerMonth": 2625,
-    "securityDeposit": 2625,
-    "applicationFee": 45,
+    "name": "Studio apartment on Main St",
+    "description": "A studio apartment in Culver City, about 474 sq ft. The main windows look out over the Baldwin Hills. It has a shared gym, a parking space and an in-unit washer and dryer. No pets, please.",
+    "pricePerMonth": 2225,
+    "securityDeposit": 2225,
+    "applicationFee": 55,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-12.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-03.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-12.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-07.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-27.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-11.jpg"
     ],
     "amenities": [
-      "AirConditioning",
-      "WalkInClosets",
       "Gym",
-      "Refrigerator",
-      "PetsAllowed"
+      "Parking",
+      "WasherDryer"
     ],
     "highlights": [
-      "SmokeFree",
-      "WasherDryer",
-      "TubShower"
+      "GreatView",
+      "Heating",
+      "HighSpeedInternetAccess"
     ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 1,
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 0,
     "baths": 1,
-    "squareFeet": 694,
+    "squareFeet": 474,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-25T17:47:09.356Z",
+    "postedDate": "2026-09-19T14:20:30.777Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 78,
@@ -2899,34 +2899,38 @@
   },
   {
     "id": 79,
-    "name": "Studio apartment on Culver Blvd",
-    "description": "A studio apartment in Culver City, about 543 sq ft. The E Line's Culver City station is nearby. It has a dishwasher and a shared gym. No pets, please.",
-    "pricePerMonth": 2050,
-    "securityDeposit": 2050,
-    "applicationFee": 65,
+    "name": "Two-bedroom townhouse on Main St",
+    "description": "A two-bedroom townhouse in Culver City, about 1,109 sq ft. It sits on a quiet residential street. The E Line's Culver City station is nearby. It has a shared gym, hardwood floors and air conditioning. No pets, please.",
+    "pricePerMonth": 3075,
+    "securityDeposit": 3075,
+    "applicationFee": 35,
     "photoUrls": [
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-27.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-07.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-14.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-town-03.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-05.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-10.jpg"
     ],
     "amenities": [
-      "WiFi",
-      "Dishwasher",
-      "Gym"
+      "Gym",
+      "Refrigerator",
+      "HardwoodFloors",
+      "AirConditioning",
+      "HighSpeedInternet",
+      "WiFi"
     ],
     "highlights": [
+      "QuietNeighborhood",
       "CloseToTransit",
-      "SmokeFree",
       "Heating",
-      "WasherDryer"
+      "TubShower"
     ],
     "isPetsAllowed": false,
     "isParkingIncluded": false,
-    "beds": 0,
+    "beds": 2,
     "baths": 1,
-    "squareFeet": 543,
-    "propertyType": "Apartment",
-    "postedDate": "2026-10-10T05:14:45.440Z",
+    "squareFeet": 1109,
+    "propertyType": "Townhouse",
+    "postedDate": "2026-09-28T19:29:51.571Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 79,
@@ -2934,38 +2938,75 @@
   },
   {
     "id": 80,
-    "name": "Three-bedroom apartment on Washington Blvd",
-    "description": "A three-bedroom apartment in Culver City, about 1,430 sq ft. The main windows look out over the Baldwin Hills. It has a walk-in closet, air conditioning and a shared gym. Dogs and cats are welcome.",
-    "pricePerMonth": 3900,
-    "securityDeposit": 3900,
+    "name": "Two-bedroom apartment on Culver Blvd",
+    "description": "A two-bedroom apartment in Culver City, about 973 sq ft. The E Line's Culver City station is nearby. It has a dishwasher and a parking space. No pets, please.",
+    "pricePerMonth": 3050,
+    "securityDeposit": 3050,
     "applicationFee": 40,
     "photoUrls": [
       "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-22.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-08.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-05.jpg",
-      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-13.jpg"
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-01.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-15.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-room-08.jpg"
     ],
     "amenities": [
+      "HighSpeedInternet",
+      "Dishwasher",
       "Microwave",
-      "WalkInClosets",
-      "AirConditioning",
-      "Gym",
-      "PetsAllowed"
+      "Parking"
     ],
     "highlights": [
-      "GreatView",
-      "TubShower"
+      "CloseToTransit",
+      "SmokeFree",
+      "AirConditioning",
+      "Intercom"
     ],
-    "isPetsAllowed": true,
-    "isParkingIncluded": false,
-    "beds": 3,
+    "isPetsAllowed": false,
+    "isParkingIncluded": true,
+    "beds": 2,
     "baths": 2,
-    "squareFeet": 1430,
+    "squareFeet": 973,
     "propertyType": "Apartment",
-    "postedDate": "2026-10-04T11:46:09.976Z",
+    "postedDate": "2026-11-09T06:03:29.590Z",
     "averageRating": 0,
     "numberOfReviews": 0,
     "locationId": 80,
     "managerCognitoId": "010be580-60a1-70ae-780e-18a6fd94ad32"
+  },
+  {
+    "id": 81,
+    "name": "Studio apartment on Motor Ave",
+    "description": "A studio apartment in Culver City, about 422 sq ft. The kitchen and bathroom were renovated recently. It has a walk-in closet, a dishwasher and hardwood floors. No pets, please.",
+    "pricePerMonth": 2000,
+    "securityDeposit": 2000,
+    "applicationFee": 50,
+    "photoUrls": [
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/cover-apt-04.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-kitchen-09.jpg",
+      "https://dte4lj9t9uodb.cloudfront.net/realestate/seed/interior-bed-10.jpg"
+    ],
+    "amenities": [
+      "HighSpeedInternet",
+      "Refrigerator",
+      "WalkInClosets",
+      "Dishwasher",
+      "WiFi",
+      "HardwoodFloors"
+    ],
+    "highlights": [
+      "RecentlyRenovated",
+      "Heating"
+    ],
+    "isPetsAllowed": false,
+    "isParkingIncluded": false,
+    "beds": 0,
+    "baths": 1,
+    "squareFeet": 422,
+    "propertyType": "Apartment",
+    "postedDate": "2026-11-12T06:07:10.225Z",
+    "averageRating": 0,
+    "numberOfReviews": 0,
+    "locationId": 81,
+    "managerCognitoId": "us-east-2:23456789-90ab-cdef-1234-567890abcdef"
   }
 ]
