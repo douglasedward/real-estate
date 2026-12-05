@@ -1,21 +1,26 @@
 import { NextFunction, Request, Response } from "express";
+import { CognitoJwtVerifier } from "aws-jwt-verify";
 
-interface DecodedToken {
-  sub: string;
-  "custom:role"?: string;
+export interface TokenVerifier {
+  verify(token: string): Promise<{ sub: string; [claim: string]: unknown }>;
 }
 
-// Reads the token's payload. Like jsonwebtoken's decode() it does not check
-// the signature; jsonwebtoken itself can't load on Node 26 (its
-// buffer-equal-constant-time dependency uses the removed SlowBuffer).
-const decodeToken = (token: string): DecodedToken => {
-  const payload = token.split(".")[1];
-  if (!payload) throw new Error("token has no payload");
-  const decoded = JSON.parse(Buffer.from(payload, "base64url").toString("utf8"));
-  if (typeof decoded !== "object" || decoded === null) {
-    throw new Error("token payload is not an object");
-  }
-  return decoded as DecodedToken;
+// Checks a Cognito ID token's signature against the user pool's public keys
+// (fetched once, then cached), its expiry, issuer, audience and token_use.
+// The client sends the ID token because that is where custom:role lives.
+export const createIdTokenVerifier = (config: { userPoolId: string; clientId: string }) =>
+  CognitoJwtVerifier.create({ ...config, tokenUse: "id" });
+
+let envVerifier: TokenVerifier | null | undefined;
+
+// Read on first use, not at import: the routes build their middleware before
+// index.ts has loaded .env.
+const verifierFromEnv = (): TokenVerifier | null => {
+  if (envVerifier !== undefined) return envVerifier;
+  const userPoolId = process.env.COGNITO_USER_POOL_ID;
+  const clientId = process.env.COGNITO_USER_POOL_CLIENT_ID;
+  envVerifier = userPoolId && clientId ? createIdTokenVerifier({ userPoolId, clientId }) : null;
+  return envVerifier;
 };
 
 declare global {
@@ -29,29 +34,40 @@ declare global {
   }
 }
 
-export const authMiddleware = (allowedRoles: string[]) => {
-  return (req: Request, res: Response, next: NextFunction) => {
+export const authMiddleware = (
+  allowedRoles: string[],
+  getVerifier: () => TokenVerifier | null = verifierFromEnv
+) => {
+  return async (req: Request, res: Response, next: NextFunction) => {
     const token = req.headers.authorization?.split(" ")[1];
     if (!token) {
       res.status(401).json({ message: "Unauthorized" });
       return;
     }
 
-    try {
-      const decodedToken = decodeToken(token);
-      const userRole = decodedToken["custom:role"] || "";
-      req.user = {
-        id: decodedToken.sub,
-        role: userRole,
-      };
+    const verifier = getVerifier();
+    if (!verifier) {
+      console.error(
+        "Auth is not configured: set COGNITO_USER_POOL_ID and COGNITO_USER_POOL_CLIENT_ID"
+      );
+      res.status(503).json({ message: "Authentication is not configured" });
+      return;
+    }
 
-      if (!allowedRoles.includes(userRole.toLowerCase())) {
-        res.status(403).json({ message: "Forbidden" });
-        return;
-      }
+    let claims: Awaited<ReturnType<TokenVerifier["verify"]>>;
+    try {
+      claims = await verifier.verify(token);
     } catch (error) {
-      console.error("Failed to decode token", error);
-      res.status(400).json({ message: "Invalid token" });
+      console.warn("Rejected token:", error instanceof Error ? error.message : error);
+      res.status(401).json({ message: "Invalid token" });
+      return;
+    }
+
+    const role = typeof claims["custom:role"] === "string" ? claims["custom:role"] : "";
+    req.user = { id: claims.sub, role };
+
+    if (!allowedRoles.includes(role.toLowerCase())) {
+      res.status(403).json({ message: "Forbidden" });
       return;
     }
 

@@ -2,12 +2,6 @@
 
 ## Security
 
-- **Auth tokens are not verified.** `authMiddleware` decodes the JWT payload
-  but never checks the signature, and the old `jwt.decode` didn't either.
-  Anyone can hand-craft a token with any `sub` and
-  `"custom:role": "manager"`. Fix: verify against the Cognito user pool with
-  `aws-jwt-verify`, which has no dependencies and runs on Node 26. That needs
-  the user pool ID and the app client ID on the server.
 - **No overall ceiling on Claude spend.** CORS is open and the limits are
   per IP only. A process-wide daily cap would be cheap insurance.
 
@@ -46,5 +40,3 @@
 ## Housekeeping
 
 - The `@fortawesome/*` packages in the client are unused.
-- `client/tsconfig.tsbuildinfo` is untracked and probably belongs in
-  `.gitignore`.

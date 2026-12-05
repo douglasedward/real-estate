@@ -2,8 +2,8 @@
 
 ## Node
 
-The server and client both run on Node 26, the system Node here. Node 22
-works too, and `.nvmrc` still says 22. Node 26 used to crash the server:
+The server and client both run on Node 26, the system Node here, and
+`.nvmrc` says 26. Node 22 works too. Node 26 used to crash the server:
 `jsonwebtoken`'s dependency `buffer-equal-constant-time` uses the removed
 `SlowBuffer`. The server no longer uses `jsonwebtoken` for that reason, so
 don't add it back.
@@ -41,6 +41,7 @@ cd client && npm run dev   # site on http://localhost:3000
 | `ANTHROPIC_API_KEY` | AI search | the endpoint answers 503 and the client falls back to a place search |
 | `MAPBOX_ACCESS_TOKEN` | turning places into locations | no place becomes a location filter |
 | `TRUST_PROXY` | rate limits behind a proxy | every visitor shares the proxy's budget. Use `true`, a hop count or subnets |
+| `COGNITO_USER_POOL_ID`, `COGNITO_USER_POOL_CLIENT_ID` | signed-in routes (`/tenants`, `/managers`, applications, leases, creating listings) | those routes answer 503. Same values as the client's Cognito variables |
 | `CDN_BUCKET_NAME`, `AWS_REGION` | `npm run seed:photos` only | |
 
 `client/.env.local`:

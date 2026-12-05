@@ -17,7 +17,7 @@ server/   Express 5, Prisma, PostgreSQL with PostGIS
   src/controllers/aiControllers.ts POST /ai/search-intent handler
   src/routes/aiRoutes.ts           rate limits in front of that handler
   src/lib/propertyFilters.ts       builds the SQL WHERE for GET /properties
-  src/middleware/authMiddleware.ts role check (see open-items.md: no signature check)
+  src/middleware/authMiddleware.ts verifies the Cognito ID token, then checks the role
   prisma/                          schema, migrations, seed data and its generator
 docs/     spec, plan and photo credits
 ```
