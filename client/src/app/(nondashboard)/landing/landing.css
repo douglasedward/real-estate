@@ -610,12 +610,16 @@ html.intro-pending .landing .landing-loader {
   inset: 0;
   overflow: hidden;
 }
-.landing .panel-media img {
+/* next/image (fill) sizes the <img> inline, so the oversized frame that
+   leaves room for the sideways shift is a wrapper. */
+.landing .panel-img {
   position: absolute;
   top: 0;
   left: -10%;
   width: 120%;
   height: 100%;
+}
+.landing .panel-img img {
   object-fit: cover;
 }
 .landing .panel-scrim {
@@ -797,6 +801,19 @@ html.intro-pending .landing .landing-loader {
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .landing .results {
+    height: auto;
+    overflow: visible;
+  }
+  .landing .track {
+    flex-direction: column;
+    height: auto;
+  }
+  .landing .panel {
+    flex: 0 0 auto;
+    width: 100%;
+    height: 100svh;
+  }
   .landing .grain,
   .landing .hero-pan img,
   .landing .hero-foot i {
