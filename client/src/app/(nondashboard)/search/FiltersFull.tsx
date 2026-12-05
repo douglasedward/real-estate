@@ -86,6 +86,8 @@ const FiltersFull = () => {
         setLocalFilters((prev) => ({
           ...prev,
           coordinates: [lng, lat],
+          // An AI-set radius isn't shown here, so it doesn't carry over.
+          radiusKm: null,
         }));
       }
     } catch (err) {

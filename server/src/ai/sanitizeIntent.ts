@@ -38,7 +38,10 @@ export const sanitizeIntent = (raw: RawIntent, input: string): RawIntent => {
 
   const intent: RawIntent = {
     ...raw,
-    beds: clamp(raw.beds, 0, 10, 0.5),
+    // beds is a minimum, so 0 (a studio) narrows nothing; only
+    // petsAllowed=true is sent as a filter. Both would leave a chip that
+    // filters nothing, so they become null and their phrases drop below.
+    beds: clamp(raw.beds, 0, 10, 0.5) || null,
     baths: clamp(raw.baths, 0, 10, 0.5),
     priceMin,
     priceMax,
@@ -46,6 +49,7 @@ export const sanitizeIntent = (raw: RawIntent, input: string): RawIntent => {
     highlights: unique(raw.highlights),
     place,
     nearness: place ? raw.nearness : null,
+    petsAllowed: raw.petsAllowed === true ? true : null,
     phrases: [],
   };
 

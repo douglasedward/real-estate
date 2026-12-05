@@ -124,6 +124,19 @@ describe("POST /ai/search-intent", () => {
     expect(res.body.location).toBeNull();
   });
 
+  it("drops place phrases when the place cannot be geocoded, and does not cache that answer", async () => {
+    geocode.mockResolvedValueOnce(null);
+    const app = makeApp();
+    const res = await post(app, { text: "a quiet 2-bed near downtown" });
+    expect(res.body.phrases.map((x: { field: string }) => x.field)).toEqual([
+      "highlights",
+      "beds",
+    ]);
+    const again = await post(app, { text: "a quiet 2-bed near downtown" });
+    expect(again.body.location).toEqual(downtown);
+    expect(again.body.phrases).toEqual(intent().phrases);
+  });
+
   it("503 when the parser throws IntentUnavailableError", async () => {
     parse.mockRejectedValue(new IntentUnavailableError("timeout"));
     const res = await post(makeApp(), { text: "a quiet 2-bed" });
@@ -160,6 +173,14 @@ describe("POST /ai/search-intent", () => {
     const res = await post(app, { text: "a quiet 11-bed" });
     expect(res.status).toBe(429);
     expect(res.body).toEqual({ message: "rate_limited" });
+  });
+
+  it("cache hits do not count against the rate limit", async () => {
+    const app = makeApp();
+    for (let i = 0; i < 15; i++) {
+      expect((await post(app, { text: "a quiet 2-bed near downtown" })).status).toBe(200);
+    }
+    expect(parse).toHaveBeenCalledTimes(1);
   });
 
   it("with trust proxy, distinct X-Forwarded-For IPs get separate budgets", async () => {

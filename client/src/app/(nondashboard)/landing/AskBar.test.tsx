@@ -6,7 +6,15 @@ import { DEMO_INTENT, DEMO_SENTENCE } from "./demo";
 import { setFilters } from "@/state";
 import { filtersToSearchHref, intentToFilters, type SearchIntentResponse } from "@/lib/searchIntent";
 
-const { push, dispatch } = vi.hoisted(() => ({ push: vi.fn(), dispatch: vi.fn() }));
+const { push, dispatch, holdInView } = vi.hoisted(() => ({
+  push: vi.fn(),
+  dispatch: vi.fn(),
+  holdInView: vi.fn(),
+}));
+vi.mock("./motion", async (original) => ({
+  ...(await original<typeof import("./motion")>()),
+  holdInView,
+}));
 vi.mock("next/navigation", () => ({ useRouter: () => ({ push }) }));
 vi.mock("react-redux", () => ({ useDispatch: () => dispatch }));
 
@@ -96,6 +104,7 @@ beforeEach(() => {
   fetchMock.mockClear();
   push.mockClear();
   dispatch.mockClear();
+  holdInView.mockClear();
 });
 afterEach(() => {
   vi.useRealTimers();
@@ -124,6 +133,12 @@ describe("AskBar", () => {
     expect(litHits("hero")).toEqual(["2 bed", "Santa Monica", "pool"]);
     expect(chips("hero")).toEqual(["2 beds", "Near Santa Monica", "Pool"]);
     expect(screen.getByTestId("probe").textContent).toBe(`visitor|${TYPED}`);
+  });
+
+  it("keeps the bar in place on screen while sharing its sentence rebuilds the page", async () => {
+    renderBars();
+    await type("close", TYPED);
+    expect(holdInView).toHaveBeenCalledWith(form("close"));
   });
 
   it("shows the sentence from the other bar with its chips", async () => {

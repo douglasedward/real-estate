@@ -106,4 +106,24 @@ describe("sanitizeIntent", () => {
   it("drops an empty or whitespace-only phrase", () => {
     expect(sanitizeIntent(raw({ phrases: [p("  ")] }), input).phrases).toEqual([]);
   });
+
+  // beds is a minimum and only petsAllowed=true is sent to the API, so these
+  // values would show a chip that narrows nothing.
+  it("drops beds 0 (studio) and its phrase, since a minimum of 0 filters nothing", () => {
+    const out = sanitizeIntent(
+      raw({ beds: 0, phrases: [p("2-bed", "beds", "Studio"), p("quiet")] }),
+      input
+    );
+    expect(out.beds).toBeNull();
+    expect(out.phrases.map((x) => x.field)).toEqual(["highlights"]);
+  });
+
+  it("drops petsAllowed false and its phrase, since only true filters", () => {
+    const out = sanitizeIntent(
+      raw({ petsAllowed: false, phrases: [p("Dog friendly", "petsAllowed", "No pets")] }),
+      input
+    );
+    expect(out.petsAllowed).toBeNull();
+    expect(out.phrases).toEqual([]);
+  });
 });

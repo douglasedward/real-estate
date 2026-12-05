@@ -109,6 +109,8 @@ npm install
 
    - Create `.env` files in both client and server directories
    - Configure database connection, AWS credentials, and API endpoints
+   - The server's AI search reads `ANTHROPIC_API_KEY`, `MAPBOX_ACCESS_TOKEN` and,
+     behind a proxy or load balancer, `TRUST_PROXY`; see `server/.env.example`
 
 4. Set up the database
 

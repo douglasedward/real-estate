@@ -1,6 +1,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { renderHook } from "@testing-library/react";
-import { INTRO_GATE_SCRIPT, scrollToSection, useMotionPrefs } from "./motion";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { INTRO_GATE_SCRIPT, holdInView, scrollToSection, useMotionPrefs } from "./motion";
 
 const stubMedia = (matching: string[]) =>
   vi.stubGlobal(
@@ -83,5 +84,36 @@ describe("scrollToSection", () => {
     vi.stubGlobal("scrollTo", scrollTo);
     scrollToSection("nope");
     expect(scrollTo).not.toHaveBeenCalled();
+  });
+});
+
+// Typing in the close bar rebuilds the pinned sections above it, which
+// changes the page height under a fixed scroll position.
+describe("holdInView", () => {
+  const anchored = (tops: number[]) => {
+    const el = document.createElement("div");
+    let i = 0;
+    el.getBoundingClientRect = () => ({ top: tops[Math.min(i++, tops.length - 1)] }) as DOMRect;
+    return el;
+  };
+
+  it("after a ScrollTrigger refresh, scrolls so the element is back where it was", () => {
+    const scrollTo = vi.fn();
+    vi.stubGlobal("scrollTo", scrollTo);
+    vi.spyOn(window, "scrollY", "get").mockReturnValue(3216);
+    const release = holdInView(anchored([298, 6072]));
+    ScrollTrigger.refresh();
+    expect(scrollTo).toHaveBeenCalledWith(0, 3216 + 6072 - 298);
+    release();
+  });
+
+  it("lets go once the visitor scrolls", () => {
+    const scrollTo = vi.fn();
+    vi.stubGlobal("scrollTo", scrollTo);
+    const release = holdInView(anchored([298, 6072]));
+    window.dispatchEvent(new Event("wheel"));
+    ScrollTrigger.refresh();
+    expect(scrollTo).not.toHaveBeenCalled();
+    release();
   });
 });

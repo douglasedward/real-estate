@@ -13,6 +13,7 @@ import propertyRoutes from "./routes/propertyRoutes";
 import leaseRoutes from "./routes/leaseRoutes";
 import applicationRoutes from "./routes/applicationRoutes";
 import { createAiRouter } from "./routes/aiRoutes";
+import { parseTrustProxy } from "./lib/trustProxy";
 /* CONSTANTS */
 import { TENANT_ROLE, MANAGER_ROLE } from "./lib/constants";
 
@@ -20,8 +21,10 @@ import { TENANT_ROLE, MANAGER_ROLE } from "./lib/constants";
 dotenv.config();
 const app = express();
 // Behind a proxy, rate limits must key on the visitor's IP, not the proxy's.
-if (process.env.TRUST_PROXY) {
-  app.set("trust proxy", Number(process.env.TRUST_PROXY));
+const trustProxy = parseTrustProxy(process.env.TRUST_PROXY);
+if (trustProxy !== undefined) {
+  app.set("trust proxy", trustProxy);
+  console.log(`trust proxy: ${JSON.stringify(trustProxy)}`);
 }
 app.use(express.json());
 app.use(helmet());

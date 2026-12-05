@@ -13,7 +13,7 @@ export type SearchIntentDeps = {
 const MIN_LENGTH = 3;
 const MAX_LENGTH = 280;
 
-const cacheKey = (text: string) => text.toLowerCase().replace(/\s+/g, " ");
+export const cacheKey = (text: string) => text.toLowerCase().replace(/\s+/g, " ");
 
 export const createSearchIntentHandler =
   ({ parse, geocode, cache }: SearchIntentDeps): RequestHandler =>
@@ -43,7 +43,13 @@ export const createSearchIntentHandler =
       return;
     }
 
-    const { place, nearness, phrases, ...rest } = intent;
+    const { place, nearness, ...rest } = intent;
+    const location = place ? await geocode(place, nearness) : null;
+    // A place that did not geocode filters nothing, so its chip goes too.
+    const phrases =
+      place && !location
+        ? intent.phrases.filter((p) => p.field !== "place" && p.field !== "nearness")
+        : intent.phrases;
     const response: SearchIntentResponse = {
       filters: {
         beds: rest.beds,
@@ -56,9 +62,10 @@ export const createSearchIntentHandler =
         petsAllowed: rest.petsAllowed,
       },
       phrases,
-      location: place ? await geocode(place, nearness) : null,
+      location,
     };
 
-    cache.set(key, response);
+    // A geocoding failure may be passing (timeout, network), so it is not cached.
+    if (!place || location) cache.set(key, response);
     res.status(200).json(response);
   };

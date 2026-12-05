@@ -23,7 +23,7 @@ import {
   type SearchIntentResponse,
 } from "@/lib/searchIntent";
 import { useLandingSentence } from "./LandingSentence";
-import { useMotionPrefs } from "./motion";
+import { holdInView, useMotionPrefs } from "./motion";
 import { useMagnetic } from "./useMagnetic";
 import { ADD_MORE_NOTE, geocodeText, resolveSubmit } from "./submitSearch";
 import { DEMO_INTENT, DEMO_SENTENCE } from "./demo";
@@ -81,6 +81,7 @@ export default function AskBar({ id, placeholder, variant = "dark", ref }: Props
   const shared = useRef(sentence.text);
   const demoRun = useRef(0);
   const inputRef = useRef<HTMLInputElement>(null);
+  const formRef = useRef<HTMLFormElement>(null);
   const mirrorRef = useRef<HTMLDivElement>(null);
   const textRef = useRef<HTMLSpanElement>(null);
   const goRef = useRef<HTMLButtonElement>(null);
@@ -106,6 +107,8 @@ export default function AskBar({ id, placeholder, variant = "dark", ref }: Props
       setShown({ text, intent: liveIntent, lit: ALL });
       if (hasUsableFilters(liveIntent) && liveIntent.phrases.length > 0) {
         shared.current = text;
+        // The sections above rebuild for the new sentence and change height.
+        if (formRef.current) holdInView(formRef.current);
         setSentence(text, liveIntent);
       }
     } else if (liveStatus === "unavailable") {
@@ -205,6 +208,7 @@ export default function AskBar({ id, placeholder, variant = "dark", ref }: Props
       <form
         className={thinking ? "ask thinking" : "ask"}
         id={`ask-${id}`}
+        ref={formRef}
         data-variant={variant}
         autoComplete="off"
         onSubmit={onSubmit}

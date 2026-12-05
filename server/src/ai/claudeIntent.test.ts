@@ -44,6 +44,8 @@ describe("createIntentParser", () => {
     const [body, opts] = parse.mock.calls[0];
     expect(body).toMatchObject({
       model: "claude-opus-5-5",
+      // Room for thinking plus a five-phrase answer; unused tokens cost nothing.
+      max_tokens: 4096,
       output_config: { effort: "low" },
       betas: ["server-side-fallback-2026-07-01"],
       fallbacks: "default",

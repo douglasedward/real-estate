@@ -6,6 +6,7 @@ import { geocodePlace } from "../ai/geocode";
 import { LruCache } from "../ai/lruCache";
 import type { SearchIntentResponse } from "../ai/intentSchema";
 import {
+  cacheKey,
   createSearchIntentHandler,
   type SearchIntentDeps,
 } from "../controllers/aiControllers";
@@ -14,10 +15,15 @@ type Limits = { perMinute: number; perDay: number };
 
 const DEFAULT_LIMITS: Limits = { perMinute: 10, perDay: 100 };
 
-const limiter = (windowMs: number, limit: number) =>
+// Answers already in the cache cost nothing, so they do not use up the budget.
+const limiter = (windowMs: number, limit: number, cache: SearchIntentDeps["cache"]) =>
   rateLimit({
     windowMs,
     limit,
+    skip: (req) => {
+      const text = req.body?.text;
+      return typeof text === "string" && cache.has(cacheKey(text.trim()));
+    },
     standardHeaders: "draft-7",
     legacyHeaders: false,
     message: { message: "rate_limited" },
@@ -36,8 +42,8 @@ export const createAiRouter = (
   const router = express.Router();
   router.post(
     "/search-intent",
-    limiter(60 * 1000, limits.perMinute),
-    limiter(24 * 60 * 60 * 1000, limits.perDay),
+    limiter(60 * 1000, limits.perMinute, deps.cache),
+    limiter(24 * 60 * 60 * 1000, limits.perDay, deps.cache),
     createSearchIntentHandler(deps)
   );
   return router;

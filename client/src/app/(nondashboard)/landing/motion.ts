@@ -69,3 +69,33 @@ export function scrollToSection(id: string) {
   const reduce = window.matchMedia(QUERIES.reduce).matches;
   window.scrollTo({ top, behavior: reduce ? "auto" : "smooth" });
 }
+
+const LET_GO_EVENTS = ["wheel", "touchstart", "pointerdown"] as const;
+let releaseHold: (() => void) | null = null;
+
+// Changing the sentence rebuilds the pinned sections, which changes the page
+// height above anything below them while the scroll position stays a number.
+// Until the visitor scrolls (or `ms` passes), every ScrollTrigger refresh puts
+// `el` back where it sat on screen. Returns a function that lets go early.
+export function holdInView(el: Element, ms = 4000): () => void {
+  releaseHold?.();
+  const top = el.getBoundingClientRect().top;
+  const restore = () => {
+    const delta = el.getBoundingClientRect().top - top;
+    if (Math.abs(delta) < 1) return;
+    const y = window.scrollY + delta;
+    if (activeLenis) activeLenis.scrollTo(y, { immediate: true, force: true });
+    else window.scrollTo(0, y);
+  };
+  const release = () => {
+    clearTimeout(timer);
+    ScrollTrigger.removeEventListener("refresh", restore);
+    LET_GO_EVENTS.forEach((e) => window.removeEventListener(e, release));
+    if (releaseHold === release) releaseHold = null;
+  };
+  const timer = setTimeout(release, ms);
+  ScrollTrigger.addEventListener("refresh", restore);
+  LET_GO_EVENTS.forEach((e) => window.addEventListener(e, release, { passive: true }));
+  releaseHold = release;
+  return release;
+}
