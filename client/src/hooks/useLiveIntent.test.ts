@@ -142,6 +142,32 @@ describe("useLiveIntent", () => {
     expect(result.current).toMatchObject({ status: "unavailable", intent: null });
   });
 
+  it("parseNow cancels the pending live read of the same text", async () => {
+    const { result, rerender } = setup();
+    rerender({ text: "a quiet 2-bed" });
+    await act(async () => {
+      const pending = result.current.parseNow("a quiet 2-bed");
+      calls[0].resolve(DEMO_INTENT);
+      await pending;
+    });
+    await wait(1000);
+    expect(fetcher).toHaveBeenCalledTimes(1);
+    expect(result.current).toMatchObject({ status: "ready", intent: DEMO_INTENT });
+  });
+
+  it("a failed parseNow for the current text ends the reading state", async () => {
+    const { result, rerender } = setup();
+    rerender({ text: "a quiet 2-bed" });
+    await act(async () => {
+      const pending = result.current.parseNow("a quiet 2-bed");
+      calls[0].reject(new IntentUnavailableError());
+      await pending;
+    });
+    await wait(1000);
+    expect(fetcher).toHaveBeenCalledTimes(1);
+    expect(result.current).toMatchObject({ status: "unavailable", intent: null });
+  });
+
   it("parseNow reuses the live intent already read for the same text", async () => {
     const { result, rerender } = setup();
     rerender({ text: "a quiet 2-bed" });

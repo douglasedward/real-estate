@@ -8,6 +8,7 @@ import Lenis from "lenis";
 import {
   INTRO_GATE_SCRIPT,
   LenisContext,
+  prefersReducedMotion,
   setActiveLenis,
   useMotionPrefs,
 } from "./motion";
@@ -22,9 +23,6 @@ const display = Bricolage_Grotesque({
   axes: ["opsz"],
 });
 
-const prefersReducedMotion = () =>
-  window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
 export default function LandingShell({ children }: { children: ReactNode }) {
   const { reduce, fine } = useMotionPrefs();
   const showCursor = fine && !reduce;
@@ -34,7 +32,6 @@ export default function LandingShell({ children }: { children: ReactNode }) {
 
   // Smooth scroll, driven by GSAP's ticker so ScrollTrigger and Lenis agree.
   useEffect(() => {
-    gsap.registerPlugin(ScrollTrigger);
     if (reduce || prefersReducedMotion()) return;
     const instance = new Lenis({ lerp: 0.085, smoothWheel: true });
     instance.on("scroll", ScrollTrigger.update);

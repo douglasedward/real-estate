@@ -1,8 +1,14 @@
 "use client";
 
 import { createContext, useContext, useSyncExternalStore } from "react";
+import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useGSAP } from "@gsap/react";
 import type Lenis from "lenis";
+
+// Registered on load rather than in an effect: section effects run before
+// the shell's, and they create ScrollTriggers.
+if (typeof window !== "undefined") gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 export const INTRO_SEEN_KEY = "rentify:intro-seen";
 
@@ -16,6 +22,11 @@ const QUERIES = {
   fine: "(hover: hover) and (pointer: fine)",
   phone: "(max-width: 820px)",
 } as const;
+
+// For code that runs once at mount: useMotionPrefs still holds the server
+// snapshot (all false) during hydration.
+export const prefersReducedMotion = () =>
+  typeof window !== "undefined" && window.matchMedia(QUERIES.reduce).matches;
 
 const useMedia = (query: string) =>
   useSyncExternalStore(

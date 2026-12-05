@@ -29,6 +29,7 @@ export function useLiveIntent(
   const lastRead = useRef<{ text: string; intent: SearchIntentResponse } | null>(null);
   const disabled = useRef(false);
   const mounted = useRef(true);
+  const scheduled = useRef<{ text: string; timer: ReturnType<typeof setTimeout> } | null>(null);
 
   useEffect(() => {
     fetcherRef.current = fetcher;
@@ -96,8 +97,15 @@ export function useLiveIntent(
       return;
     }
     setStatus("reading");
-    const timer = setTimeout(() => void request(query), delayMs);
-    return () => clearTimeout(timer);
+    const timer = setTimeout(() => {
+      scheduled.current = null;
+      void request(query);
+    }, delayMs);
+    scheduled.current = { text: query, timer };
+    return () => {
+      clearTimeout(timer);
+      scheduled.current = null;
+    };
   }, [query, delayMs, request]);
 
   useEffect(() => {
@@ -109,13 +117,18 @@ export function useLiveIntent(
   }, []);
 
   // For the Search button: reuses the live answer for the same text,
-  // otherwise asks once. Null means "no answer": unavailable, rate limited
-  // or too short, and the caller falls back.
+  // otherwise asks once (and drops the live read still waiting for that
+  // text). Null means "no answer": unavailable, rate limited or too short,
+  // and the caller falls back.
   const parseNow = useCallback(
     async (sentence: string): Promise<SearchIntentResponse | null> => {
       const target = sentence.trim();
       if (target.length < MIN_LENGTH) return null;
       if (lastRead.current?.text === target) return lastRead.current.intent;
+      if (scheduled.current?.text === target) {
+        clearTimeout(scheduled.current.timer);
+        scheduled.current = null;
+      }
       try {
         const result = await fetcherRef.current(target);
         lastRead.current = { text: target, intent: result };
@@ -125,7 +138,12 @@ export function useLiveIntent(
         }
         return result;
       } catch (error) {
-        if (error instanceof RateLimitedError && mounted.current) disableLive();
+        if (!mounted.current) return null;
+        if (error instanceof RateLimitedError) disableLive();
+        if (current.current === target) {
+          setIntent(null);
+          setStatus(error instanceof RateLimitedError ? "idle" : "unavailable");
+        }
         return null;
       }
     },

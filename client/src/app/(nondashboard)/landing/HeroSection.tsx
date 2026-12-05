@@ -1,96 +1,88 @@
 "use client";
 
 import Image from "next/image";
-import { useState } from "react";
-import { motion } from "framer-motion";
-import { Input } from "@/components/ui/input";
-import { Button } from "@/components/ui/button";
-import { useRouter } from "next/navigation";
-import { useDispatch } from "react-redux";
-import { setFilters } from "@/state";
+import { useRef } from "react";
+import gsap from "gsap";
+import { useGSAP } from "@gsap/react";
+import AskBar, { type AskBarHandle } from "./AskBar";
+import OpeningSequence from "./OpeningSequence";
+import { prefersReducedMotion, useMotionPrefs } from "./motion";
 
-const HeroSection = () => {
-  const dispatch = useDispatch();
-  const [searchQuery, setSearchQuery] = useState("");
-  const router = useRouter();
+const HERO_IMAGE = "https://dte4lj9t9uodb.cloudfront.net/realestate/landing-hero.jpg";
 
-  const handleLocationSearch = async () => {
-    try {
-      const trimmedQuery = searchQuery.trim();
-      if (!trimmedQuery) return;
+export default function HeroSection() {
+  const root = useRef<HTMLElement>(null);
+  const ask = useRef<AskBarHandle>(null);
+  const { reduce, fine } = useMotionPrefs();
 
-      const response = await fetch(
-        `https://api.mapbox.com/geocoding/v5/mapbox.places/${encodeURIComponent(
-          trimmedQuery
-        )}.json?access_token=${
-          process.env.NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN
-        }&fuzzyMatch=true`
-      );
-      const data = await response.json();
-      if (data.features && data.features.length > 0) {
-        const [lng, lat] = data.features[0].center;
-        dispatch(
-          setFilters({
-            location: trimmedQuery,
-            coordinates: [lat, lng],
-          })
-        );
-        const params = new URLSearchParams({
-          location: trimmedQuery,
-          lat: lat.toString(),
-          lng: lng,
-        });
-        router.push(`/search?${params.toString()}`);
-      }
-    } catch (error) {
-      console.error("error search location:", error);
-    }
-  };
+  // Scrubbed with the scroll: the photo sinks, the copy rises and fades.
+  useGSAP(
+    () => {
+      if (reduce || prefersReducedMotion()) return;
+      const scrollTrigger = {
+        trigger: root.current,
+        start: "top top",
+        end: "bottom top",
+        scrub: true,
+        refreshPriority: 3,
+      };
+      gsap.to(".hero-media", { yPercent: 16, ease: "none", scrollTrigger });
+      gsap.to(".hero-inner", { yPercent: -14, opacity: 0.15, ease: "none", scrollTrigger });
+    },
+    { scope: root, dependencies: [reduce] }
+  );
+
+  // The photo shifts slightly against a fine pointer.
+  useGSAP(
+    () => {
+      if (!fine || reduce) return;
+      const pan = root.current?.querySelector(".hero-pan");
+      if (!pan) return;
+      const x = gsap.quickTo(pan, "xPercent", { duration: 1.4, ease: "power3" });
+      const y = gsap.quickTo(pan, "yPercent", { duration: 1.4, ease: "power3" });
+      const move = (e: PointerEvent) => {
+        if (window.scrollY > window.innerHeight) return;
+        x((e.clientX / window.innerWidth - 0.5) * -2);
+        y((e.clientY / window.innerHeight - 0.5) * -2);
+      };
+      window.addEventListener("pointermove", move);
+      return () => window.removeEventListener("pointermove", move);
+    },
+    { scope: root, dependencies: [fine, reduce] }
+  );
 
   return (
-    <div className="relative h-screen">
-      <Image
-        src="https://dte4lj9t9uodb.cloudfront.net/realestate/landing-splash.webp"
-        alt="Rentify Rental Platform Hero Section"
-        fill
-        className="object-cover object-center"
-        priority
-      />
-      <div className="absolute inset-0 bg-black bg-opacity-60"></div>
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8 }}
-        className="absolute top-1/3 transform -translate-x-1/2 -translate-y-1/2 text-center w-full"
-      >
-        <div className="max-w-4xl mx-auto px-16 sm:px-12">
-          <h1 className="text-5xl font-bold text-white mb-4">
-            Start your journey to finding the perfect place to call home
-          </h1>
-          <p className="text-xl text-white mb-8">
-            Explore our wide range of rental properties tailored to fit your
-            lifestyle and needs!
-          </p>
-
-          <div className="flex justify-center">
-            <Input
-              type="text"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Search by city, neighborhood or address"
-              className="w-full max-w-lg rounded-none rounded-l-xl border-none bg-white h-12"
-            />
-            <Button
-              onClick={handleLocationSearch}
-              className="bg-secondary-500 text-white rounded-none rounded-r-xl border-none hover:bg-secondary-600 h-12"
-            >
-              Search
-            </Button>
-          </div>
+    <section className="hero" id="top" ref={root}>
+      <div className="hero-media">
+        <div className="hero-pan">
+          <Image
+            src={HERO_IMAGE}
+            alt="A modern house at dusk, its rooms lit warm behind tall windows"
+            fill
+            priority
+            sizes="100vw"
+          />
         </div>
-      </motion.div>
-    </div>
+      </div>
+      <div className="hero-scrim" />
+      <div className="hero-inner">
+        <h1 className="hero-title">
+          <span className="line">
+            <span>Describe it.</span>
+          </span>
+          <span className="line">
+            <span className="soft">We&apos;ll find it.</span>
+          </span>
+        </h1>
+        <p className="hero-sub">
+          Rentify reads a plain sentence and turns it into a search across real rental listings.
+        </p>
+        <AskBar id="hero" ref={ask} placeholder="Describe the home you want…" />
+      </div>
+      <p className="hero-foot">
+        Scroll to see how it reads you <i>↓</i>
+      </p>
+      <OpeningSequence heroAsk={ask} />
+    </section>
   );
-};
-
-export default HeroSection;
+}
