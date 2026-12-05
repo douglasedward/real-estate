@@ -4,6 +4,7 @@ import { wktToGeoJSON } from "@terraformer/wkt";
 import { S3Client } from "@aws-sdk/client-s3";
 import { Upload } from "@aws-sdk/lib-storage";
 import axios from "axios";
+import { buildPropertyWhere } from "../lib/propertyFilters";
 
 const prisma = new PrismaClient();
 
@@ -16,100 +17,7 @@ export const getProperties = async (
   res: Response
 ): Promise<void> => {
   try {
-    const {
-      favoriteIds,
-      priceMin,
-      priceMax,
-      beds,
-      baths,
-      sqftMin,
-      sqftMax,
-      propertyType,
-      amenities,
-      availableFrom,
-      latitude,
-      longitude,
-    } = req.query;
-
-    let whereConditions: Prisma.Sql[] = [];
-
-    if (favoriteIds) {
-      const favoriteIdsArray = (favoriteIds as string).split(",").map(Number);
-      whereConditions.push(
-        Prisma.sql`p.id IN (${Prisma.join(favoriteIdsArray)})`
-      );
-    }
-
-    if (priceMin) {
-      whereConditions.push(
-        Prisma.sql`p."pricePerMonth" >= ${Number(priceMin)}`
-      );
-    }
-
-    if (priceMax) {
-      whereConditions.push(
-        Prisma.sql`p."pricePerMonth" <= ${Number(priceMax)}`
-      );
-    }
-
-    if (beds && beds !== "any") {
-      whereConditions.push(Prisma.sql`p.beds >= ${Number(beds)}`);
-    }
-
-    if (baths && baths !== "any") {
-      whereConditions.push(Prisma.sql`p.baths >= ${Number(baths)}`);
-    }
-
-    if (sqftMin) {
-      whereConditions.push(Prisma.sql`p."squareFeet" >= ${Number(sqftMin)}`);
-    }
-
-    if (sqftMax) {
-      whereConditions.push(Prisma.sql`p."squareFeet" <= ${Number(sqftMax)}`);
-    }
-
-    if (propertyType && propertyType !== "any") {
-      whereConditions.push(
-        Prisma.sql`p."propertyType" = ${propertyType}::"PropertyType"`
-      );
-    }
-
-    if (amenities && amenities !== "any") {
-      const amenitiesArray = (amenities as string).split(",");
-      whereConditions.push(Prisma.sql`p.amenities @> ${amenitiesArray}`);
-    }
-
-    if (availableFrom && availableFrom !== "any") {
-      const availableFromDate =
-        typeof availableFrom === "string" ? availableFrom : null;
-      if (availableFromDate) {
-        const date = new Date(availableFromDate);
-        if (!isNaN(date.getTime())) {
-          whereConditions.push(
-            Prisma.sql`EXISTS (
-              SELECT 1 FROM "Lease" l
-              WHERE l."propertyId" = p.id
-              AND l."startDate" <= ${date.toISOString()}
-            )`
-          );
-        }
-      }
-    }
-
-    if (latitude && longitude) {
-      const lat = parseFloat(latitude as string);
-      const lng = parseFloat(longitude as string);
-      const radiusInKm = 1000;
-      const degrees = radiusInKm / 111;
-
-      whereConditions.push(
-        Prisma.sql`ST_DWithin(
-          l.coordinates::geometry,
-          ST_SetSRID(ST_MakePoint(${lng}, ${lat}), 4326),
-          ${degrees}
-        )`
-      );
-    }
+    const whereConditions = buildPropertyWhere(req.query);
 
     const query = Prisma.sql`
       SELECT 
