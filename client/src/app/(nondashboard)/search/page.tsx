@@ -3,7 +3,8 @@
 import { useSearchParams } from "next/navigation";
 import { useAppDispatch, useAppSelector } from "@/state/redux";
 import { NAVBAR_HEIGHT } from "@/lib/constants";
-import { cleanParams, cn } from "@/lib/utils";
+import { cn } from "@/lib/utils";
+import { searchParamsToFilters } from "@/lib/searchParams";
 import FiltersBar from "./FiltersBar";
 import FiltersFull from "./FiltersFull";
 import { useEffect } from "react";
@@ -11,36 +12,13 @@ import { setFilters } from "@/state";
 import Map from "./Map";
 import Listings from "./Listings";
 
-const parseRange = (value: string) =>
-  value.split(",").map((value) => (value === "" ? null : Number(value)));
-
-const parseCoordinates = (value: string) => value.split(",").map(Number);
-
-const parseSearchParams = (key: string, value: string) => {
-  const parsers: Record<string, (value: string) => any> = {
-    priceRange: parseRange,
-    squareFeet: parseRange,
-    coordinates: parseCoordinates,
-  };
-
-  return parsers[key] ? parsers[key](value) : value;
-};
-
 const SearchPage = () => {
   const searchParams = useSearchParams();
   const dispatch = useAppDispatch();
   const { isFiltersFullOpen } = useAppSelector((state) => state.global);
 
   useEffect(() => {
-    const initialFilters = Array.from(searchParams.entries()).reduce(
-      (acc: Record<string, any>, [key, value]) => {
-        acc[key] = parseSearchParams(key, value);
-        return acc;
-      },
-      {}
-    );
-    const cleanedFilters = cleanParams(initialFilters);
-    dispatch(setFilters(cleanedFilters));
+    dispatch(setFilters(searchParamsToFilters(searchParams)));
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   return (

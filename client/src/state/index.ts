@@ -10,6 +10,9 @@ export interface FiltersState {
   priceRange: [number, number] | [null, null];
   squareFeet: [number, number] | [null, null];
   coordinates: [number, number];
+  petsAllowed: boolean | null;
+  highlights: string[];
+  radiusKm: number | null;
 }
 
 export interface InitialStateTypes {
@@ -30,6 +33,9 @@ export const initialState: InitialStateTypes = {
     priceRange: [null, null],
     squareFeet: [null, null],
     coordinates: [-118.25, 33.95],
+    petsAllowed: null,
+    highlights: [],
+    radiusKm: null,
   },
   viewMode: "grid",
 };

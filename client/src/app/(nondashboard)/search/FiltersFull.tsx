@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { debounce } from "lodash";
 import { SearchIcon } from "lucide-react";
 import { useDispatch } from "react-redux";
@@ -7,7 +7,11 @@ import { cn, formatEnumString, updateURL } from "@/lib/utils";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { Slider } from "@/components/ui/slider";
-import { AmenityIcons, PropertyTypeIcons } from "@/lib/constants";
+import {
+  AmenityIcons,
+  HighlightIcons,
+  PropertyTypeIcons,
+} from "@/lib/constants";
 import { useAppSelector } from "@/state/redux";
 import { initialState, setFilters, type FiltersState } from "@/state";
 import {
@@ -18,6 +22,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { Label } from "@/components/ui/label";
+import { Switch } from "@/components/ui/switch";
 
 const FiltersFull = () => {
   const dispatch = useDispatch();
@@ -26,7 +31,12 @@ const FiltersFull = () => {
   const { filters, isFiltersFullOpen } = useAppSelector(
     (state) => state.global
   );
-  const [localFilters, setLocalFilters] = useState(initialState.filters);
+  const [localFilters, setLocalFilters] = useState(filters);
+
+  // Filters can arrive from the URL or the landing page's AI search after mount.
+  useEffect(() => {
+    setLocalFilters(filters);
+  }, [filters]);
 
   const debouncedUpdateURL = debounce((newFilters: FiltersState) => {
     updateURL(router, pathname, newFilters);
@@ -49,6 +59,15 @@ const FiltersFull = () => {
       amenities: prev.amenities.includes(amenity)
         ? prev.amenities.filter((a) => a !== amenity)
         : [...prev.amenities, amenity],
+    }));
+  };
+
+  const handleHighlightChange = (highlight: HighlightEnum) => {
+    setLocalFilters((prev) => ({
+      ...prev,
+      highlights: prev.highlights.includes(highlight)
+        ? prev.highlights.filter((h) => h !== highlight)
+        : [...prev.highlights, highlight],
     }));
   };
 
@@ -85,7 +104,7 @@ const FiltersFull = () => {
           <div className="flex items-center">
             <Input
               placeholder="Enter location"
-              value={filters.location}
+              value={localFilters.location}
               onChange={(e) =>
                 setLocalFilters((prev) => ({
                   ...prev,
@@ -240,6 +259,47 @@ const FiltersFull = () => {
                 <Icon className="w-5 h-5 hover:cursor-pointer" />
                 <Label className="hover:cursor-pointer">
                   {formatEnumString(amenity)}
+                </Label>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Pets */}
+        <div className="flex items-center justify-between">
+          <Label htmlFor="pets-allowed" className="font-bold">
+            Pets allowed
+          </Label>
+          <Switch
+            id="pets-allowed"
+            checked={localFilters.petsAllowed === true}
+            onCheckedChange={(checked) =>
+              setLocalFilters((prev) => ({
+                ...prev,
+                petsAllowed: checked ? true : null,
+              }))
+            }
+          />
+        </div>
+
+        {/* Highlights */}
+        <div>
+          <h4 className="font-bold mb-2">Highlights</h4>
+          <div className="flex flex-wrap gap-2">
+            {Object.entries(HighlightIcons).map(([highlight, Icon]) => (
+              <div
+                key={highlight}
+                className={cn(
+                  "flex items-center space-x-2 p-2 border rounded-lg hover:cursor-pointer",
+                  localFilters.highlights.includes(highlight)
+                    ? "border-black"
+                    : "border-gray-200"
+                )}
+                onClick={() => handleHighlightChange(highlight as HighlightEnum)}
+              >
+                <Icon className="w-5 h-5 hover:cursor-pointer" />
+                <Label className="hover:cursor-pointer">
+                  {formatEnumString(highlight)}
                 </Label>
               </div>
             ))}
