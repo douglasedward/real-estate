@@ -12,12 +12,17 @@ import managerRoutes from "./routes/managerRoutes";
 import propertyRoutes from "./routes/propertyRoutes";
 import leaseRoutes from "./routes/leaseRoutes";
 import applicationRoutes from "./routes/applicationRoutes";
+import { createAiRouter } from "./routes/aiRoutes";
 /* CONSTANTS */
 import { TENANT_ROLE, MANAGER_ROLE } from "./lib/constants";
 
 /* CONFIGURATIONS */
 dotenv.config();
 const app = express();
+// Behind a proxy, rate limits must key on the visitor's IP, not the proxy's.
+if (process.env.TRUST_PROXY) {
+  app.set("trust proxy", Number(process.env.TRUST_PROXY));
+}
 app.use(express.json());
 app.use(helmet());
 app.use(helmet.crossOriginResourcePolicy({ policy: "cross-origin" }));
@@ -33,6 +38,7 @@ app.get("/", (req, res) => {
 app.use("/applications", applicationRoutes);
 app.use("/properties", propertyRoutes);
 app.use("/leases", leaseRoutes);
+app.use("/ai", createAiRouter());
 app.use("/tenants", authMiddleware([TENANT_ROLE]), tenantRoutes);
 app.use("/managers", authMiddleware([MANAGER_ROLE]), managerRoutes);
 
